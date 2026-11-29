@@ -4,7 +4,7 @@ title: Daily Briefing and Updates
 seo_title: "Daily Briefing - Weather, News, Quotes and Updates"
 seo_description: "Today's automated daily briefing: local weather, MI5 threat level, football fixtures, stocks, top news, word of the day, quotes and a Countdown puzzle."
 permalink: /daily
-date: 2026-11-28
+date: 2026-11-29
 last_modified_at: "2026-10-16"
 ---
 
@@ -13,121 +13,97 @@ last_modified_at: "2026-10-16"
 _Good Morning, Here is your daily briefing..._
 
 <!-- weather_marker starts -->
+## On Sunday, 29 November 2026
 
-## On Saturday, 28 November 2026
-
-- The average temperature today is 11.13˚C,
-- With highs of 11.77˚C and lows of 10.67˚C,
-- It may feel like 10.73˚C with light intensity drizzle
-- The wind speed is 9.26m/s and visibility is 10000m
-- The pressure is 1010hPa and humidity is 93%
-- The sun will rise at 07:49 and set at 16:03
+- The average temperature today is 11.36˚C,
+- With highs of 11.96˚C and lows of 10.67˚C,
+- It may feel like 10.61˚C with scattered clouds
+- The wind speed is 5.66m/s and visibility is 10000m
+- The pressure is 1019hPa and humidity is 79%
+- The sun will rise at 07:50 and set at 16:03
 
 <!-- weather_marker ends -->
 
 ### MI5 Status
 
 <!-- threat_marker starts -->
-
 - The current threat level is <span class="highlighter">SEVERE</span>
-- It has been 212 days since the last change (2026-04-30)
+- It has been 213 days since the last change (2026-04-30)
 
 <!-- threat_marker ends -->
 
 ### Today's tasks
 
 <!-- task_marker starts -->
-
-- Water the plants
-
+- No tasks today
 <!-- task_marker ends -->
 
 ### Daily Doctrine
 
 <!-- doctrine_marker starts -->
-
-> Design for constant evolution.
-
+> Set exceptional standards.
 <!-- doctrine_marker ends -->
 
 ### Fixture List
 
 <!-- fixture_marker starts -->
-
-- Crystal Palace U18 v Chelsea U18
-- Leeds United U18 v Manchester United U18
-- Liverpool U18 v Everton U18
-- Arsenal U18 v AFC Bournemouth U18
-- Manchester City U18 v Newcastle United U18
-- Blackburn Rovers v Charlton Athletic
-- Lincoln City v Wolves
-- Preston North End v Norwich City
-- MK Dons v Notts County
-- Peterborough United v Cambridge United
-- Bristol Rovers v Tranmere Rovers
-- Exeter City v Crawley Town
-- AFC Fylde v Aldershot Town
-- Woking v Barrow AFC
-- Hartlepool United v Southend United
-- Ipswich Town v Aston Villa
-
+- Swansea City v Cardiff City
+- Everton v Liverpool
+- Manchester United U21 v Crystal Palace U21
+- Brighton & Hove Albion v Newcastle United
+- Crystal Palace v Hull City
+- Fulham v AFC Bournemouth
+- Sunderland v Tottenham Hotspur
+- Arsenal v Manchester City
 <!-- fixture_marker ends -->
 
 ### Stocks
 
 <!-- stocks_marker starts -->
 
-- VWRL.L : 133.5399932861328
-- ^FTSE : 10698.7998046875
-- ^FTMC : 24314.69921875
+- VWRL.L : 133.5399932861328 
+- ^FTSE : 10698.7998046875 
+- ^FTMC : 24314.69921875 
 
 <!-- stocks_marker ends -->
 
 ### Just for fun
 
 <!-- jokes_marker starts -->
-
-> Jobs market is hitting hard, the balloon industry has flattened due to the cost of inflation.
-
+> What did the cannibal eat for lunch? - Whoever they were meat-ing.
 <!-- jokes_marker ends -->
 
 ### Top News
 
 <!-- news_marker starts -->
-
-- Spain heads into decisive election as campaigning falls silent (Euronews, [18 minutes ago](https://www.euronews.com/2026/11/28/spain-heads-into-decisive-election-as-campaigning-falls-silent))
-- Albania: Protesters call for PM resignation amid clashs (Euronews, [43 minutes ago](https://www.euronews.com/2026/11/28/albania-protesters-call-for-pm-resignation-amid-clashs))
-- France's credit outlook cut to negative by S&P, economy minister calls it 'warning' (Euronews, [46 minutes ago](https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning))
-- OpenAI and Apple accuse each other of committing trade secret theft, OpenAI countersues (Euronews, [1 hours ago](https://www.euronews.com/2026/11/28/openai-and-apple-accuse-each-other-of-committing-trade-secret-theft-openai-countersues))
-- Capsized tanker carrying 7,000 tonnes of diesel in Spain to be towed ‘immediately’ amid spill fears (Euronews, [1 hours ago](https://www.euronews.com/2026/11/28/capsized-tanker-carrying-7000-tonnes-of-diesel-in-spain-to-be-towed-immediately-amid-spill))
-- US military denied any issues with computing platform after hack reported (Euronews, [3 hours ago](https://www.euronews.com/2026/11/28/us-military-denied-any-issues-with-computing-platform-after-hack-reported))
-- Latest news bulletin November 28th, 2026 – Midday (Euronews, [3 hours ago](https://www.euronews.com/video/2026/11/28/latest-news-bulletin-november-28th-2026-midday))
-- Australia's conservatives hope for victory in trendsetting state (Euronews, [4 hours ago](https://www.euronews.com/2026/11/28/australias-conservatives-hope-for-victory-in-trendsetting-state))
-- Internationals: Thompson and Spencer seal World Cup spots (CFC, [4 hours ago](https://www.chelseafc.com/en/news/article/thompson-and-spencer-seal-womens-world-cup-spots))
-- Quantum: 'Five years, that's all we got…' (Register, [4 hours ago](https://www.theregister.com/hpc/2026/11/28/quantum-five-years-thats-all-we-got/5312034))
-- Putin unveils Russia's newest nuclear-powered submarine (Euronews, [5 hours ago](https://www.euronews.com/video/2026/11/28/putin-unveils-russias-newest-nuclear-powered-submarine))
-- US hotline to report cartel activities slammed as foreign interference by Mexico (Euronews, [5 hours ago](https://www.euronews.com/2026/11/28/us-hotline-to-report-cartel-activities-slammed-as-foreign-interference-by-mexico))
-- Unkernel and Trynix just transported computing to 2035 (Register, [5 hours ago](https://www.theregister.com/software/2026/11/28/unkernel-and-trynix-just-transported-computing-to-2035/5313200))
-- The Daily Hilario: Saturday (WAGNH, [6 hours ago](https://weaintgotnohistory.sbnation.com/bobby-ramblings/174403/the-daily-hilario-november-28th))
-- Xabi Alonso on the impact and desire of Emmanuel Emegha (CFC, [6 hours ago](https://www.chelseafc.com/en/news/article/xabi-alonso-on-the-impact-and-desire-of-emmanuel-emegha))
-- Xabi Alonso reflects on the predictably tragic consequences of his own decisions (WAGNH, [7 hours ago](https://weaintgotnohistory.sbnation.com/premier-league/174407/xabi-alonso-reflects-on-the-predictably-tragic-consequences-of-his-own-decisions))
-- Henderson: Chelsea must improve quickly after Forest defeat (CFC, [8 hours ago](https://www.chelseafc.com/en/news/article/henderson-chelsea-must-improve-quickly-after-forest-defeat))
-- Iran hitting same ships twice to deter traffic from Strait of Hormuz (FT, [9 hours ago](https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790?syn-25a6b1a6=1))
-- US military repelled drones at RAF base (FT, [9 hours ago](https://www.ft.com/content/57795d58-2b9e-45cb-81e3-6c63aee434a4?syn-25a6b1a6=1))
-- England’s post-Brexit fishing windfall swept up by Dutch tycoon (FT, [9 hours ago](https://www.ft.com/content/13566b4a-e996-4029-829b-94fb89a76841?syn-25a6b1a6=1))
-- The mathematicians living through an AI revolution (FT, [9 hours ago](https://www.ft.com/content/f27646d1-d8f2-4592-8d0e-bcce6c6da061?syn-25a6b1a6=1))
-- Pedro Sánchez: the partisan warrior fighting to the last (FT, [9 hours ago](https://www.ft.com/content/ad9ff980-d165-42ef-8c74-4ff5acabe09a?syn-25a6b1a6=1))
-- ‘Only in America’ and other good lies (FT, [9 hours ago](https://www.ft.com/content/322f3ecd-f513-45aa-9b2f-adf63e104638?syn-25a6b1a6=1))
-- Five US multinationals pay more tax to Ireland than anywhere else (FT, [9 hours ago](https://www.ft.com/content/ec489542-0968-45d7-9dd7-985ad679f9b2?syn-25a6b1a6=1))
-- AI agents are coming for big business (FT, [9 hours ago](https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2?syn-25a6b1a6=1))
-- Xabi Alonso: ‘It’s a difficult moment for everyone’ (CFC, [15 hours ago](https://www.chelseafc.com/en/news/article/xabi-alonso-its-a-difficult-moment-for-everyone))
-- Match report: Nottingham Forest 3-2 Chelsea (CFC, [16 hours ago](https://www.chelseafc.com/en/news/article/match-report-nottingham-forest-3-2-chelsea))
-- Nottingham Forest 3-2 Chelsea, Premier League: Post-match reaction, ratings (WAGNH, [16 hours ago](https://weaintgotnohistory.sbnation.com/premier-league/174393/nottingham-forest-3-2-chelsea-premier-league-post-match-reaction-ratings))
-- Premier League 2 report: Norwich City 2-5 Chelsea Cobham Next Gen (CFC, [16 hours ago](https://www.chelseafc.com/en/news/article/premier-league-2-report-norwich-city-2-5-chelsea-cobham-next-gen))
-- Nottingham Forest vs. Chelsea, Premier League: Lineups &#038; Game Thread (WAGNH, [19 hours ago](https://weaintgotnohistory.sbnation.com/premier-league/174382/nottingham-forest-vs-chelsea-premier-league-confirmed-lineups-how-to-watch))
-- Can AI crack encryption? (FT, [19 hours ago](https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1))
-- Wave of cyber incidents rattles western economies (FT, [21 hours ago](https://www.ft.com/content/6ab1172b-4f27-49f5-ad53-b384df82da77?syn-25a6b1a6=1))
-- Smartphone shipments face another bleak year before modest 2028 comeback (Register, [22 hours ago](https://www.theregister.com/personal-tech/2026/11/27/smartphone-shipments-face-another-bleak-year-before-modest-2028-comeback/5312580))
+- Polish weather agency issues frost warnings as temperatures in southern regions drop to -17°C (Euronews, [51 minutes ago](https://www.euronews.com/2026/11/29/polish-weather-agency-issues-frost-warnings-as-temperatures-in-southern-regions-drop-to-17))
+- Swiss voters set to ease arms export rules in tightly contested referendum, polling forecast says (Euronews, [1 hours ago](https://www.euronews.com/2026/11/29/swiss-voters-set-to-ease-arms-export-rules-in-tightly-contested-referendum-polling-forecas))
+- Spain’s far right edges towards power as voters go to the polls (FT, [1 hours ago](https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8?syn-25a6b1a6=1))
+- Europe needs to learn to choose greed over fear (FT, [1 hours ago](https://www.ft.com/content/99ba356f-6c2f-4459-bf63-a413af583214?syn-25a6b1a6=1))
+- Democrats to target tax loophole beloved by US tech billionaires (FT, [2 hours ago](https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?syn-25a6b1a6=1))
+- Pakistan sends its troops to help defend Saudi Arabia as Houthis ramp up attacks (Euronews, [2 hours ago](https://www.euronews.com/2026/11/29/pakistan-sends-its-troops-to-help-defend-saudi-arabia-as-houthis-ramp-up-attacks))
+- Spanish election: A sharp shift to the right? It depends, writes our Europe Editor (Euronews, [2 hours ago](https://www.euronews.com/2026/11/29/spanish-election-a-sharp-shift-to-the-right-it-depends-writes-our-europe-editor))
+- Spain's Sánchez and Feijóo vote in Madrid, urge massive election turnout (Euronews, [2 hours ago](https://www.euronews.com/2026/11/29/spains-sanchez-and-feijoo-vote-in-madrid-urge-massive-election-turnout))
+- Closed Milan shops turned into low-cost homes amid Italy's housing crisis (Euronews, [3 hours ago](https://www.euronews.com/2026/11/29/closed-milan-shops-turned-into-low-cost-homes-amid-italys-housing-crisis))
+- Latest news bulletin  November 29th, 2026 – Midday (Euronews, [3 hours ago](https://www.euronews.com/video/2026/11/29/latest-news-bulletin-november-29th-2026-midday))
+- South Sudan registers voters for its first-ever election (Euronews, [3 hours ago](https://www.euronews.com/2026/11/29/south-sudan-registers-voters-for-its-first-ever-election))
+- Bus display knows its name, but not when any services are arriving (Register, [3 hours ago](https://www.theregister.com/offbeat/2026/11/29/bus-display-knows-its-name-but-not-when-any-services-are-arriving/5312337))
+- Spain starts to vote in an election focused on housing issues and potential conservative gains (Euronews, [4 hours ago](https://www.euronews.com/2026/11/29/spain-starts-to-vote-in-an-election-focused-on-housing-issues-and-potential-far-right-gain))
+- BOFH: I've started, so I'll blame someone else (Register, [5 hours ago](https://www.theregister.com/bofh/2026/11/29/bofh-ive-started-so-ill-blame-someone-else/5312478))
+- Inside the life of Livia Peng (CFC, [5 hours ago](https://www.chelseafc.com/en/news/article/inside-the-life-of-livia-peng))
+- Internationals: Hamano helps Japan fight back against Brazil (CFC, [5 hours ago](https://www.chelseafc.com/en/news/article/internationals-hamano-helps-japan-fight-back-against-brazil))
+- The Daily Hilario: Sunday (WAGNH, [5 hours ago](https://weaintgotnohistory.sbnation.com/bobby-ramblings/174427/the-daily-hilario-november-29th))
+- Beach Boys co-founder and lead singer on 'Surfin USA' and other hits, Mike Love dies at 85 (Euronews, [6 hours ago](https://www.euronews.com/2026/11/29/beach-boys-co-founder-and-lead-singer-on-surfin-usa-mike-love-dies-at-85))
+- Xabi Alonso: Solutions have to come from us (CFC, [6 hours ago](https://www.chelseafc.com/en/news/article/xabi-alonso-solutions-have-to-come-from-us))
+- Nottingham Forest 3-2 Chelsea, Player Ratings: Emegha emerges; everyone else enrages (WAGNH, [8 hours ago](https://weaintgotnohistory.sbnation.com/premier-league/174430/nottingham-forest-3-2-chelsea-player-ratings-emegha-emerges-everyone-else-enrages))
+- AI disruption prompts US law firms to delay private equity deals (FT, [9 hours ago](https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1))
+- Back when Big Tech was good (FT, [9 hours ago](https://www.ft.com/content/3abe586a-1fc0-4f8d-8509-a29928c5b8da))
+- Google DeepMind chief says recent leap in AI capabilities is from self-improvement (FT, [9 hours ago](https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1))
+- Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’ (FT, [9 hours ago](https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a))
+- Football hospitality: Two Blue Friday offers for Premier League tickets for Chelsea vs Crystal Palace (CFC, [10 hours ago](https://www.chelseafc.com/en/news/article/football-hospitality-two-blue-friday-offers-for-premier-league-tickets))
+- Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid (FT, [16 hours ago](https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1))
+- Internationals: Buchanan books World Cup place (CFC, [18 hours ago](https://www.chelseafc.com/en/news/article/internationals-buchanan-books-world-cup-place))
+- The Russian billionaire with a secret stake in Tether (FT, [21 hours ago](https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1))
 
 <!-- news_marker ends -->
 
@@ -135,7 +111,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- word_marker starts -->
 
-> Titanic clause - noun: A provision in a will specifying how an estate is to be distributed if the intended beneficiaries die before they can inherit, especially in a common disaster.
+ > Titanic clause - noun: A provision in a will specifying how an estate is to be distributed if the intended beneficiaries die before they can inherit, especially in a common disaster.
 
 <!-- word_marker ends -->
 
@@ -143,38 +119,35 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- quote_marker starts -->
 
-> The only way to go fast is to go well. - Robert C. Martin (Uncle Bob), Agile Trainer and Author
+> A great ScrumMaster will become dispensable and wanted by the team - Geoff Watts
 
 <!-- quote_marker ends -->
 
 ### Oblique Strategies
 
 <!-- eno_marker starts -->
-
-> thing on the list
+> Use filters
 
 <!-- eno_marker ends -->
 
 ### Film Archive
 
 <!-- film_marker starts -->
-
-- The Humanity Bureau (Rated: 3)
-- Released in 2017
-- Summary: A dystopian thriller set in the year 2030 that sees the world in a permanent state of economic recession and facing serious environmental problems as a result of global warming.
-
+- Mission Impossible: Dead Reckoning Part One (2023) (Rated: 3)
+- Released in 2023
+- Summary: N/A
 <!-- film_marker ends -->
 
 ### Countdown Numbers
 
 <!-- game_marker starts -->
 
-- Target: 478, using [2, 5, 10, 25, 75, 100]
-- Answer: 4 solutions.
+- Target: 860, using [5, 9, 10, 25, 50, 100]
+- Answer: 42 solutions.
 
 - <details><summary><code>Solution</code></summary>
 
-  Solution: ( 100 - 10 / 2 ) x 5 + 75 / 25
+  Solution: ( 100 - ( 50 - 25 ) / 5 - 9 ) x 10
 
    </details>
 
@@ -183,11 +156,9 @@ _Good Morning, Here is your daily briefing..._
 ### 5 Random Blogroll Links
 
 <!-- blogroll_marker starts -->
-
-- Jim Nielsen (Blog) [URL](https://blog.jim-nielsen.com/) [Feed](https://blog.jim-nielsen.com/feed.xml)
-- Chris Shaw [URL](https://thoughts.uncountable.uk/) [Feed](https://thoughts.uncountable.uk/feed)
-- The Lang Cat [URL](https://thelangcat.co.uk/) [Feed](https://langcatfinancial.co.uk/feed/)
-- Dan Q [URL](https://danq.me/) [Feed](https://danq.me/feed/)
-- Gabz/mL [URL](https://gabz.blog/) [Feed](https://gabz.blog/feed.json)
-
+- Six Colors [URL](https://sixcolors.com/?feed=json) [Feed](https://sixcolors.com/feed.json)
+- Beard FM [URL](https://beard.fm/blog/) [Feed](https://beard.fm/blog?format=rss)
+- ollicle.com [URL](https://ollicle.com/) [Feed](https://ollicle.com/feed.xml)
+- Manu [URL](https://manuelmoreale.com/) [Feed](https://manuelmoreale.com/feed/rss)
+- Open Web Advocacy [URL](https://open-web-advocacy.org/) [Feed](https://open-web-advocacy.org/feed.xml)
 <!-- blogroll_marker ends -->
