@@ -3,9 +3,10 @@ layout: post
 date: 2026-11-29 04:40
 title: OPMLMan Version v202701.2
 seo_title: OPMLMan Version v202701.2 Release Notes
-seo_description: 'Release notes for OPMLMan version v202701.2: Select one, many or
+seo_description:
+  "Release notes for OPMLMan version v202701.2: Select one, many or
   all of the feeds in a list, then check, fix, move, copy, export or delete them together,
-  or...'
+  or..."
 type: release
 cited: App Store
 link: https://apps.apple.com/gb/app/opmlman-feeds-manager/id6832117624?pt=127889770&ct=project&mt=8
