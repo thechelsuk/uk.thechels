@@ -8,6 +8,8 @@
   tld: true
 - domain: boinc.thechels.uk
   tld: false
+- domain: dasher.thechels.uk
+  tld: false
 - domain: embed.thechels.uk
   tld: false
 - domain: engman.thechels.uk
