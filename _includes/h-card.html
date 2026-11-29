@@ -1,7 +1,7 @@
 <div class="h-card visually-hidden">
     <a href="https://thechels.uk/" class="h-card" rel="me">thechels.uk</a>
-    <img src="{{ site.owner.avatar }}" class="u-photo" alt="photo" style="display:none" />
-    <img src="{{ site.owner.avatar }}" class="u-featured" alt="Featured" style="display:none" />
+    <img src="{{ site.owner.avatar | replace: '.png', '.webp' }}" class="u-photo" alt="photo" loading="lazy" style="display:none" />
+    <img src="{{ site.owner.avatar | replace: '.png', '.webp' }}" class="u-featured" alt="Featured" loading="lazy" style="display:none" />
     <a class="p-name u-url" rel="me" href="https://thechels.uk">thechels.uk</a>
     <a class="u-url" rel="me" href="acct:@thechels.uk">thechels.uk</a>
     <a class="u-url" rel="me" href="https://bsky.app/profile/thechels.uk">Bluesky</a>

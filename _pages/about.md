@@ -9,7 +9,7 @@ last_modified_at: "2026-10-04"
 
 \* _This website is named "weak notes" as a play on words of the popular [Government](https://gds.blog.gov.uk/tag/week-notes-2/) Digital Service era [week](https://promo.cymru/resource-articles/weeknotes/) [notes](https://weeknot.es) [blogging](https://neilojwilliams.net/about/week-notes/) [style](https://jordanh.net/gds.html) about [working in the open by default](https://digitalbydefault.com/2025/07/14/make-things-open-reading-list/)- due to the likelihood, posting will be inconsistent, irregular, and having worked adjacent to, but not in, Government for 14 years._
 
-![Banner photo - Running in Fulham, London, UK. November 2018. A 10km race by Adidas City Runs campaign where all entrants we sent a T shirt to keep and wear with their badge number on. Chip time was 47.22](/images/gh-header-image-cropped.jpg)
+![Banner photo - Running in Fulham, London, UK. November 2018. A 10km race by Adidas City Runs campaign where all entrants we sent a T shirt to keep and wear with their badge number on. Chip time was 47.22](/images/gh-header-image-cropped.webp)
 
 A netizen and experienced engineering leader with a passion for people development, building teams, implementing agile methodologies, and focusing on flow and delivery. A broad history of working with teams using various programming languages, in fast-paced and regulated environments.
 
@@ -38,7 +38,7 @@ Every theme uses its colours for the same jobs: the background; text and heading
 - Sunset: a `Dark Purple` background, `Lavender Blush` text, `Lavender Pink` for links and secondary text, a `Byzantium` header band, `English Violet` table borders and `Aubergine` alternate rows.
 - Night: a `Gunmetal` background, `Platinum` text, `Jordy Blue` for links and secondary text, an `Oxford Blue` header band, `Charcoal` table borders and `Space Cadet` alternate rows.
 
-![Colour swatches for the four themes. Day: White Smoke f5f4f4, Night 04100d, Lapis Lazuli 005ca3, Gray Cloud b6b6b4, Snow fffafa. Sunrise: Linen f7efe1, Bistre 2e1f14, Burnt Umber 8b2f2f, Desert Sand dccab1, Floral White f9f3e8. Sunset: Dark Purple 2e2230, Lavender Blush f6eaf0, Lavender Pink f0b3d6, Byzantium 6e2f63, English Violet 4a3850, Aubergine 362839. Night: Gunmetal 222838, Platinum e3e7ef, Jordy Blue 8fbaff, Oxford Blue 151b2e, Charcoal 3a4258, Space Cadet 283044. Gold e0b84a on all four.](/images/colour-scheme.png)
+![Colour swatches for the four themes. Day: White Smoke f5f4f4, Night 04100d, Lapis Lazuli 005ca3, Gray Cloud b6b6b4, Snow fffafa. Sunrise: Linen f7efe1, Bistre 2e1f14, Burnt Umber 8b2f2f, Desert Sand dccab1, Floral White f9f3e8. Sunset: Dark Purple 2e2230, Lavender Blush f6eaf0, Lavender Pink f0b3d6, Byzantium 6e2f63, English Violet 4a3850, Aubergine 362839. Night: Gunmetal 222838, Platinum e3e7ef, Jordy Blue 8fbaff, Oxford Blue 151b2e, Charcoal 3a4258, Space Cadet 283044. Gold e0b84a on all four.](/images/colour-scheme.webp)
 
 The site uses some icons to denote the type of content these should be self explanatory but ultimately these are all just decorative and non-functional. Certain content is presented in blocks that have a left border and an icon. `[]` denotes code, `>` for quotes, and `ⓘ` for callouts.
 

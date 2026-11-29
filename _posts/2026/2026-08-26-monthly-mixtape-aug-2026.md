@@ -11,7 +11,7 @@ syndicate:
 
 What I've been listening to this month.
 
-![Monthly Mixtape 2026-08](/images/mixtapes/2026-08.png)
+![Monthly Mixtape 2026-08](/images/mixtapes/2026-08.webp)
 
 1. Seven White Horses (Revisited) - The Blackwater Fever
 2. Jealous Lover - The Rolling Stones

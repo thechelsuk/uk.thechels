@@ -24,8 +24,8 @@
   </ul>
   <p class="footer-avatar">
     <a href="#top" id="theme-cycle" class="theme-toggle__link" aria-label="Activate to cycle visual themes"
-      title="Activate to cycle visual themes"><img src="{{ site.owner.avatar }}"
-        alt="{{ site.owner.name }} generated avatar on white background" class="footer-avatar"></a>
+      title="Activate to cycle visual themes"><img src="{{ site.owner.avatar | replace: '.png', '.webp' }}"
+        alt="{{ site.owner.name }} generated avatar on white background" class="footer-avatar" width="32" height="32" loading="lazy"></a>
   </p>
 </footer>
 </div>

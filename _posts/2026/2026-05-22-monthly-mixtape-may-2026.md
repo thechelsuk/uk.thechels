@@ -12,7 +12,7 @@ What I've been listening to this month. Introducing friend of the web, [whitep4n
 
 Really pleased to have had this playlist during a difficult month.
 
-![Monthly Mixtape 2026-05](/images/mixtapes/2026-05.png)
+![Monthly Mixtape 2026-05](/images/mixtapes/2026-05.webp)
 
 1. reject the machine - chromasetica
 2. Comin' Home - Murder By Death

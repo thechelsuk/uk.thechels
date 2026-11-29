@@ -13,7 +13,7 @@
 <section class="project-featured" aria-labelledby="featured-title">
     {% if featured.i_image %}
     <a href="{{ featured.url }}" class="project-featured-image" tabindex="-1" aria-hidden="true"><img
-            src="{{ featured.i_image }}" alt=""{% if featured.i_image_width %} width="{{ featured.i_image_width }}" height="{{ featured.i_image_height }}"{% endif %} loading="eager" fetchpriority="high"></a>
+            src="{{ featured.i_image | replace: '.png', '.webp' }}" alt=""{% if featured.i_image_width %} width="{{ featured.i_image_width }}" height="{{ featured.i_image_height }}"{% endif %} loading="eager" fetchpriority="high"></a>
     {% endif %}
     <div class="project-featured-text">
         {% case featured.class %}{% when "applications" %}{% assign featured_kind = "app" %}{% when "websites" %}{% assign featured_kind = "website" %}{% else %}{% assign featured_kind = "project" %}{% endcase %}

@@ -43,5 +43,5 @@ This site has various post types, each with their own format and process for cre
 
 - Monthly, create a mixtape running the shortcut
 - Open the produced and resize to 832px width
-- Copy the image to the`image/mixtapes/` folder ensuring the name matches the format `yyyy-MM.png`
+- Copy the image to the`image/mixtapes/` folder ensuring the name matches the format `yyyy-MM.webp`
 - Push a commit to Prod

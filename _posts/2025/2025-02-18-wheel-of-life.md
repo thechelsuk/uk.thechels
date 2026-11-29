@@ -14,4 +14,4 @@ The purpose is to help highlight issues or areas of imbalance that need addressi
 
 Give each area a score on the scale of 1 to 10.
 
-!["Wheel of Life"](/images/wheel-of-life.png)
+!["Wheel of Life"](/images/wheel-of-life.webp)

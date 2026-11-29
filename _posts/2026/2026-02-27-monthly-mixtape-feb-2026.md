@@ -9,7 +9,7 @@ type: mixtape
 
 What I've been listening to this month.
 
-![Monthly Mixtape 2026-02](/images/mixtapes/2026-02.png)
+![Monthly Mixtape 2026-02](/images/mixtapes/2026-02.webp)
 
 1. Learnt My Lesson Well - Kaiser Chiefs
 2. The Dogs - The Fumes

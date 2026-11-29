@@ -18,7 +18,7 @@ BBC coverage didn't even contemplate or challenge the offside decision on the op
 
 Here are two crude screenshots that show the offside player and proximity to the ball. This clearly influences the goalkeeper.
 
-![Coombs Offside](/images/offside-claim1.png)
+![Coombs Offside](/images/offside-claim1.webp)
 
 ![Coombs offside proximity](/images/offside-claim2.png)
 

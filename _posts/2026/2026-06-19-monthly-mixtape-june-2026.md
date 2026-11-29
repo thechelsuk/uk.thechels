@@ -10,7 +10,7 @@ syndicate: true
 
 What I've been listening to this month.
 
-![Monthly Mixtape 2026-06](/images/mixtapes/2026-06.png)
+![Monthly Mixtape 2026-06](/images/mixtapes/2026-06.webp)
 
 1. Broccoli Tempura - Kitty, Daisy & Lewis
 2. It's Nothing - Moloko

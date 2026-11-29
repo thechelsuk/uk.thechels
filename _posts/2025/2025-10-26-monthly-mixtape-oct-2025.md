@@ -9,7 +9,7 @@ type: mixtape
 
 What I've been listening to this month.
 
-![Monthly Mixtape 2025-10](/images/mixtapes/2025-10.png)
+![Monthly Mixtape 2025-10](/images/mixtapes/2025-10.webp)
 
 1. Antidepressants - Suede
 2. Ecdysis - Miho Hatori

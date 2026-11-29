@@ -11,7 +11,7 @@ show: true
 
 What I've been listening to this month.
 
-![Monthly Mixtape 2026-07](/images/mixtapes/2026-07.png)
+![Monthly Mixtape 2026-07](/images/mixtapes/2026-07.webp)
 
 1. If You Tolerate This Your Children Will Be Next (Remastered) - Manic Street Preachers
 2. Teenage Angst (RE:CREATED VERSION) - Placebo

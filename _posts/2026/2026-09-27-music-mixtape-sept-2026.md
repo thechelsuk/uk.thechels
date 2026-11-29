@@ -13,7 +13,7 @@ syndicate:
 
 What I've been listening to this month.
 
-![Monthly Mixtape 2026-09](/images/mixtapes/2026-09.png)
+![Monthly Mixtape 2026-09](/images/mixtapes/2026-09.webp)
 
 1. Snakes In the Bag - Lions of Hazelwood
 2. Don't Forget Me - Mark Lanegan

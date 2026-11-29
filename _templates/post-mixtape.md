@@ -13,7 +13,7 @@ syndicate:
 
 What I've been listening to this month.
 
-![Monthly Mixtape YYYY-MM](/images/mixtapes/YYYY-MM.png)
+![Monthly Mixtape YYYY-MM](/images/mixtapes/YYYY-MM.webp)
 
 1. song - artist
 2. song - artist

@@ -5,7 +5,7 @@
   <div class="e-content entry flow">
 
     {% if page.i_image %}
-    <img src="{{ page.i_image }}" alt="{{ page.short_title | default: page.title }}" class="banner-image"{% if page.i_image_width %} width="{{ page.i_image_width }}" height="{{ page.i_image_height }}"{% endif %} loading="eager" fetchpriority="high" />
+    <img src="{{ page.i_image | replace: '.png', '.webp' }}" alt="{{ page.short_title | default: page.title }}" class="banner-image"{% if page.i_image_width %} width="{{ page.i_image_width }}" height="{{ page.i_image_height }}"{% endif %} loading="eager" fetchpriority="high" />
     {% endif %}
 
     {% if page.i_url %}
