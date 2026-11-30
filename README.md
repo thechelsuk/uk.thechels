@@ -65,7 +65,7 @@ Using configuration yml, navigation is provided by three collections for `header
 
 - Monthly, create a mixtape running the shortcut
 - Open the produced and resize to 832px width
-- Copy the image to the`image/mixtapes/` folder ensuring the name matches the format `yyyy-MM.png`
+- Convert the image to WebP and copy it to the `images/mixtapes/` folder, ensuring the name matches the format `yyyy-MM.webp` (the posts link to the `.webp`; no PNG is kept)
 - Push a commit to Prod
 
 ### Add a Film
