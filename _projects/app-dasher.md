@@ -2,7 +2,7 @@
 layout: projects
 title: "Dasher - TV Dashboard"
 seo_title: "Dasher - Apple TV Dashboard for Cameras, Weather, Feeds and Calendar"
-seo_description: "Dasher puts a HomeKit camera, Apple Weather, your calendar, RSS feeds, GitHub alerts and Apple Music on one Apple TV dashboard. Free, no ads, no accounts."
+seo_description: "Dasher puts a HomeKit camera, Apple Weather, your calendar, RSS feeds, GitHub alerts and Apple Music on one Apple TV dashboard. Free to download, no ads."
 permalink: /projects/dasher
 class: applications
 i_name: Coming soon to the App Store
@@ -37,7 +37,8 @@ Dasher turns your Apple TV into a calm dashboard for the living room or kitchen:
 - A 4 by 3 grid: touch and hold a tile to move it, tap it to change its size or what it shows.
 - Smart stacks: several tiles in one place take turns, and a tile with something new comes to the front.
 - A news ticker along the bottom, with today's posts from up to five feeds.
-- Four themes: Ink and orange, Graphite and sage, Plum and peach, and Christmas, with tinsel, fairy lights and baubles.
+- Themes: Ink and orange comes free. The Themes unlock adds Graphite and sage, Plum and peach, and Christmas, with tinsel, fairy lights and baubles, plus a theme of your own.
+- Fireplace: a crackling log fire tile, with the Fireplace unlock.
 - Private by design: no ads, no accounts, no tracking and no servers of its own. GitHub tokens are kept encrypted in your private iCloud and only ever sent to GitHub.
 - [App Privacy Policy](/app/privacy).
 
@@ -45,7 +46,7 @@ Dasher turns your Apple TV into a calm dashboard for the living room or kitchen:
 
 ### How much does Dasher cost?
 
-Nothing. It's free, with no ads and no accounts. There's an optional tip jar if you'd like to say thanks; it unlocks nothing.
+Dasher is free to download, with no ads and no accounts, and every tile but the fireplace is free. Two optional one-off unlocks cost £1.99 each: Themes adds three more themes and one of your own, and Fireplace adds a log fire tile. They work on your Apple TV too, and with Family Sharing. There's also a tip jar, which unlocks nothing.
 
 ### What do I need?
 
