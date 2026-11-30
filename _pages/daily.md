@@ -4,7 +4,7 @@ title: Daily Briefing and Updates
 seo_title: "Daily Briefing - Weather, News, Quotes and Updates"
 seo_description: "Today's automated daily briefing: local weather, MI5 threat level, football fixtures, stocks, top news, word of the day, quotes and a Countdown puzzle."
 permalink: /daily
-date: 2026-11-29
+date: 2026-11-30
 last_modified_at: "2026-10-16"
 ---
 
@@ -13,108 +13,96 @@ last_modified_at: "2026-10-16"
 _Good Morning, Here is your daily briefing..._
 
 <!-- weather_marker starts -->
+## On Monday, 30 November 2026
 
-## On Sunday, 29 November 2026
-
-- The average temperature today is 11.36˚C,
-- With highs of 11.96˚C and lows of 10.67˚C,
-- It may feel like 10.61˚C with scattered clouds
-- The wind speed is 5.66m/s and visibility is 10000m
-- The pressure is 1019hPa and humidity is 79%
-- The sun will rise at 07:50 and set at 16:03
+- The average temperature today is 12.56˚C,
+- With highs of 13.17˚C and lows of 12.05˚C,
+- It may feel like 12.12˚C with light intensity drizzle rain
+- The wind speed is 7.72m/s and visibility is 10000m
+- The pressure is 1016hPa and humidity is 86%
+- The sun will rise at 07:51 and set at 16:02
 
 <!-- weather_marker ends -->
 
 ### MI5 Status
 
 <!-- threat_marker starts -->
-
 - The current threat level is <span class="highlighter">SEVERE</span>
-- It has been 213 days since the last change (2026-04-30)
+- It has been 214 days since the last change (2026-04-30)
 
 <!-- threat_marker ends -->
 
 ### Today's tasks
 
 <!-- task_marker starts -->
-
 - No tasks today
-
 <!-- task_marker ends -->
 
 ### Daily Doctrine
 
 <!-- doctrine_marker starts -->
-
-> Set exceptional standards.
-
+> Be a learning individual.
 <!-- doctrine_marker ends -->
 
 ### Fixture List
 
 <!-- fixture_marker starts -->
-
-- Swansea City v Cardiff City
-- Everton v Liverpool
-- Manchester United U21 v Crystal Palace U21
-- Brighton & Hove Albion v Newcastle United
-- Crystal Palace v Hull City
-- Fulham v AFC Bournemouth
-- Sunderland v Tottenham Hotspur
-- Arsenal v Manchester City
-
+- Everton U21 v Leeds United U21
+- England Women U23 v Belgium Women U23
 <!-- fixture_marker ends -->
 
 ### Stocks
 
 <!-- stocks_marker starts -->
 
-- VWRL.L : 133.5399932861328
-- ^FTSE : 10698.7998046875
-- ^FTMC : 24314.69921875
+- VWRL.L : 135.30999755859375 
+- ^FTSE : 10695.16015625 
+- ^FTMC : 24116.41015625 
 
 <!-- stocks_marker ends -->
 
 ### Just for fun
 
 <!-- jokes_marker starts -->
-
-> What did the cannibal eat for lunch? - Whoever they were meat-ing.
-
+> Why did the Jazzman cross the road? To get from A to B flat 6th.
 <!-- jokes_marker ends -->
 
 ### Top News
 
 <!-- news_marker starts -->
-
-- Polish weather agency issues frost warnings as temperatures in southern regions drop to -17°C (Euronews, [51 minutes ago](https://www.euronews.com/2026/11/29/polish-weather-agency-issues-frost-warnings-as-temperatures-in-southern-regions-drop-to-17))
-- Swiss voters set to ease arms export rules in tightly contested referendum, polling forecast says (Euronews, [1 hours ago](https://www.euronews.com/2026/11/29/swiss-voters-set-to-ease-arms-export-rules-in-tightly-contested-referendum-polling-forecas))
-- Spain’s far right edges towards power as voters go to the polls (FT, [1 hours ago](https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8?syn-25a6b1a6=1))
-- Europe needs to learn to choose greed over fear (FT, [1 hours ago](https://www.ft.com/content/99ba356f-6c2f-4459-bf63-a413af583214?syn-25a6b1a6=1))
-- Democrats to target tax loophole beloved by US tech billionaires (FT, [2 hours ago](https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?syn-25a6b1a6=1))
-- Pakistan sends its troops to help defend Saudi Arabia as Houthis ramp up attacks (Euronews, [2 hours ago](https://www.euronews.com/2026/11/29/pakistan-sends-its-troops-to-help-defend-saudi-arabia-as-houthis-ramp-up-attacks))
-- Spanish election: A sharp shift to the right? It depends, writes our Europe Editor (Euronews, [2 hours ago](https://www.euronews.com/2026/11/29/spanish-election-a-sharp-shift-to-the-right-it-depends-writes-our-europe-editor))
-- Spain's Sánchez and Feijóo vote in Madrid, urge massive election turnout (Euronews, [2 hours ago](https://www.euronews.com/2026/11/29/spains-sanchez-and-feijoo-vote-in-madrid-urge-massive-election-turnout))
-- Closed Milan shops turned into low-cost homes amid Italy's housing crisis (Euronews, [3 hours ago](https://www.euronews.com/2026/11/29/closed-milan-shops-turned-into-low-cost-homes-amid-italys-housing-crisis))
-- Latest news bulletin November 29th, 2026 – Midday (Euronews, [3 hours ago](https://www.euronews.com/video/2026/11/29/latest-news-bulletin-november-29th-2026-midday))
-- South Sudan registers voters for its first-ever election (Euronews, [3 hours ago](https://www.euronews.com/2026/11/29/south-sudan-registers-voters-for-its-first-ever-election))
-- Bus display knows its name, but not when any services are arriving (Register, [3 hours ago](https://www.theregister.com/offbeat/2026/11/29/bus-display-knows-its-name-but-not-when-any-services-are-arriving/5312337))
-- Spain starts to vote in an election focused on housing issues and potential conservative gains (Euronews, [4 hours ago](https://www.euronews.com/2026/11/29/spain-starts-to-vote-in-an-election-focused-on-housing-issues-and-potential-far-right-gain))
-- BOFH: I've started, so I'll blame someone else (Register, [5 hours ago](https://www.theregister.com/bofh/2026/11/29/bofh-ive-started-so-ill-blame-someone-else/5312478))
-- Inside the life of Livia Peng (CFC, [5 hours ago](https://www.chelseafc.com/en/news/article/inside-the-life-of-livia-peng))
-- Internationals: Hamano helps Japan fight back against Brazil (CFC, [5 hours ago](https://www.chelseafc.com/en/news/article/internationals-hamano-helps-japan-fight-back-against-brazil))
-- The Daily Hilario: Sunday (WAGNH, [5 hours ago](https://weaintgotnohistory.sbnation.com/bobby-ramblings/174427/the-daily-hilario-november-29th))
-- Beach Boys co-founder and lead singer on 'Surfin USA' and other hits, Mike Love dies at 85 (Euronews, [6 hours ago](https://www.euronews.com/2026/11/29/beach-boys-co-founder-and-lead-singer-on-surfin-usa-mike-love-dies-at-85))
-- Xabi Alonso: Solutions have to come from us (CFC, [6 hours ago](https://www.chelseafc.com/en/news/article/xabi-alonso-solutions-have-to-come-from-us))
-- Nottingham Forest 3-2 Chelsea, Player Ratings: Emegha emerges; everyone else enrages (WAGNH, [8 hours ago](https://weaintgotnohistory.sbnation.com/premier-league/174430/nottingham-forest-3-2-chelsea-player-ratings-emegha-emerges-everyone-else-enrages))
-- AI disruption prompts US law firms to delay private equity deals (FT, [9 hours ago](https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1))
-- Back when Big Tech was good (FT, [9 hours ago](https://www.ft.com/content/3abe586a-1fc0-4f8d-8509-a29928c5b8da))
-- Google DeepMind chief says recent leap in AI capabilities is from self-improvement (FT, [9 hours ago](https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1))
-- Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’ (FT, [9 hours ago](https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a))
-- Football hospitality: Two Blue Friday offers for Premier League tickets for Chelsea vs Crystal Palace (CFC, [10 hours ago](https://www.chelseafc.com/en/news/article/football-hospitality-two-blue-friday-offers-for-premier-league-tickets))
-- Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid (FT, [16 hours ago](https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1))
-- Internationals: Buchanan books World Cup place (CFC, [18 hours ago](https://www.chelseafc.com/en/news/article/internationals-buchanan-books-world-cup-place))
-- The Russian billionaire with a secret stake in Tether (FT, [21 hours ago](https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1))
+- Europe has 12-18 months to catch up with US and China in AI race, says EU envoy (Euronews, [25 minutes ago](https://www.euronews.com/2026/11/30/europe-has-12-18-months-to-catch-up-with-us-and-china-in-ai-race-says-eu-envoy))
+- Russian Post hacking defendant ordered to undergo psychiatric treatment (Register, [35 minutes ago](https://www.theregister.com/security/2026/11/30/russian-post-hacking-defendant-ordered-to-undergo-psychiatric-treatment/5313391))
+- US tech stocks rise at end of bruising month (FT, [49 minutes ago](https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1))
+- Sarkozy loses appeal in Libyan corruption case (FT, [51 minutes ago](https://www.ft.com/content/63307125-7b79-4d9d-9d6f-ace96a7b0593?syn-25a6b1a6=1))
+- AI barely dents mobile traffic as Ericsson warns of heavier demands ahead (Register, [1 hours ago](https://www.theregister.com/networks/2026/11/30/ai-barely-dents-mobile-traffic-as-ericsson-warns-of-heavier-demands-ahead/5313321))
+- 'A bad day, a big loss': Europe's socialists in mourning over Sánchez's defeat (Euronews, [1 hours ago](https://www.euronews.com/2026/11/30/a-bad-day-a-big-loss-europes-socialists-in-mourning-over-sanchezs-defeat))
+- Anthropic delays next model launch to improve safety (FT, [1 hours ago](https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73?syn-25a6b1a6=1))
+- Trump family’s WLFI token sinks to record low amid scrutiny of financing (FT, [1 hours ago](https://www.ft.com/content/e88ef6dd-2cfe-425e-9e27-e8927443e031?syn-25a6b1a6=1))
+- Planning a European holiday in 2027? These are the new travel rules and taxes to know about (Euronews, [2 hours ago](https://www.euronews.com/2026/11/30/planning-a-european-holiday-in-2027-these-are-the-new-travel-rules-and-taxes-to-know-about))
+- Microsoft keeps Agent Framework offline after malware mess (Register, [2 hours ago](https://www.theregister.com/cyber-crime/2026/11/30/microsoft-keeps-agent-framework-offline-after-malware-mess/5313365))
+- Heavy snowfall causes travel chaos and power outages across Bulgaria (Euronews, [2 hours ago](https://www.euronews.com/video/2026/11/30/heavy-snowfall-causes-travel-chaos-and-power-outages-across-bulgaria))
+- Norway's biggest universities resist an identity crisis made in America (Register, [2 hours ago](https://www.theregister.com/security/2026/11/30/norways-biggest-universities-resist-an-identity-crisis-made-in-america/5313264))
+- Russia extends gas supply deal with Türkiye as EU phases out Russian imports (Euronews, [2 hours ago](https://www.euronews.com/2026/11/30/russia-extends-gas-supply-deal-with-turkiye-as-eu-phases-out-russian-imports))
+- Judi Dench and Cate Blanchett among actors urging UK government to take action on ‘malicious’ AI deepfakes (Euronews, [2 hours ago](https://www.euronews.com/2026/11/30/judi-dench-and-cate-blanchett-among-actors-urging-uk-government-to-take-action-on-maliciou))
+- Swedish lawmakers elect Ulf Kristersson to second term as prime minister (Euronews, [2 hours ago](https://www.euronews.com/2026/11/30/swedish-lawmakers-elect-ulf-kristersson-to-second-term-as-prime-minister))
+- Spain’s coalition talks to hinge on far-right immigration demands (FT, [2 hours ago](https://www.ft.com/content/516b5a4f-018b-42d7-b8b7-300a1541d3fb?syn-25a6b1a6=1))
+- OSCE seeks to elect its presidency amid war and mistrust (Euronews, [2 hours ago](https://www.euronews.com/2026/11/30/osce-seeks-to-elect-its-presidency-amid-war-and-mistrust))
+- Video emerges of arrested French athletes waving flag on Chile's Atacama Giant hill (Euronews, [2 hours ago](https://www.euronews.com/video/2026/11/30/video-emerges-of-arrested-french-athletes-waving-flag-on-chiles-atacama-giant-hill))
+- Google halts Belgian data centre works after officials cite "illegal construction" (Euronews, [3 hours ago](https://www.euronews.com/video/2026/11/30/google-halts-belgian-data-centre-works-after-officials-cite-illegal-construction))
+- The computer that brought business into the digital age turns 75 (Register, [3 hours ago](https://www.theregister.com/offbeat/2026/11/30/the-computer-that-brought-business-into-the-digital-age-turns-75/5313314))
+- Ofcom slaps porn providers with £875K in fines for skipping age checks (Register, [3 hours ago](https://www.theregister.com/security/2026/11/30/ofcom-slaps-porn-providers-with-875k-in-fines-for-skipping-age-checks/5313325))
+- Europe’s far right will not revive fascism (FT, [4 hours ago](https://www.ft.com/content/63e1380c-dff6-48ce-aa35-b8495ac3a59f?syn-25a6b1a6=1))
+- Pop!_OS 26.04 is here – for new installs, anyway (Register, [5 hours ago](https://www.theregister.com/os-platforms/2026/11/30/pop_os-2604-is-here-for-new-installs-anyway/5312349))
+- Nvidia’s Huang heads to Washington facing tough questions (FT, [5 hours ago](https://www.ft.com/content/ceb9b791-b771-44d5-9b79-39f11c67af47?syn-25a6b1a6=1))
+- UK.gov awards scandal-hit Fujitsu £9.5M to prop up 'critical' 52-year-old police tech for 1 more year (Register, [5 hours ago](https://www.theregister.com/public-sector/2026/11/30/ukgov-awards-scandal-hit-fujitsu-95m-to-prop-up-critical-52-year-old-police-tech-for-1-more-year/5313286))
+- Jensen's 11-day vacation woke people up to the fragility of the AI industry (Register, [6 hours ago](https://www.theregister.com/ai-and-ml/2026/11/30/jensens-11-day-vacation-woke-people-up-to-the-fragility-of-the-ai-industry/5312215))
+- Why put datacenters in space when you could microwave a hole in the ground? (Register, [7 hours ago](https://www.theregister.com/columnists/2026/11/30/why-put-datacenters-in-space-when-you-could-microwave-a-hole-in-the-ground/5312475))
+- The Daily Hilario: Monday (WAGNH, [8 hours ago](https://weaintgotnohistory.sbnation.com/bobby-ramblings/174442/the-daily-hilario-november-30th))
+- Xabi Alonso sees only one way to fix Chelsea, ‘to work and try again’ (WAGNH, [11 hours ago](https://weaintgotnohistory.sbnation.com/premier-league/174446/xabi-alonso-sees-only-one-way-to-fix-chelsea-to-work-and-try-again))
+- Saudi Arabia at war (FT, [11 hours ago](https://www.ft.com/content/704f876a-6a9e-4ddd-9f5c-c50d78eaa7eb?syn-25a6b1a6=1))
+- Warsh needs to end the ‘Fed put’ (FT, [11 hours ago](https://www.ft.com/content/5507b51f-d06e-4eb3-b618-df5e28fbc10f?syn-25a6b1a6=1))
+- The brawny ‘man of action’ who beat Sánchez (FT, [12 hours ago](https://www.ft.com/content/3e6d3316-0063-4b69-b650-56c65c59b48c?syn-25a6b1a6=1))
+- Chelsea vs Crystal Palace preview: TV channel, kick-off time and how to watch (CFC, [23 hours ago](https://www.chelseafc.com/en/news/article/chelsea-vs-crystal-palace-preview-tv-channel-kick-off-time-and-how-to-watch))
 
 <!-- news_marker ends -->
 
@@ -122,7 +110,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- word_marker starts -->
 
-> Titanic clause - noun: A provision in a will specifying how an estate is to be distributed if the intended beneficiaries die before they can inherit, especially in a common disaster.
+ > yaffle - verb tr., intr.: To eat, especially noisily or greedily.
 
 <!-- word_marker ends -->
 
@@ -130,38 +118,35 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- quote_marker starts -->
 
-> A great ScrumMaster will become dispensable and wanted by the team - Geoff Watts
+> Leadership is the art of giving people a platform for spreading ideas that work. - Seth Godin
 
 <!-- quote_marker ends -->
 
 ### Oblique Strategies
 
 <!-- eno_marker starts -->
-
-> Use filters
+> Don't be afraid of things because they're easy to do
 
 <!-- eno_marker ends -->
 
 ### Film Archive
 
 <!-- film_marker starts -->
-
-- Mission Impossible: Dead Reckoning Part One (2023) (Rated: 3)
-- Released in 2023
-- Summary: N/A
-
+- Disturbia (Rated: 7)
+- Released in 2007
+- Summary: A bored teenager under house arrest starts spying on his neighbors and discovers one of them might be a serial killer.
 <!-- film_marker ends -->
 
 ### Countdown Numbers
 
 <!-- game_marker starts -->
 
-- Target: 860, using [5, 9, 10, 25, 50, 100]
-- Answer: 42 solutions.
+- Target: 179, using [4, 4, 10, 50, 75, 100]
+- Answer: 11 solutions.
 
 - <details><summary><code>Solution</code></summary>
 
-  Solution: ( 100 - ( 50 - 25 ) / 5 - 9 ) x 10
+  Solution: 50 / 10 + 100 + 75 - 4 / 4
 
    </details>
 
@@ -170,11 +155,9 @@ _Good Morning, Here is your daily briefing..._
 ### 5 Random Blogroll Links
 
 <!-- blogroll_marker starts -->
-
-- Six Colors [URL](https://sixcolors.com/?feed=json) [Feed](https://sixcolors.com/feed.json)
-- Beard FM [URL](https://beard.fm/blog/) [Feed](https://beard.fm/blog?format=rss)
-- ollicle.com [URL](https://ollicle.com/) [Feed](https://ollicle.com/feed.xml)
-- Manu [URL](https://manuelmoreale.com/) [Feed](https://manuelmoreale.com/feed/rss)
-- Open Web Advocacy [URL](https://open-web-advocacy.org/) [Feed](https://open-web-advocacy.org/feed.xml)
-
+- Dave Kiss [URL](https://davekiss.com/) [Feed](https://davekiss.com/blog.rss)
+- Shekhar Gulati [URL](https://shekhargulati.com/) [Feed](https://shekhargulati.com/feed/)
+- WebKit [URL](https://webkit.org/) [Feed](https://www.webkit.org/feed/)
+- Dalan Mendonca [URL](https://dalanmendonca.com/) [Feed](https://dalanmendonca.com/rss-all.xml)
+- Brendan Dawes [URL](http://brendandawes.com/blog) [Feed](http://brendandawes.com/blog/feed)
 <!-- blogroll_marker ends -->
