@@ -13,6 +13,7 @@ last_modified_at: "2026-10-16"
 _Good Morning, Here is your daily briefing..._
 
 <!-- weather_marker starts -->
+
 ## On Monday, 30 November 2026
 
 - The average temperature today is 12.56˚C,
@@ -27,6 +28,7 @@ _Good Morning, Here is your daily briefing..._
 ### MI5 Status
 
 <!-- threat_marker starts -->
+
 - The current threat level is <span class="highlighter">SEVERE</span>
 - It has been 214 days since the last change (2026-04-30)
 
@@ -35,41 +37,50 @@ _Good Morning, Here is your daily briefing..._
 ### Today's tasks
 
 <!-- task_marker starts -->
+
 - No tasks today
+
 <!-- task_marker ends -->
 
 ### Daily Doctrine
 
 <!-- doctrine_marker starts -->
+
 > Be a learning individual.
+
 <!-- doctrine_marker ends -->
 
 ### Fixture List
 
 <!-- fixture_marker starts -->
+
 - Everton U21 v Leeds United U21
 - England Women U23 v Belgium Women U23
+
 <!-- fixture_marker ends -->
 
 ### Stocks
 
 <!-- stocks_marker starts -->
 
-- VWRL.L : 135.30999755859375 
-- ^FTSE : 10695.16015625 
-- ^FTMC : 24116.41015625 
+- VWRL.L : 135.30999755859375
+- ^FTSE : 10695.16015625
+- ^FTMC : 24116.41015625
 
 <!-- stocks_marker ends -->
 
 ### Just for fun
 
 <!-- jokes_marker starts -->
+
 > Why did the Jazzman cross the road? To get from A to B flat 6th.
+
 <!-- jokes_marker ends -->
 
 ### Top News
 
 <!-- news_marker starts -->
+
 - Europe has 12-18 months to catch up with US and China in AI race, says EU envoy (Euronews, [25 minutes ago](https://www.euronews.com/2026/11/30/europe-has-12-18-months-to-catch-up-with-us-and-china-in-ai-race-says-eu-envoy))
 - Russian Post hacking defendant ordered to undergo psychiatric treatment (Register, [35 minutes ago](https://www.theregister.com/security/2026/11/30/russian-post-hacking-defendant-ordered-to-undergo-psychiatric-treatment/5313391))
 - US tech stocks rise at end of bruising month (FT, [49 minutes ago](https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1))
@@ -110,7 +121,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- word_marker starts -->
 
- > yaffle - verb tr., intr.: To eat, especially noisily or greedily.
+> yaffle - verb tr., intr.: To eat, especially noisily or greedily.
 
 <!-- word_marker ends -->
 
@@ -125,6 +136,7 @@ _Good Morning, Here is your daily briefing..._
 ### Oblique Strategies
 
 <!-- eno_marker starts -->
+
 > Don't be afraid of things because they're easy to do
 
 <!-- eno_marker ends -->
@@ -132,9 +144,11 @@ _Good Morning, Here is your daily briefing..._
 ### Film Archive
 
 <!-- film_marker starts -->
+
 - Disturbia (Rated: 7)
 - Released in 2007
 - Summary: A bored teenager under house arrest starts spying on his neighbors and discovers one of them might be a serial killer.
+
 <!-- film_marker ends -->
 
 ### Countdown Numbers
@@ -155,9 +169,11 @@ _Good Morning, Here is your daily briefing..._
 ### 5 Random Blogroll Links
 
 <!-- blogroll_marker starts -->
+
 - Dave Kiss [URL](https://davekiss.com/) [Feed](https://davekiss.com/blog.rss)
 - Shekhar Gulati [URL](https://shekhargulati.com/) [Feed](https://shekhargulati.com/feed/)
 - WebKit [URL](https://webkit.org/) [Feed](https://www.webkit.org/feed/)
 - Dalan Mendonca [URL](https://dalanmendonca.com/) [Feed](https://dalanmendonca.com/rss-all.xml)
 - Brendan Dawes [URL](http://brendandawes.com/blog) [Feed](http://brendandawes.com/blog/feed)
+
 <!-- blogroll_marker ends -->
