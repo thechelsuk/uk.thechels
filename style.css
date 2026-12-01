@@ -525,8 +525,8 @@ body {
     }
 }
 
-/* Five links and five buttons don't fit one phone-width row: the picker
-   sits top right and the links get their own row underneath. */
+/* Five links and five buttons don't fit one phone-width row, so the picker
+   sits vertically centered at the right edge of the header. */
 @media (max-width: 640px) {
     .band {
         --band-h: 236px;
@@ -554,7 +554,12 @@ body {
     }
 
     .theme {
-        margin-left: auto;
+        position: absolute;
+        top: 50%;
+        right: 0.5em;
+        flex-direction: column;
+        margin-left: 0;
+        transform: translateY(-50%);
 
         button {
             width: 28px;
@@ -570,6 +575,7 @@ body {
 
     .band-body {
         gap: 14px;
+        padding-right: 48px;
     }
 
     .band-avatar {
