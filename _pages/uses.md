@@ -14,7 +14,7 @@ last_modified_at: "2026-10-04"
 - iPad Pro 11 inch - 4th generation, with Apple Pencil, Magic Keyboard.
 - M4 Mac Mini
   - Logitech MX Master 3 Wireless Mouse,
-  - RK ROYAL KLUDGE NK80 Wireless Mechanical Keyboard.
+  - [RK ROYAL KLUDGE NK80 Wireless Mechanical Keyboard](https://rkgamingstore.com/discount/thechelsuk?redirect=/products/n80-low-profile-keyboard&_pos=1&_sid=01bb51dde&_ss=r&aff=1218).
   - Dell S3422DWG 34 inch WQHD Monitor.
   - LG UltraWide U6 34U640B 34 inch WQHD Monitor.
 - Raspberry Pi 400 running Homebridge
@@ -60,3 +60,5 @@ As well as the usual banking, utility, and home apps for the services I use, plu
 - Pink Lady Apples
 - Blueberries
 - Mythos
+
+_Please note that I may receive a commission for purchases made through links and codes on this page. I only share products and services that I personally use and recommend._
