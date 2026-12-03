@@ -11,7 +11,6 @@ title: "The RK N80, and Why the M87 Might be Next"
 date: 2026-12-03
 seo_title: "Some thoughts on my Royal Kludge N80 keyboard, and why the M87 might be the one I'm buying next."
 seo_description: "I've been using the Royal Kludge N80 as my main keyboard for a while now, and I really like it. Mine is the Sandy Grey one, and it looks lovely on the desk. It's understated and it doesn't shout 'gamer' but has a lovely mechanical feel and sound."
-
 ---
 
 ![RK N80 sandy grey](/images/n80-Mechanical-Keyboard.webp)
@@ -40,4 +39,4 @@ The trade-off is that I'll lose that low, laptop-like feel. I'm curious to see w
 
 If you want something slim and comfortable for working all day, go for the N80. If you'd rather have a proper full-height keyboard with loads of battery and a few extra toys, the M87 looks like the better bet.
 
-*This post contains affiliate links. If you buy through them, or use my code **thechelsuk** at checkout, I may earn a small commission at no extra cost to you.*
+_This post contains affiliate links. If you buy through them, or use my code **thechelsuk** at checkout, I may earn a small commission at no extra cost to you._
