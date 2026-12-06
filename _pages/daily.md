@@ -4,7 +4,7 @@ title: Daily Briefing and Updates
 seo_title: "Daily Briefing - Weather, News, Quotes and Updates"
 seo_description: "Today's automated daily briefing: local weather, MI5 threat level, football fixtures, stocks, top news, word of the day, quotes and a Countdown puzzle."
 permalink: /daily
-date: 2026-12-05
+date: 2026-12-06
 last_modified_at: "2026-10-16"
 ---
 
@@ -13,126 +13,99 @@ last_modified_at: "2026-10-16"
 _Good Morning, Here is your daily briefing..._
 
 <!-- weather_marker starts -->
+## On Sunday, 06 December 2026
 
-## On Saturday, 05 December 2026
-
-- The average temperature today is 11.48˚C,
-- With highs of 11.96˚C and lows of 10.94˚C,
-- It may feel like 10.93˚C with scattered clouds
-- The wind speed is 3.09m/s and visibility is 8000m
-- The pressure is 1033hPa and humidity is 86%
-- The sun will rise at 07:58 and set at 15:59
+- The average temperature today is 10.27˚C,
+- With highs of 10.75˚C and lows of 9.36˚C,
+- It may feel like 9.6˚C with broken clouds
+- The wind speed is 1.54m/s and visibility is 7000m
+- The pressure is 1039hPa and humidity is 86%
+- The sun will rise at 08:00 and set at 15:58
 
 <!-- weather_marker ends -->
 
 ### MI5 Status
 
 <!-- threat_marker starts -->
-
 - The current threat level is <span class="highlighter">SEVERE</span>
-- It has been 219 days since the last change (2026-04-30)
+- It has been 220 days since the last change (2026-04-30)
 
 <!-- threat_marker ends -->
 
 ### Today's tasks
 
 <!-- task_marker starts -->
-
 - No tasks today
-
 <!-- task_marker ends -->
 
 ### Daily Doctrine
 
 <!-- doctrine_marker starts -->
-
-> Be a learning individual.
-
+> Move fast.
 <!-- doctrine_marker ends -->
 
 ### Fixture List
 
 <!-- fixture_marker starts -->
-
-- Bolton Wanderers v Blackburn Rovers
-- Middlesbrough v Derby County
-- Watford v Millwall
-- Gateshead v Hornchurch
-- Chelsea v Liverpool
-- Dover Athletic v Leicester City
-- England Women v Ukraine Women
-- Nottingham Forest v Brighton & Hove Albion
-- Barrow AFC v Kidderminster Harriers
-- Brentford v Manchester City
-
+- Burnley v Preston North End
+- Salisbury FC v Blackpool
+- Everton v Fulham
+- Newcastle United v Sunderland
+- AFC Fylde v Luton Town
+- Crewe Alexandra v Plymouth Argyle
+- Tottenham Hotspur v Arsenal
+- Plymouth Parkway v Barnet
 <!-- fixture_marker ends -->
 
 ### Stocks
 
 <!-- stocks_marker starts -->
 
-- VWRL.L : 135.99000549316406
-- ^FTSE : 10976.2998046875
-- ^FTMC : 24476.69921875
+- VWRL.L : 135.99000549316406 
+- ^FTSE : 10976.2998046875 
+- ^FTMC : 24476.69921875 
 
 <!-- stocks_marker ends -->
 
 ### Just for fun
 
 <!-- jokes_marker starts -->
-
-> The police came round the other day saying they had reports our pet dog had been chasing the local kids on roller skates, funny I said, our dog does not own any roller skates.
-
+> It is an awful time in the hairdresser industry with so many cuts.
 <!-- jokes_marker ends -->
 
 ### Top News
 
 <!-- news_marker starts -->
-
-- Excel world title changes hands with less than a minute on the clock (Register, [17 minutes ago](https://www.theregister.com/offbeat/2026/12/05/excel-world-title-changes-hands-with-less-than-a-minute-on-the-clock/5314686))
-- Canadian PM to receive Charlemagne Prize for strengthening EU ties (Euronews, [27 minutes ago](https://www.euronews.com/2026/12/05/canadian-pm-to-receive-charlemagne-prize-for-strengthening-eu-ties))
-- An EU leader with no English? Spain's Feijóo divides opinion online (Euronews, [38 minutes ago](https://www.euronews.com/2026/12/05/an-eu-leader-with-no-english-spains-feijoo-divides-opinion-online))
-- Uzbekistan’s ruling party adopts new name, leadership and programme (Euronews, [1 hours ago](https://www.euronews.com/2026/12/05/uzbekistans-ruling-party-adopts-new-name-leadership-and-programme))
-- EU says recent Russian attacks could be war crimes as strikes kill four in Ukraine (Euronews, [1 hours ago](https://www.euronews.com/2026/12/05/eu-says-recent-russian-attacks-could-be-war-crimes-as-strikes-kill-four-in-ukraine))
-- In-flight entertainment chickens out halfway to Doha (Register, [1 hours ago](https://www.theregister.com/offbeat/2026/12/05/in-flight-entertainment-chickens-out-halfway-to-doha/5314332))
-- Qatar Energy minister wishes he could erase 2026 from his memory as 'billions and billions' lost (Euronews, [1 hours ago](https://www.euronews.com/2026/12/05/qatar-energy-minister-wishes-he-could-erase-2026-from-his-memory-as-billions-and-billions-))
-- ‘Warren Buffett’s town’: Omaha grieves for its local hero (FT, [2 hours ago](https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6=1))
-- Xabi Alonso on Caicedo's role against Liverpool (CFC, [2 hours ago](https://www.chelseafc.com/en/news/article/xabi-alonso-on-caicedos-role-against-liverpool))
-- Qatar and partners are doing 'everything we can' to push peace process, as Doha Forum opens (Euronews, [2 hours ago](https://www.euronews.com/2026/12/05/qatar-and-partners-are-doing-everything-we-can-to-push-peace-process-as-doha-forum-opens))
-- US pilot rescued after F-16 fighter jet downed near Iran (FT, [2 hours ago](https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1))
-- China tunnel fire kills 26 in world's deadliest such blaze in years (Euronews, [2 hours ago](https://www.euronews.com/2026/12/05/china-tunnel-fire-kills-26-in-worlds-deadliest-such-blaze-in-years))
-- Chelsea vs. Liverpool, Premier League: Confirmed lineups; how to watch (WAGNH, [2 hours ago](https://weaintgotnohistory.sbnation.com/premier-league/174605/chelsea-vs-liverpool-premier-league-confirmed-lineups-how-to-watch))
-- Confirmed Chelsea line up vs Liverpool (CFC, [3 hours ago](https://www.chelseafc.com/en/news/article/confirmed-chelsea-line-up-vs-liverpool-dec-5))
-- Latest news bulletin December 5th, 2026 – Midday (Euronews, [3 hours ago](https://www.euronews.com/video/2026/12/05/latest-news-bulletin-december-5th-2026-midday))
-- Off the Record: The death of the European socialist (Euronews, [4 hours ago](https://www.euronews.com/2026/12/05/off-the-record-the-death-of-the-european-socialist))
-- UK spy chief warns over Russian use of AI for ‘cognitive warfare’ (FT, [4 hours ago](https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1))
-- Trump names Mike Waltz as new White House press secretary (Euronews, [4 hours ago](https://www.euronews.com/2026/12/05/trump-names-mike-waltz-as-new-white-house-press-secretary))
-- MPs probe the price of Britain's AI infrastructure ambitions (Register, [4 hours ago](https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647))
-- Chelsea fans’ preferred lineup against Liverpool: Estêvão and Mike Penders, but not Cole Palmer (WAGNH, [5 hours ago](https://weaintgotnohistory.sbnation.com/premier-league/174601/chelsea-fans-preferred-lineup-against-liverpool-estevao-and-mike-penders-but-not-cole-palmer))
-- The Daily Hilario: Saturday (WAGNH, [6 hours ago](https://weaintgotnohistory.sbnation.com/bobby-ramblings/174584/the-daily-hilario-december-5th))
-- Alonso on Acheampong’s versatility and why Barco is ‘very close’ to starting (CFC, [6 hours ago](https://www.chelseafc.com/en/news/article/alonso-on-acheampongs-versatility-and-why-barco-is-very-close-to-starting))
-- Suffer more to savour more (FT, [9 hours ago](https://www.ft.com/content/62352e6f-d0b9-4ae3-9a33-17afac914d15?syn-25a6b1a6=1))
-- Warren Buffett and the triumph of the casino (FT, [9 hours ago](https://www.ft.com/content/ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac))
-- Jensen Huang’s closed-door House testimony: five takeaways (FT, [9 hours ago](https://www.ft.com/content/1e34bcd0-7762-42b4-a6a5-798f8aa55c15?syn-25a6b1a6=1))
-- Chelsea vs Liverpool: Key statistics and facts (CFC, [10 hours ago](https://www.chelseafc.com/en/news/article/chelsea-vs-liverpool-key-statistics-and-facts-26-27))
-- Nvidia filing delay raises new questions for chip group (FT, [11 hours ago](https://www.ft.com/content/a29e107f-268c-42ce-a8bb-24c6dea1d0cf?syn-25a6b1a6=1))
-- Chelsea vs. Liverpool, Premier League: Preview, team news, how to watch (WAGNH, [13 hours ago](https://weaintgotnohistory.sbnation.com/premier-league/174587/chelsea-vs-liverpool-premier-league-preview-team-news-how-to-watch))
-- Football hospitality tickets – Club Chelsea’s VIP Premier League package gifting is here (CFC, [14 hours ago](https://www.chelseafc.com/en/news/article/football-hospitality-tickets-club-chelseas-vip-premier-league-package))
-- Nvidia finds ‘material weaknesses’ in controls over financial reporting (FT, [15 hours ago](https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1))
-- Xabi Alonso issues update on Joao Pedro (CFC, [15 hours ago](https://www.chelseafc.com/en/news/article/xabi-alonso-issues-update-on-joao-pedro))
-- Anthropic and OpenAI systems vulnerable to Chinese state hackers (FT, [16 hours ago](https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1))
-- Attackers batter open source medical record system a day after bugs disclosed (Register, [16 hours ago](https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810))
-- Researchers try and pin down exactly how fickle AI is with its changing answers (Register, [17 hours ago](https://www.theregister.com/ai-and-ml/2026/12/04/researchers-try-and-pin-down-exactly-how-fickle-ai-is-with-its-changing-answers/5314777))
-- Alonso highlights Estevao’s magic and attacking duo’s influence (CFC, [19 hours ago](https://www.chelseafc.com/en/news/article/alonso-highlights-estevaos-magic-and-attacking-duos-influence))
-- FyshOS 0.1: A first glimpse of Tyde's all-new, all Go desktop (Register, [19 hours ago](https://www.theregister.com/os-platforms/2026/12/04/fyshos-01-a-first-glimpse-of-tydes-all-new-all-go-desktop/5314728))
-- Latest brain-reading LLM can see into your mind's eye with startling accuracy (Register, [20 hours ago](https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721))
-- Moscow summons UK and French envoys over alleged Macron-Burnham call (FT, [21 hours ago](https://www.ft.com/content/31220187-0c67-42e1-9c89-1e60438af139?syn-25a6b1a6=1))
-- Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness (Register, [21 hours ago](https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707))
-- Training gallery: Ready for Liverpool! (CFC, [21 hours ago](https://www.chelseafc.com/en/news/gallery/training-gallery-ready-for-liverpool))
-- How should Chelsea line up against Liverpool? (WAGNH, [21 hours ago](https://weaintgotnohistory.sbnation.com/premier-league/174580/how-should-chelsea-line-up-against-liverpool))
-- Microsoft updates Teams with unexpected meeting avoidance feature (Register, [22 hours ago](https://www.theregister.com/saas/2026/12/04/microsoft-updates-teams-with-unexpected-meeting-avoidance-feature/5314612))
-- Your coding agents are burying you in pull requests. Now what? (Register, [22 hours ago](https://www.theregister.com/ai-and-ml/2026/12/04/partner-content-your-coding-agents-are-burying-you-in-pull-requests-now-what/5312571))
-- Alonso on harnessing togetherness and winning energy (CFC, [22 hours ago](https://www.chelseafc.com/en/news/article/alonso-on-harnessing-togetherness-and-winning-energy))
+- Europe has 'no intention' of blockading Kaliningrad, French FM says (Euronews, [28 minutes ago](https://www.euronews.com/2026/12/06/europe-has-no-intention-of-blockading-kaliningrad-french-fm-says))
+- Judo: Japan sweeps all seven gold medals on Day Two of the Tokyo Grand Slam (Euronews, [35 minutes ago](https://www.euronews.com/2026/12/06/judo-japan-sweeps-all-seven-gold-medals-on-day-two-of-the-tokyo-grand-slam))
+- Moldova: Santa Claus parade marks opening of Chișinău Christmas market (Euronews, [49 minutes ago](https://www.euronews.com/video/2026/12/06/moldova-santa-claus-parade-marks-opening-of-chisinau-christmas-market))
+- Senate Democratic leader Schumer to step down in 2028 (FT, [58 minutes ago](https://www.ft.com/content/4ec5a740-74aa-4836-88b4-941e39672ed7?syn-25a6b1a6=1))
+- Qatar urges Europe to work together with the Gulf as one bloc during Doha Forum meetings (Euronews, [1 hours ago](https://www.euronews.com/2026/12/06/qatar-urges-europe-to-work-together-with-the-gulf-as-one-bloc-during-doha-forum-meetings))
+- Turkish Cypriots head to the polls in pivotal parliamentary and local elections (Euronews, [1 hours ago](https://www.euronews.com/2026/12/06/turkish-cypriots-head-to-the-polls-in-pivotal-parliamentary-and-local-elections))
+- Lisp machines refuse to stay consigned to the parentheses of history (Register, [2 hours ago](https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377))
+- Trump is running out of time in Iran as Democrats vow to defund his war (FT, [3 hours ago](https://www.ft.com/content/8fae43a8-84d9-4ec0-a460-ed6953e1e6c6?syn-25a6b1a6=1))
+- Latest news bulletin  December 6th, 2026 – Midday (Euronews, [3 hours ago](https://www.euronews.com/video/2026/12/06/latest-news-bulletin-december-6th-2026-midday))
+- A Wall Street flame-thrower learns the art of diplomacy (FT, [3 hours ago](https://www.ft.com/content/fce2a8dd-6945-4c78-804b-d2fff646dccd?syn-25a6b1a6=1))
+- David Ellison’s prized Warner Bros is having a bad year at the box office (FT, [3 hours ago](https://www.ft.com/content/e2be06a4-71d0-4119-8c47-4cf8c29f7789?syn-25a6b1a6=1))
+- Le Pen meets Italian PM Meloni as she eyes European alliances (Euronews, [3 hours ago](https://www.euronews.com/2026/12/06/le-pen-meets-italian-pm-meloni-as-she-eyes-european-alliances))
+- Five killed and 40 injured in Russian strikes on southeastern Ukraine (Euronews, [4 hours ago](https://www.euronews.com/2026/12/06/five-killed-and-40-injured-in-russian-strikes-on-southeastern-ukraine))
+- Revealed: Your Player of the Match against Liverpool! (CFC, [5 hours ago](https://www.chelseafc.com/en/news/article/revealed-your-player-of-the-match-against-liverpool))
+- Alonso: ‘This is what we want’ (WAGNH, [5 hours ago](https://weaintgotnohistory.sbnation.com/premier-league/174634/alonso-this-is-what-we-want))
+- The Daily Hilario: Sunday (WAGNH, [6 hours ago](https://weaintgotnohistory.sbnation.com/bobby-ramblings/174622/the-daily-hilario-december-6th))
+- Rivers and lakes may be overlooked reservoirs of antibiotic resistance, study warns (Euronews, [6 hours ago](https://www.euronews.com/2026/12/06/rivers-and-lakes-may-be-overlooked-reservoirs-of-antibiotic-resistance-study-warns))
+- Israel says its forces killed head of Hamas' military wing in Gaza (Euronews, [6 hours ago](https://www.euronews.com/2026/12/06/israel-says-its-forces-targeted-head-of-hamas-military-wing-in-gaza))
+- Buchanan lifts Concacaf W Championship trophy on night of mixed emotions for Blues (CFC, [6 hours ago](https://www.chelseafc.com/en/news/article/mixed-emotions-for-blues-in-concacaf-final))
+- Xabi Alonso on creating defensive stability and his Chelsea soldier (CFC, [7 hours ago](https://www.chelseafc.com/en/news/article/xabi-alonso-on-creating-defensive-stability-and-his-chelsea-soldier))
+- ‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk (FT, [9 hours ago](https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1))
+- Wall Street prepares to pull an all-nighter on stock trading (FT, [9 hours ago](https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1))
+- The mighty dollar is back (FT, [9 hours ago](https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1))
+- BCG ties promotions to Saudi relocation for Dubai staff (FT, [9 hours ago](https://www.ft.com/content/390aed63-e604-49b2-99e6-0aae0a1bac4f?syn-25a6b1a6=1))
+- The concert that pitted a hardline cleric against Iran’s president (FT, [9 hours ago](https://www.ft.com/content/192b11ca-fc9c-4efc-a87e-9a3789ba65a2?syn-25a6b1a6=1))
+- Internationals: Bronze hits England milestone amid World Cup joy and heartbreak (CFC, [14 hours ago](https://www.chelseafc.com/en/news/article/internationals-bronze-hits-england-milestone-amid-world-cup-joy-and))
+- Magnificent Moi: Alonso, Emegha and Lavia react to Caicedo's Liverpool masterclass (CFC, [14 hours ago](https://www.chelseafc.com/en/news/article/magnificent-moi-alonso-emegha-lavia-react-caicedo-liverpool-masterclass))
+- Match gallery: 35 photos of the Blues dismantling Liverpool (CFC, [20 hours ago](https://www.chelseafc.com/en/news/article/match-gallery-35-photos-of-the-blues-dismantling-liverpool))
+- Moises Caicedo on an ‘amazing’ win and his goal full of desire (CFC, [21 hours ago](https://www.chelseafc.com/en/news/article/moises-caicedo-on-an-amazing-win-and-his-goal-full-of-desire))
+- Chelsea 3-0 Liverpool, Premier League: Post-match reaction, ratings (WAGNH, [23 hours ago](https://weaintgotnohistory.sbnation.com/premier-league/174614/chelsea-3-0-liverpool-premier-league-post-match-reaction-ratings))
 
 <!-- news_marker ends -->
 
@@ -140,7 +113,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- word_marker starts -->
 
-> quiescency - noun: A state of rest, inactivity, or quietness.
+ > quiescency - noun: A state of rest, inactivity, or quietness.
 
 <!-- word_marker ends -->
 
@@ -148,38 +121,35 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- quote_marker starts -->
 
-> As a general rule of thumb, when benefits are not quantified at all, assume there are not any. - Tom DeMarco and Timothy Lister
+> After working for some years in the domains of large, multisite, and offshore development, we have distilled our experience and advice down to the following: Do not do it. - Bas Vodde and Craig Larman, Agile Trainers and Authors
 
 <!-- quote_marker ends -->
 
 ### Oblique Strategies
 
 <!-- eno_marker starts -->
-
-> Humanize something free of error
+> Abandon normal instruments
 
 <!-- eno_marker ends -->
 
 ### Film Archive
 
 <!-- film_marker starts -->
-
-- Paranormal Activity 4 (Rated: 6)
-- Released in 2012
-- Summary: It has been five years since the disappearance of Katie and Hunter, and a suburban family witness strange events in their neighborhood when a woman and a mysterious child move in.
-
+- Jerry Maguire (Rated: 4)
+- Released in 1996
+- Summary: When a sports agent has a moral epiphany and is fired for expressing it, he decides to put his new philosophy to the test as an independent agent with the only athlete who stays with him and his former colleague.
 <!-- film_marker ends -->
 
 ### Countdown Numbers
 
 <!-- game_marker starts -->
 
-- Target: 496, using [3, 3, 4, 25, 50, 100]
-- Answer: 12 solutions.
+- Target: 386, using [4, 5, 6, 9, 10, 50]
+- Answer: 41 solutions.
 
 - <details><summary><code>Solution</code></summary>
 
-  Solution: ( 100 + 50 - 3 / 3 - 25 ) x 4
+  Solution: ( 10 + 4 - 6 ) x 50 - 9 - 5
 
    </details>
 
@@ -188,11 +158,9 @@ _Good Morning, Here is your daily briefing..._
 ### 5 Random Blogroll Links
 
 <!-- blogroll_marker starts -->
-
-- Build5Nines [URL](https://build5nines.com/) [Feed](http://buildazure.com/feed/)
-- Sleeping Robots [URL](https://sleepingrobots.com/) [Feed](https://sleepingrobots.com/rss.xml)
-- Fun Retrospectives [URL](https://www.funretrospectives.com/) [Feed](http://www.funretrospectives.com/feed/)
-- Benjamin Willems (Main) [URL](https://benjaminwil.info/feed.xml/) [Feed](https://benjaminwil.info/feed.xml)
-- Julien Dambron [URL](https://dambron.fr/) [Feed](https://dambron.fr/rss.xml)
-
+- Lisa Charlotte Muth [URL](https://lisacharlottemuth.com/) [Feed](https://lisacharlottemuth.com/feed.xml)
+- Farnham Street [URL](https://fs.blog/) [Feed](https://www.farnamstreetblog.com/feed/)
+- Open Web Advocacy [URL](https://open-web-advocacy.org/) [Feed](https://open-web-advocacy.org/feed.xml)
+- Codemanship [URL](https://codemanship.wordpress.com/) [Feed](https://codemanship.wordpress.com/feed/)
+- Elezea [URL](https://elezea.com/) [Feed](https://elezea.com/feed.xml)
 <!-- blogroll_marker ends -->
