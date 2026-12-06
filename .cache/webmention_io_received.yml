@@ -6363,8 +6363,44 @@
 "/2026-11-30-daily-rundown": {}
 "/girl-you-have-no-faith-in-medicine": {}
 "/2026-12-01-daily-rundown": {}
-"/keyboard-review-n80-m87": {}
+"/keyboard-review-n80-m87":
+  '2060446':
+    id: '2060446'
+    uri: https://nuchronic.uk/item/the-rk-n80-and-why-the-m87-might-be-next-3cebb5afe0/
+    source: false
+    pubdate: 2026-12-03 00:00:00.000000000 +00:00
+    raw:
+      source: https://nuchronic.uk/item/the-rk-n80-and-why-the-m87-might-be-next-3cebb5afe0/
+      verified: true
+      verified_date: '2026-12-04T05:57:52+00:00'
+      id: 2060446
+      private: false
+      data:
+        author: &101
+          name: Nuchronic
+          url: https://nuchronic.uk/
+          photo: https://avatars.webmention.io/nuchronic.uk/aacca46e80bbf504e358f8e24ecb7ba28c43d2fbb3df39ce6035c5fcf15758ff.png
+        url: https://nuchronic.uk/item/the-rk-n80-and-why-the-m87-might-be-next-3cebb5afe0/
+        name: The RK N80, and Why the M87 Might be Next
+        content: "<p>I’ve been using the Royal Kludge N80 as my main keyboard for
+          a while now, and I really like it. Mine is the Sandy Grey one, and it looks
+          lovely on the desk….</p>\n\n        \n        <p>Continue reading at <a
+          href=\"https://thechels.uk/keyboard-review-n80-m87\">thechels.uk</a>.</p>"
+        published: '2026-12-03T00:00:00+00:00'
+        published_ts: 1796256000
+      activity:
+        type: link
+      rels:
+        canonical: https://thechels.uk/keyboard-review-n80-m87
+      target: https://thechels.uk/keyboard-review-n80-m87
+    author: *101
+    type: link
+    title: The RK N80, and Why the M87 Might be Next
+    content: "<p>I’ve been using the Royal Kludge N80 as my main keyboard for a while
+      now, and I really like it. Mine is the Sandy Grey one, and it looks lovely on
+      the desk….</p>\n\n        \n        <p>Continue reading at <a href=\"https://thechels.uk/keyboard-review-n80-m87\">thechels.uk</a>.</p>"
 "/2026-12-03-daily-rundown": {}
 "/joint-statement-on-transition-to-post-quantum-cryptography-anthropic": {}
 "/2026-12-04-daily-rundown": {}
 "/2026-12-05-daily-rundown": {}
+"/weaknotes-2026-12-05": {}
