@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "The first thing we do is kill all the analysts"
+seo_description: "Robert Sanchez looked nervous conceding three goals; Emi Martínez stayed composed doing the same. A short note on whether the club solved the wrong problem."
 syndicate:
   - bluesky
   - mastodon

@@ -1,9 +1,9 @@
 ---
 date: 2026-11-25
 title: "Security incident at 1Password handled well"
+seo_description: "1Password says an attacker copied some customers' names and sign-in email addresses, but vault data was not affected. A short note on why that is by design."
 cited: "1Password"
 link: https://1password.com/blog/update-on-nov-2026-security-incident
-seo: "1Password identified a security incident involving some of our backend systems. Customer vaults were not accessed and remain secure."
 tags:
 layout: "post"
 type: "linked"

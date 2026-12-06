@@ -7,6 +7,7 @@ syndicate:
   - devnull
 date: 2026-11-19 21:45
 title: How I Build 800 Pages of Cheltenham Open Data
+seo_description: "How around 90 Python fetchers, JSON in git and Jekyll make 800+ pages of Cheltenham Open Data, and why a Raspberry Pi now schedules jobs, not GitHub Actions."
 link: https://dev.to/thechelsuk/how-i-build-800-pages-of-local-open-data-with-jekyll-python-and-a-raspberry-pi-of8
 cited: dev.to
 type: linked

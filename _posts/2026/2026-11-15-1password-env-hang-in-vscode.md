@@ -1,9 +1,9 @@
 ---
 layout: post
 title: "Why a 1Password `.env` Mount Made VS Code Hang"
+seo_description: "Why a 1Password .env mount made VS Code hang, with Copilot Chat and Source Control slow: the Python extension's default env file lookup, and the settings fix."
 description: "How a Python extension's default .env lookup clashed with a 1Password mount, and how to fix it."
 seo_title: "Why a 1Password `.env` Mount Made VS Code Hang"
-seo_description: "How a Python extension's default .env lookup clashed with a 1Password mount, and how to fix it."
 date: 2026-11-15 23:00
 type: blog
 syndicate:

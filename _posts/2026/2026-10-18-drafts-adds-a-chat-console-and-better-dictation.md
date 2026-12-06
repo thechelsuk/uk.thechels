@@ -7,6 +7,7 @@ syndicate:
   - textlog
 date: 2026-10-18 01:14
 title: Drafts Adds a Chat Console and Better Dictation
+seo_description: "Drafts adds a Chat Console for one-off jobs, but its busy menus made it hard to find. Why it is still my starting point for almost everything I write."
 link: https://www.macsparky.com/blog/2026/10/drafts-adds-a-chat-console-and-better-dictation/
 cited: David Sparks
 show: false

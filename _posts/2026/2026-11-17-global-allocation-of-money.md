@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Global allocation of money"
+seo_description: "A one-sentence note that, from a global allocation perspective, it is quite terrible that AI companies have all the money."
 syndicate:
   - bluesky
   - mastodon

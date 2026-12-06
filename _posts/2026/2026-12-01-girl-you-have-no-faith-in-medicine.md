@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Girl, you have no faith in medicine."
+seo_description: "Half of my last four medical appointments were cancelled by my GP, and the endocrinology referral is 11 months away. A frank note on NHS access."
 syndicate:
   - bluesky
   - mastodon

@@ -8,6 +8,7 @@ syndicate:
   - devnull
 date: 2026-10-30 19:20
 title: Castro Update Confirms Sale
+seo_description: "Castro has been sold to Maple Media, its third owner in as many years. My thoughts on a favourite podcast app and why I built Opiuml around its queue and inbox."
 link: https://www.uncommonapps.nyc/p/castro-update
 cited: Dustin Bluck
 type: linked

@@ -2,6 +2,7 @@
 layout: post
 date: 2026-10-16 10:54
 title: Reddit to Remove RSS
+seo_description: "Reddit will stop supporting RSS feeds on 13 November 2026, citing scraping and abuse. A short note on why that is bad for accessibility and for readers."
 link: https://mjtsai.com/blog/2026/10/06/reddit-to-remove-rss/
 cited: Michael Tsai
 type: linked
