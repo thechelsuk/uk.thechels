@@ -4,7 +4,7 @@ date: 2022-04-22
 title: 97 Things Every Engineering Manager Should Know
 seo_title: "97 Things Every Engineering Manager Should Know"
 seo_description: "A quote from 97 Things Every Engineering Manager Should Know by Camille Fournier, on asking reports to track their work, timelines and impact."
-link: https://amzn.eu/iuYJEFJ
+link: https://www.amazon.co.uk/dp/B081TPX6NS?tag=thechelsuk0f-21
 type: linked
 cited: Camille Fournier
 ---

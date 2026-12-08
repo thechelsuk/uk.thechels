@@ -4,27 +4,27 @@ title: Uses - Favourite Technology and Setup Configuration
 seo_title: "Uses - My Tech Setup, Devices, Apps and Software"
 seo_description: "My uses page: the devices, desk setup, apps, software and services I rely on every day, from iPhone and Mac mini to keyboards and dev tools."
 permalink: /uses
-last_modified_at: "2026-10-04"
+last_modified_at: "2026-12-08"
 ---
 
 ## Desk and Devices
 
-- iPhone 15 Pro.
+- [iPhone 15 Pro](https://www.amazon.co.uk/s?k=Apple+iPhone+15+Pro&tag=thechelsuk0f-21).
 - iPhone 12 Pro.
-- iPad Pro 11 inch - 4th generation, with Apple Pencil, Magic Keyboard.
-- M4 Mac Mini
-  - Logitech MX Master 3 Wireless Mouse,
+- [iPad Pro 11 inch - 4th generation](https://www.amazon.co.uk/s?k=Apple+iPad+Pro+11+inch+4th+generation&tag=thechelsuk0f-21), with [Apple Pencil](https://www.amazon.co.uk/s?k=Apple+Pencil+2nd+generation&tag=thechelsuk0f-21), [Magic Keyboard](https://www.amazon.co.uk/s?k=Apple+Magic+Keyboard+iPad+Pro+11&tag=thechelsuk0f-21).
+- [M4 Mac Mini](https://link.amazon/B0awqbGge)
+  - [Logitech MX Master 3 Wireless Mouse](https://link.amazon/B066FmciI),
   - [RK ROYAL KLUDGE NK80 Wireless Mechanical Keyboard](https://rkgamingstore.com/discount/thechelsuk?redirect=/products/n80-low-profile-keyboard&_pos=1&_sid=01bb51dde&_ss=r&aff=1218).
-  - Dell S3422DWG 34 inch WQHD Monitor.
-  - LG UltraWide U6 34U640B 34 inch WQHD Monitor.
-- Raspberry Pi 400 running Homebridge
-- Apple Watch Series 9
-- AirPod Pro 2nd Gen (USB-C model) x2.
-- Sony WH-1000XM5 ANC over-ear headphones.
-- Apple TVs in the usual rooms in the house, including the office.
-- HomePod Mini
-- Belkin BoostCharge Pro 3-in-1 Wireless Charger.
-- TitanWolf 2000x800mm Gaming Mouse Pad.
+  - [Dell S3422DWG 34 inch WQHD Monitor](https://www.amazon.co.uk/s?k=Dell+S3422DWG&tag=thechelsuk0f-21).
+  - [LG UltraWide U6 34U640B 34 inch WQHD Monitor](https://link.amazon/B0dSloRtm).
+- [Raspberry Pi 400](https://www.amazon.co.uk/s?k=Raspberry+Pi+400&tag=thechelsuk0f-21) running Homebridge
+- [Apple Watch Series 9](https://www.amazon.co.uk/s?k=Apple+Watch+Series+9&tag=thechelsuk0f-21)
+- [AirPod Pro 2nd Gen (USB-C model)](https://www.amazon.co.uk/s?k=Apple+AirPods+Pro+2+USB-C&tag=thechelsuk0f-21) x2.
+- [Sony WH-1000XM5 ANC over-ear headphones](https://link.amazon/B0952OSls).
+- [Apple TVs](https://www.amazon.co.uk/s?k=Apple+TV+4K&tag=thechelsuk0f-21) in the usual rooms in the house, including the office.
+- [HomePod Mini](https://www.amazon.co.uk/s?k=Apple+HomePod+mini&tag=thechelsuk0f-21)
+- [Belkin BoostCharge Pro 3-in-1 Wireless Charger](https://link.amazon/B0jgZ6ScR).
+- [TitanWolf 2000x800mm Gaming Mouse Pad](https://link.amazon/B04VLUCub).
 
 ## Apps
 
@@ -52,7 +52,7 @@ As well as the usual banking, utility, and home apps for the services I use, plu
 
 ## Fuel
 
-- Pepsi Max
+- [Pepsi Max](https://link.amazon/B01TDaGRu)
 - Baked (Jacket) Potatoes
 - Broccoli
 - Green Beans
@@ -61,4 +61,4 @@ As well as the usual banking, utility, and home apps for the services I use, plu
 - Blueberries
 - Mythos
 
-_Please note that I may receive a commission for purchases made through links and codes on this page. I only share products and services that I personally use and recommend._
+_Please note that I may receive a commission for purchases made through links and codes on this page. I only share products and services that I personally use and recommend. As an Amazon Associate I earn from qualifying purchases._

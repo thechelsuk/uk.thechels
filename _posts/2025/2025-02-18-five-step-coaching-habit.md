@@ -22,6 +22,6 @@ Think less about what your habit can do for you, and more about how this new hab
 
 Plan How to Get Back on Track. Resilient systems build in fail-safes so that when something breaks down, the next step to recover is obvious. Make your habit a resilient system.
 
-[Charles Duhigg](https://www.amazon.co.uk/Power-Habit-Why-What-Change/dp/1847946240) says that there are just five types of triggers: location, time, emotional state, other people, and the immediately preceding action.
+[Charles Duhigg](https://www.amazon.co.uk/dp/1847946240?tag=thechelsuk0f-21) says that there are just five types of triggers: location, time, emotional state, other people, and the immediately preceding action.
 
 Define the new behavior, one that will take sixty seconds or less to do.
