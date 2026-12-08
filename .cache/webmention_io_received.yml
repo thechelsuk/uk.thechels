@@ -6403,5 +6403,40 @@
 "/joint-statement-on-transition-to-post-quantum-cryptography-anthropic": {}
 "/2026-12-04-daily-rundown": {}
 "/2026-12-05-daily-rundown": {}
-"/weaknotes-2026-12-05": {}
+"/weaknotes-2026-12-05":
+  '2061048':
+    id: '2061048'
+    uri: https://nuchronic.uk/item/weaknotes-2026-12-05-05426c1247/
+    source: false
+    pubdate: 2026-12-05 18:24:00.000000000 +00:00
+    raw:
+      source: https://nuchronic.uk/item/weaknotes-2026-12-05-05426c1247/
+      verified: true
+      verified_date: '2026-12-06T03:47:51+00:00'
+      id: 2061048
+      private: false
+      data:
+        author: &102
+          name: Nuchronic
+          url: https://nuchronic.uk/
+          photo: https://avatars.webmention.io/nuchronic.uk/aacca46e80bbf504e358f8e24ecb7ba28c43d2fbb3df39ce6035c5fcf15758ff.png
+        url: https://nuchronic.uk/item/weaknotes-2026-12-05-05426c1247/
+        name: WeakNotes 2026-12-05
+        content: "<p>Lots of something and nothing. Welfare bill and the NHS I’m pissed
+          off with the NHS as I’ve been given 11 months for a referral from my GP.
+          Despite two conse…</p>\n\n        \n        <p>Continue reading at <a href=\"https://thechels.uk/weaknotes-2026-12-05\">thechels.uk</a>.</p>"
+        published: '2026-12-05T18:24:00+00:00'
+        published_ts: 1796495040
+      activity:
+        type: link
+      rels:
+        canonical: https://thechels.uk/weaknotes-2026-12-05
+      target: https://thechels.uk/weaknotes-2026-12-05
+    author: *102
+    type: link
+    title: WeakNotes 2026-12-05
+    content: "<p>Lots of something and nothing. Welfare bill and the NHS I’m pissed
+      off with the NHS as I’ve been given 11 months for a referral from my GP. Despite
+      two conse…</p>\n\n        \n        <p>Continue reading at <a href=\"https://thechels.uk/weaknotes-2026-12-05\">thechels.uk</a>.</p>"
 "/2026-12-06-daily-rundown": {}
+"/2026-12-07-daily-rundown": {}
