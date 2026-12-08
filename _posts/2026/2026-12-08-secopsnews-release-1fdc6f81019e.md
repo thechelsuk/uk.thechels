@@ -3,8 +3,9 @@ layout: post
 date: 2026-12-08 16:35
 title: SecOpsNews Version v1.2.0
 seo_title: SecOpsNews Version v1.2.0 Release Notes
-seo_description: 'Release notes for SecOpsNews version v1.2.0: Updated url for CISA,
-  Slack, and GRC Solutions; Bump addressable; Add sponsored article listings.'
+seo_description:
+  "Release notes for SecOpsNews version v1.2.0: Updated url for CISA,
+  Slack, and GRC Solutions; Bump addressable; Add sponsored article listings."
 type: release
 cited: GitHub
 link: https://github.com/SecOpsNews/news/releases/tag/v1.2.0

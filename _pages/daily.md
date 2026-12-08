@@ -13,6 +13,7 @@ last_modified_at: "2026-10-16"
 _Good Morning, Here is your daily briefing..._
 
 <!-- weather_marker starts -->
+
 ## On Tuesday, 08 December 2026
 
 - The average temperature today is 9.45˚C,
@@ -27,6 +28,7 @@ _Good Morning, Here is your daily briefing..._
 ### MI5 Status
 
 <!-- threat_marker starts -->
+
 - The current threat level is <span class="highlighter">SEVERE</span>
 - It has been 222 days since the last change (2026-04-30)
 
@@ -35,6 +37,7 @@ _Good Morning, Here is your daily briefing..._
 ### Today's tasks
 
 <!-- task_marker starts -->
+
 - Refuse Waste Collection Day
 - Food Waste Collection Day
 
@@ -43,12 +46,15 @@ _Good Morning, Here is your daily briefing..._
 ### Daily Doctrine
 
 <!-- doctrine_marker starts -->
+
 > Know your users.
+
 <!-- doctrine_marker ends -->
 
 ### Fixture List
 
 <!-- fixture_marker starts -->
+
 - Barcelona U19 v Manchester City U19
 - Aston Villa U19 v PSG U19
 - Manchester United U19 v RB Leipzig U19
@@ -86,27 +92,31 @@ _Good Morning, Here is your daily briefing..._
 - Aston Villa v PSG
 - Barcelona v Manchester City
 - Manchester United v RB Leipzig
+
 <!-- fixture_marker ends -->
 
 ### Stocks
 
 <!-- stocks_marker starts -->
 
-- VWRL.L : 134.19000244140625 
-- ^FTSE : 10950.490234375 
-- ^FTMC : 24307.119140625 
+- VWRL.L : 134.19000244140625
+- ^FTSE : 10950.490234375
+- ^FTMC : 24307.119140625
 
 <!-- stocks_marker ends -->
 
 ### Just for fun
 
 <!-- jokes_marker starts -->
+
 > During this time at this eye wear manufacturing company I designed and documented a process for a new pair of glasses with little dots of gold in the frame. That is right, I wrote the spec about specs on some specs.
+
 <!-- jokes_marker ends -->
 
 ### Top News
 
 <!-- news_marker starts -->
+
 - Russian fertilisers keep flowing into EU despite tariffs, exposing gaps in sanctions (Euronews, [19 minutes ago](https://www.euronews.com/2026/12/08/russian-fertilisers-keep-flowing-into-eu-despite-tariffs-exposing-gaps-in-sanctions))
 - Slovenian botanical garden lights up for Christmas with 2.3 million lights (Euronews, [24 minutes ago](https://www.euronews.com/video/2026/12/08/slovenian-botanical-garden-lights-up-for-christmas-with-23-million-lights))
 - Alexandria Ocasio-Cortez to run for US Senate in 2028 (FT, [30 minutes ago](https://www.ft.com/content/3360bdb0-c8b5-430a-9c7e-aea6decdcaae?syn-25a6b1a6=1))
@@ -149,7 +159,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- word_marker starts -->
 
- > St. Giles's Greek - noun: Gibberish or unintelligible language.
+> St. Giles's Greek - noun: Gibberish or unintelligible language.
 
 <!-- word_marker ends -->
 
@@ -157,25 +167,28 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- quote_marker starts -->
 
-> I have just three things to teach -  simplicity, patience, compassion. These three are your greatest treasures. - Lao Tzu
+> I have just three things to teach - simplicity, patience, compassion. These three are your greatest treasures. - Lao Tzu
 
 <!-- quote_marker ends -->
 
 ### Oblique Strategies
 
 <!-- eno_marker starts -->
+
 > Bridges
--build
--burn
+> -build
+> -burn
 
 <!-- eno_marker ends -->
 
 ### Film Archive
 
 <!-- film_marker starts -->
+
 - The Man from U.N.C.L.E. (Rated: 5)
 - Released in 2015
 - Summary: In the early 1960s, CIA agent Napoleon Solo and KGB operative Illya Kuryakin participate in a joint mission against a mysterious criminal organization, which is working to proliferate nuclear weapons.
+
 <!-- film_marker ends -->
 
 ### Countdown Numbers
@@ -196,9 +209,11 @@ _Good Morning, Here is your daily briefing..._
 ### 5 Random Blogroll Links
 
 <!-- blogroll_marker starts -->
+
 - Chronosaur.us [URL](https://chronosaur.us/) [Feed](https://chronosaur.us/feed/)
 - Basic Apple Guy [URL](https://basicappleguy.com/) [Feed](https://www.basicappleguy.com/basicappleblog?format=rss)
 - Castro [URL](https://castro.fm/) [Feed](https://castro.fm/feed.rss)
 - Digital by Default [URL](https://digitalbydefault.com/) [Feed](https://digitalbydefault.com/feed/)
 - Callum A-R [URL](https://cakehurstryan.com/) [Feed](https://callumakehurstryansblog.wordpress.com/feed/)
+
 <!-- blogroll_marker ends -->
