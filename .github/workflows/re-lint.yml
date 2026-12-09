@@ -30,7 +30,7 @@ jobs:
                   node-version: "20"
 
             - name: Install markdown tooling
-              run: npm install -g markdownlint-cli@0.44.0 prettier
+              run: npm install -g markdownlint-cli@0.44.0 prettier@3.10.2
 
             - name: Auto-fix Python, Markdown, and YAML formatting
               if: inputs.autofix

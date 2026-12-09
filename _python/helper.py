@@ -61,6 +61,10 @@ def make_film_url(imdb_id, apikey):
 
 def add_film_to_list(film_data, rating, output_file):
     film_code, film_title, film_year = film_data
+    # OMDB gives Year as a string, sometimes a range ("2019–2021"): store the first year as a number
+    year_match = re.match(r"\d{4}", str(film_year))
+    if year_match:
+        film_year = int(year_match.group())
     film = {
         "imdb":
         film_code,

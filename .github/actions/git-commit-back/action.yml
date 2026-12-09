@@ -18,6 +18,19 @@ runs:
               git config user.name "GitHub Action"
               git config user.email "action@github.com"
 
+        - name: Format changed Markdown and YAML
+          shell: bash
+          run: |
+              # Same prettier as the lint auto-fix (re-lint.yml), so generated files
+              # are committed once, already formatted. .prettierignore is honoured.
+              files=()
+              while IFS= read -r f; do
+                [[ -f "$f" ]] && files+=("$f")
+              done < <(git ls-files -m -o --exclude-standard -- '*.md' '*.yml' '*.yaml' ':!:_site/**' ':!:node_modules/**' ':!:.github/**')
+              if [[ ${#files[@]} -gt 0 ]]; then
+                npx --yes prettier@3.10.2 --write "${files[@]}"
+              fi
+
         - name: Stage, commit, and push
           shell: bash
           run: |

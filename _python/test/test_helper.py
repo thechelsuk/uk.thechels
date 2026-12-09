@@ -70,6 +70,15 @@ class TestHelper:
         assert isinstance(films[-1]["date"],
                           datetime), "date should be a datetime object"
 
+    @pytest.mark.parametrize("omdb_year, expected", [("2022", 2022),
+                                                     ("2019–2021", 2019)])
+    def test_add_film_to_list_stores_year_as_int(self, setup_test_file,
+                                                 omdb_year, expected):
+        film_data = ("tt7654321", "New Test Film", omdb_year)
+        helper.add_film_to_list(film_data, 8, helper.OUTPUT_FILE)
+        films = helper.load_film_file(helper.OUTPUT_FILE)
+        assert films[-1]["year"] == expected
+
     @pytest.fixture
     def setup_video_test_file(self):
         test_file = pathlib.Path("./_data/test_videos.yml")
