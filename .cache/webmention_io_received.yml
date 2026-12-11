@@ -6443,5 +6443,43 @@
 "/secopsnews-release-1fdc6f81019e": {}
 "/2026-12-08-daily-rundown": {}
 "/video-type-marketing-get-a-whole-reddit-post-shortkeys-on-iphone-88ddcbe3": {}
-"/tech-of-2026": {}
+"/tech-of-2026":
+  '2062719':
+    id: '2062719'
+    uri: https://nuchronic.uk/item/my-tech-and-desk-setup-for-2026-going-into-2027-bf0e2cae7b/
+    source: false
+    pubdate: 2026-12-09 00:00:00.000000000 +00:00
+    raw:
+      source: https://nuchronic.uk/item/my-tech-and-desk-setup-for-2026-going-into-2027-bf0e2cae7b/
+      verified: true
+      verified_date: '2026-12-09T16:17:53+00:00'
+      id: 2062719
+      private: false
+      data:
+        author: &103
+          name: Nuchronic
+          url: https://nuchronic.uk/
+          photo: https://avatars.webmention.io/nuchronic.uk/aacca46e80bbf504e358f8e24ecb7ba28c43d2fbb3df39ce6035c5fcf15758ff.png
+        url: https://nuchronic.uk/item/my-tech-and-desk-setup-for-2026-going-into-2027-bf0e2cae7b/
+        name: My Tech and Desk Setup for 2026, Going into 2027
+        content: "<p>I am taking a look back at what’s actually on my desk and in
+          my pocket. This year it’s mostly the same kit, with one big change to the
+          desk. Here’s my setup…</p>\n\n        \n        <p>Continue reading at <a
+          href=\"https://thechels.uk/tech-of-2026\">thechels.uk</a>.</p>"
+        published: '2026-12-09T00:00:00+00:00'
+        published_ts: 1796774400
+      activity:
+        type: link
+      rels:
+        canonical: https://thechels.uk/tech-of-2026
+      target: https://thechels.uk/tech-of-2026
+    author: *103
+    type: link
+    title: My Tech and Desk Setup for 2026, Going into 2027
+    content: "<p>I am taking a look back at what’s actually on my desk and in my pocket.
+      This year it’s mostly the same kit, with one big change to the desk. Here’s
+      my setup…</p>\n\n        \n        <p>Continue reading at <a href=\"https://thechels.uk/tech-of-2026\">thechels.uk</a>.</p>"
 "/2026-12-09-daily-rundown": {}
+"/video-shortkeys-out-now-with-improved-keyboard-602fe29a": {}
+"/shortkeys-release-3b8b988a8ace": {}
+"/2026-12-10-daily-rundown": {}
