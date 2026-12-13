@@ -4,7 +4,7 @@ title: Daily Briefing and Updates
 seo_title: "Daily Briefing - Weather, News, Quotes and Updates"
 seo_description: "Today's automated daily briefing: local weather, MI5 threat level, football fixtures, stocks, top news, word of the day, quotes and a Countdown puzzle."
 permalink: /daily
-date: 2026-12-12
+date: 2026-12-13
 last_modified_at: "2026-10-16"
 ---
 
@@ -14,14 +14,14 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- weather_marker starts -->
 
-## On Saturday, 12 December 2026
+## On Sunday, 13 December 2026
 
-- The average temperature today is 11.71˚C,
-- With highs of 12.37˚C and lows of 11.37˚C,
-- It may feel like 11.34˚C with overcast clouds
-- The wind speed is 5.36m/s and visibility is 4934m
-- The pressure is 1013hPa and humidity is 92%
-- The sun will rise at 08:06 and set at 15:57
+- The average temperature today is 8.63˚C,
+- With highs of 9.31˚C and lows of 7.97˚C,
+- It may feel like 7.4˚C with overcast clouds
+- The wind speed is 2.24m/s and visibility is 10000m
+- The pressure is 1020hPa and humidity is 83%
+- The sun will rise at 08:07 and set at 15:57
 
 <!-- weather_marker ends -->
 
@@ -30,7 +30,7 @@ _Good Morning, Here is your daily briefing..._
 <!-- threat_marker starts -->
 
 - The current threat level is <span class="highlighter">SEVERE</span>
-- It has been 226 days since the last change (2026-04-30)
+- It has been 227 days since the last change (2026-04-30)
 
 <!-- threat_marker ends -->
 
@@ -38,7 +38,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- task_marker starts -->
 
-- Water the plants
+- No tasks today
 
 <!-- task_marker ends -->
 
@@ -46,7 +46,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- doctrine_marker starts -->
 
-> Optimise flow.
+> Move fast.
 
 <!-- doctrine_marker ends -->
 
@@ -54,7 +54,15 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- fixture_marker starts -->
 
-- No Fixtures
+- Ipswich Town Women v Southampton Women
+- Lincoln City v Norwich City
+- Arsenal v AFC Bournemouth
+- Brighton & Hove Albion v Everton
+- Sunderland v Nottingham Forest
+- Birmingham City Women v Liverpool Women
+- West Ham United Women v Aston Villa Women
+- Coventry City v Aston Villa
+- Crystal Palace v Manchester United
 
 <!-- fixture_marker ends -->
 
@@ -80,36 +88,34 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- news_marker starts -->
 
-- 11 dead and over 1,700 injured in Serbian arms factory explosions (FT, [1 hours ago](https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8?syn-25a6b1a6=1))
-- Tokayev praises Trump's Ukraine peace effort ahead of G20 (Euronews, [1 hours ago](https://www.euronews.com/2026/12/12/tokayev-praises-trumps-ukraine-peace-effort-ahead-of-g20))
-- Lisbon and Rome see mass protests over housing crisis and soaring living costs (Euronews, [2 hours ago](https://www.euronews.com/2026/12/12/lisbon-and-rome-see-mass-protests-over-housing-crisis-and-soaring-living-costs))
-- Footage shows huge fireball at Serbian explosives factory (Euronews, [2 hours ago](https://www.euronews.com/video/2026/12/12/footage-shows-huge-fireball-at-serbian-explosives-factory))
-- Trump accuses Zelenskyy of obstructing peace efforts in tense call (FT, [3 hours ago](https://www.ft.com/content/2c8f0854-29f2-4970-a6c3-2870a58c8722?syn-25a6b1a6=1))
-- Latest news bulletin December 12th, 2026 – Evening (Euronews, [3 hours ago](https://www.euronews.com/video/2026/12/12/latest-news-bulletin-december-12th-2026-evening))
-- Manchester City vs. Chelsea, Premier League: Lineups &#038; Game Thread (WAGNH, [4 hours ago](https://weaintgotnohistory.sbnation.com/premier-league/174777/manchester-city-vs-chelsea-premier-league-confirmed-lineups-how-to-watch))
-- Protests across Germany call for constitutional review of AfD (Euronews, [4 hours ago](https://www.euronews.com/2026/12/12/protests-across-germany-call-for-constitutional-review-of-afd))
-- Mass protests in Rome and Berlin over Italy's government and Germany's far right (Euronews, [4 hours ago](https://www.euronews.com/video/2026/12/12/mass-protests-in-rome-and-berlin-over-italys-government-and-germanys-far-right))
-- EU backs Christmas and New Year ceasefire initiative in Ukraine war (Euronews, [5 hours ago](https://www.euronews.com/2026/12/12/eu-backs-christmas-and-new-year-ceasefire-initiative-in-ukraine-war))
-- Spain: Standing ovation for Puigdemont on his return to Catalan parliament (Euronews, [5 hours ago](https://www.euronews.com/video/2026/12/12/spain-standing-ovation-for-puigdemont-on-his-return-to-catalan-parliament))
-- Belgian government collapses as king accepts PM Bart de Wever's resignation (Euronews, [5 hours ago](https://www.euronews.com/2026/12/12/belgian-government-collapses-as-king-accepts-pm-bart-de-wevers-resignation))
-- Chelsea FCW 5-1 London City Lionesses, Women’s Super League: Post-match reaction (WAGNH, [6 hours ago](https://weaintgotnohistory.sbnation.com/chelsea-fc-women/174766/chelsea-fcw-5-1-london-city-lionesses-womens-super-league-post-match-reaction))
-- Macron's farewell tour and Mélenchon's campaign trail collide in Martinique (Euronews, [6 hours ago](https://www.euronews.com/2026/12/12/macrons-farewell-tour-and-melenchons-campaign-trail-collide-in-martinique))
-- Iran expands attacks to throttle Gulf oil exports (FT, [6 hours ago](https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1))
-- Chelsea FCW vs. London City Lionesses, Women’s Super League: Confirmed lineups; how to watch (WAGNH, [8 hours ago](https://weaintgotnohistory.sbnation.com/chelsea-fc-women/174758/chelsea-fcw-vs-london-city-lionesses-womens-super-league-confirmed-lineups-how-to-watch))
-- Meloni scuppers extension of EU carbon trading system (FT, [9 hours ago](https://www.ft.com/content/f0e20b05-819b-4aae-bb88-bfa0ab69d0b0?syn-25a6b1a6=1))
-- Alonso targeting repetition and resilience in Manchester City challenge (CFC, [11 hours ago](https://www.chelseafc.com/en/news/article/alonso-targeting-repetition-and-resilience-in-manchester-city-challenge))
-- Rustifarians or cRustacean? Rust grows ever more important in Linux (Register, [12 hours ago](https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030))
-- The Daily Hilario: Saturday (WAGNH, [12 hours ago](https://weaintgotnohistory.sbnation.com/bobby-ramblings/174715/the-daily-hilario-december-12th))
-- Chelsea fans’ preferred lineup against Manchester City: The Next Strongest XI (WAGNH, [13 hours ago](https://weaintgotnohistory.sbnation.com/premier-league/174744/chelsea-fans-preferred-lineup-against-manchester-city-the-next-strongest-xi))
-- Manchester City vs Chelsea: All you need to know (CFC, [13 hours ago](https://www.chelseafc.com/en/news/article/manchester-city-vs-chelsea-all-you-need-to-know))
-- How to tell whether AI is safe (FT, [15 hours ago](https://www.ft.com/content/a237e137-e9b6-44a8-be74-fbe781fbfb52))
-- Britain’s fatal laughter (FT, [15 hours ago](https://www.ft.com/content/4a06e3c7-79f0-40f9-8673-9f658cc257f6?syn-25a6b1a6=1))
-- Anthropic’s first major investor says AI labs are ‘walking off the cliff’ (FT, [15 hours ago](https://www.ft.com/content/d7447077-db41-4790-8a3f-ba792c1fad45?syn-25a6b1a6=1))
-- The booming business of being alone (FT, [15 hours ago](https://www.ft.com/content/7ec65521-8790-4b50-a947-acb6ddda0803?syn-25a6b1a6=1))
-- Manchester City vs. Chelsea, Premier League: Preview, team news, how to watch (WAGNH, [17 hours ago](https://weaintgotnohistory.sbnation.com/premier-league/174720/manchester-city-vs-chelsea-premier-league-preview-team-news-how-to-watch))
-- Chelsea FCW vs. London City Lionesses, Women&#8217;s Super League: Preview, team news, how to watch (WAGNH, [21 hours ago](https://weaintgotnohistory.sbnation.com/chelsea-fc-women/174724/chelsea-fcw-vs-london-city-lionesses-womens-super-league-preview-team-news-how-to-watch))
-- Meta, Nvidia team up to juice PyTorch training performance for Muse (Register, [22 hours ago](https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245))
-- Crypto-wizards beg OpenAI and Anthropic for access to latest super-models (Register, [23 hours ago](https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228))
+- Italy's next generation beat Spain 3-1 to win their first FIFA U-17 World Cup title (Euronews, [29 minutes ago](https://www.euronews.com/2026/12/13/italys-next-generation-claim-first-fifa-u-17-world-cup-title-with-3-1-victory-over-spain))
+- French Presidential hopeful David Lisnard gathers 15,000 people at first campaign rally in Lyon (Euronews, [1 hours ago](https://www.euronews.com/2026/12/13/french-presidential-hopeful-david-lisnard-gathers-15000-people-at-first-campaign-rally-in-))
+- Serbia steps up security as it seeks cause of arms factory explosions (FT, [1 hours ago](https://www.ft.com/content/5a81f058-c7b0-444c-86d3-c5d6a9ad548a?syn-25a6b1a6=1))
+- Barič residents in shock over devastated homes in aftermath of deadly Serbian factory blast (Euronews, [2 hours ago](https://www.euronews.com/2026/12/13/baric-residents-in-shock-over-devastated-homes-in-aftermath-of-deadly-serbian-factory-blas))
+- Latest news bulletin December 13th, 2026 – Evening (Euronews, [2 hours ago](https://www.euronews.com/video/2026/12/13/latest-news-bulletin-december-13th-2026-evening))
+- Spanish scientists test leukaemia drug to overcome chemotherapy resistance in childhood bone cancer (Euronews, [3 hours ago](https://www.euronews.com/2026/12/13/spanish-scientists-test-leukaemia-drug-to-reverse-chemo-resistance-in-childhood-bone-cance))
+- Hungary: Half-naked Santas brave the cold for charity in Budapest (Euronews, [3 hours ago](https://www.euronews.com/video/2026/12/13/hungary-half-naked-santas-brave-the-cold-for-charity-in-budapest))
+- Paris: Musée d'Orsay celebrates 40th anniversary with an 80s disco party (Euronews, [3 hours ago](https://www.euronews.com/video/2026/12/13/paris-musee-dorsay-celebrates-40th-anniversary-with-an-80s-disco-party))
+- French Greens back hard-left Mélenchon in presidential race (Euronews, [4 hours ago](https://www.euronews.com/2026/12/13/french-greens-back-hard-left-melenchon-in-presidential-race))
+- Netanyahu says bid to return to power has ‘only just begun’ (FT, [4 hours ago](https://www.ft.com/content/0dc1bd13-0a91-4e5e-9cf3-2a60b8d0ceff?syn-25a6b1a6=1))
+- Serbia: Volunteer vets care for dogs rescued after deadly factory blasts (Euronews, [4 hours ago](https://www.euronews.com/video/2026/12/13/serbia-volunteer-vets-care-for-dogs-rescued-after-deadly-factory-blasts))
+- Judge blocks Trump’s attempt to redesign historic public golf course (FT, [4 hours ago](https://www.ft.com/content/963c4a6e-bb9c-4d2c-9af9-b58dd3d50f71?syn-25a6b1a6=1))
+- Serbia: Smoke still rises over Barič a day after blasts kill 13 and injure 1,800 (Euronews, [5 hours ago](https://www.euronews.com/video/2026/12/13/serbia-smoke-still-rises-over-baric-a-day-after-blasts-kill-13-and-injure-1800))
+- US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami (FT, [5 hours ago](https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1))
+- Alonso: Blues hard work paid off at Manchester City (CFC, [6 hours ago](https://www.chelseafc.com/en/news/article/alonso-blues-hard-work-paid-off-at-manchester-city))
+- A year of unintended consequences (FT, [7 hours ago](https://www.ft.com/content/d527a12a-28cf-4497-a8c2-d95828b584ce?syn-25a6b1a6=1))
+- Bronze: We finally got the goals we deserved (CFC, [9 hours ago](https://www.chelseafc.com/en/news/article/bronze-we-finally-got-the-goals-we-deserved))
+- Revealed: Your Player of the Match against Manchester City! (CFC, [10 hours ago](https://www.chelseafc.com/en/news/article/revealed-your-player-of-the-match-against-manchester-city))
+- Voyager 1 resumes talking to engineers after a computer reset (Register, [11 hours ago](https://www.theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115))
+- The Daily Hilario: Sunday (WAGNH, [11 hours ago](https://weaintgotnohistory.sbnation.com/bobby-ramblings/174792/the-daily-hilario-december-13th))
+- Bompastor explains how Chelsea are targeting sustained success at the top level (CFC, [11 hours ago](https://www.chelseafc.com/en/news/article/bompastor-explains-how-chelsea-are-targeting-sustained-success-at-the-top))
+- Morgan Rogers: We can take plenty of positives (CFC, [13 hours ago](https://www.chelseafc.com/en/news/article/morgan-rogers-we-can-take-plenty-of-positives))
+- ‘Listen to Trump, smile, leave’: glitz and low expectations at the Miami G20 (FT, [14 hours ago](https://www.ft.com/content/ffe8a0c2-18c3-48aa-bf0d-747102e08cb5?syn-25a6b1a6=1))
+- Gadi Eisenkot expected to take more ‘strategic’ approach to Iran (FT, [14 hours ago](https://www.ft.com/content/85ddf31e-8496-4bab-ad63-5db2f6920cba?syn-25a6b1a6=1))
+- Kremlin-backed fintech laundered $10bn using Tether (FT, [14 hours ago](https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?syn-25a6b1a6=1))
+- The horribly high cost of jerks at work (FT, [14 hours ago](https://www.ft.com/content/86dca238-6e84-4786-9bda-f6226d77ebf7?syn-25a6b1a6=1))
+- Vance declares end of globalism as he hones populist pitch (FT, [20 hours ago](https://www.ft.com/content/ef91c505-17dc-4c0a-8553-7d03a43ea5d3?syn-25a6b1a6=1))
+- Alonso shares his mixed feelings on game of two halves against Manchester City (CFC, [22 hours ago](https://www.chelseafc.com/en/news/article/alonso-shares-his-mixed-feelings-on-game-of-two-halves-against-manchester))
 
 <!-- news_marker ends -->
 
@@ -125,7 +131,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- quote_marker starts -->
 
-> The single biggest way to impact an organization is to focus on leadership development. There is almost no limit to the potential of an organization that recruits good people, raises them up as leaders and continually develops them - John Maxwell
+> The Product Owner should never act in the ScrumMaster role. The two roles have conflicting goals. - Zuzana Sochova
 
 <!-- quote_marker ends -->
 
@@ -133,7 +139,10 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- eno_marker starts -->
 
-> Think of the radio
+> Intentions
+> -credibility of
+> -nobility of
+> -humility of
 
 <!-- eno_marker ends -->
 
@@ -141,9 +150,9 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- film_marker starts -->
 
-- Man of Steel (Rated: 4)
-- Released in 2013
-- Summary: An alien child is evacuated from his dying world and sent to Earth to live among humans. His peace is threatened when other survivors of his home planet invade Earth.
+- Beyond Skyline (Rated: 3)
+- Released in 2017
+- Summary: A tough-as-nails detective embarks on a relentless pursuit to free his son from a nightmarish alien warship.
 
 <!-- film_marker ends -->
 
@@ -151,12 +160,12 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- game_marker starts -->
 
-- Target: 564, using [1, 2, 5, 8, 10, 25]
-- Answer: 3 solutions.
+- Target: 692, using [1, 4, 4, 7, 50, 75]
+- Answer: 2 solutions.
 
 - <details><summary><code>Solution</code></summary>
 
-  Solution: ( 25 + 10 ) x 8 x 2 + 5 - 1
+  Solution: ( ( 75 - 50 ) x 7 - 1 ) x 4 - 4
 
    </details>
 
@@ -166,10 +175,10 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- blogroll_marker starts -->
 
-- R. S. Doiel [URL](https://rsdoiel.github.io/pages.xml) [Feed](https://rsdoiel.github.io/rss.xml)
-- Leading Agile [URL](https://www.liminalarc.co/) [Feed](http://feeds.feedburner.com/LeadingAgile)
-- Matt Mullenweg [URL](https://ma.tt/) [Feed](https://ma.tt/feed/)
-- Vlad's Website [URL](https://vlad.website/) [Feed](https://vlad.website/index.xml)
-- The Autodidacts [URL](https://www.autodidacts.io/) [Feed](https://www.autodidacts.io/rss/)
+- DBlock by Daniel Doubrovkine [URL](https://code.dblock.org/) [Feed](https://code.dblock.org/feed.xml)
+- Codemanship [URL](https://codemanship.wordpress.com/) [Feed](https://codemanship.wordpress.com/feed/)
+- Marco Arment [URL](https://marco.org/) [Feed](http://www.marco.org/rss)
+- Scott Hanselman [URL](https://www.hanselman.com/blog/) [Feed](http://feeds.hanselman.com/ScottHanselman)
+- Robin Rendle [URL](https://robinrendle.com/) [Feed](https://robinrendle.com/feed.xml)
 
 <!-- blogroll_marker ends -->
