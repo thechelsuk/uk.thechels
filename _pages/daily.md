@@ -4,7 +4,7 @@ title: Daily Briefing and Updates
 seo_title: "Daily Briefing - Weather, News, Quotes and Updates"
 seo_description: "Today's automated daily briefing: local weather, MI5 threat level, football fixtures, stocks, top news, word of the day, quotes and a Countdown puzzle."
 permalink: /daily
-date: 2026-12-13
+date: 2026-12-14
 last_modified_at: "2026-10-16"
 ---
 
@@ -14,14 +14,14 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- weather_marker starts -->
 
-## On Sunday, 13 December 2026
+## On Monday, 14 December 2026
 
-- The average temperature today is 8.63˚C,
-- With highs of 9.31˚C and lows of 7.97˚C,
-- It may feel like 7.4˚C with overcast clouds
-- The wind speed is 2.24m/s and visibility is 10000m
-- The pressure is 1020hPa and humidity is 83%
-- The sun will rise at 08:07 and set at 15:57
+- The average temperature today is 12.48˚C,
+- With highs of 13.3˚C and lows of 11.47˚C,
+- It may feel like 12.16˚C with overcast clouds
+- The wind speed is 4.02m/s and visibility is 10000m
+- The pressure is 1019hPa and humidity is 91%
+- The sun will rise at 08:08 and set at 15:57
 
 <!-- weather_marker ends -->
 
@@ -30,7 +30,7 @@ _Good Morning, Here is your daily briefing..._
 <!-- threat_marker starts -->
 
 - The current threat level is <span class="highlighter">SEVERE</span>
-- It has been 227 days since the last change (2026-04-30)
+- It has been 228 days since the last change (2026-04-30)
 
 <!-- threat_marker ends -->
 
@@ -46,7 +46,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- doctrine_marker starts -->
 
-> Move fast.
+> Exploit the landscape.
 
 <!-- doctrine_marker ends -->
 
@@ -54,15 +54,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- fixture_marker starts -->
 
-- Ipswich Town Women v Southampton Women
-- Lincoln City v Norwich City
-- Arsenal v AFC Bournemouth
-- Brighton & Hove Albion v Everton
-- Sunderland v Nottingham Forest
-- Birmingham City Women v Liverpool Women
-- West Ham United Women v Aston Villa Women
-- Coventry City v Aston Villa
-- Crystal Palace v Manchester United
+- No Fixtures
 
 <!-- fixture_marker ends -->
 
@@ -70,9 +62,9 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- stocks_marker starts -->
 
-- VWRL.L : 133.1199951171875
-- ^FTSE : 10790.900390625
-- ^FTMC : 24250.599609375
+- VWRL.L : 132.6999969482422
+- ^FTSE : 10757.7099609375
+- ^FTMC : 24215.3203125
 
 <!-- stocks_marker ends -->
 
@@ -80,7 +72,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- jokes_marker starts -->
 
-> Why did the crab cross the road? It just followed the sidewalk.
+> Miners are feeling the job industry, feels like they are stuck between a rock and a hard place and their bosses said they need to dig deeper to keep their jobs.
 
 <!-- jokes_marker ends -->
 
@@ -88,34 +80,30 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- news_marker starts -->
 
-- Italy's next generation beat Spain 3-1 to win their first FIFA U-17 World Cup title (Euronews, [29 minutes ago](https://www.euronews.com/2026/12/13/italys-next-generation-claim-first-fifa-u-17-world-cup-title-with-3-1-victory-over-spain))
-- French Presidential hopeful David Lisnard gathers 15,000 people at first campaign rally in Lyon (Euronews, [1 hours ago](https://www.euronews.com/2026/12/13/french-presidential-hopeful-david-lisnard-gathers-15000-people-at-first-campaign-rally-in-))
-- Serbia steps up security as it seeks cause of arms factory explosions (FT, [1 hours ago](https://www.ft.com/content/5a81f058-c7b0-444c-86d3-c5d6a9ad548a?syn-25a6b1a6=1))
-- Barič residents in shock over devastated homes in aftermath of deadly Serbian factory blast (Euronews, [2 hours ago](https://www.euronews.com/2026/12/13/baric-residents-in-shock-over-devastated-homes-in-aftermath-of-deadly-serbian-factory-blas))
-- Latest news bulletin December 13th, 2026 – Evening (Euronews, [2 hours ago](https://www.euronews.com/video/2026/12/13/latest-news-bulletin-december-13th-2026-evening))
-- Spanish scientists test leukaemia drug to overcome chemotherapy resistance in childhood bone cancer (Euronews, [3 hours ago](https://www.euronews.com/2026/12/13/spanish-scientists-test-leukaemia-drug-to-reverse-chemo-resistance-in-childhood-bone-cance))
-- Hungary: Half-naked Santas brave the cold for charity in Budapest (Euronews, [3 hours ago](https://www.euronews.com/video/2026/12/13/hungary-half-naked-santas-brave-the-cold-for-charity-in-budapest))
-- Paris: Musée d'Orsay celebrates 40th anniversary with an 80s disco party (Euronews, [3 hours ago](https://www.euronews.com/video/2026/12/13/paris-musee-dorsay-celebrates-40th-anniversary-with-an-80s-disco-party))
-- French Greens back hard-left Mélenchon in presidential race (Euronews, [4 hours ago](https://www.euronews.com/2026/12/13/french-greens-back-hard-left-melenchon-in-presidential-race))
-- Netanyahu says bid to return to power has ‘only just begun’ (FT, [4 hours ago](https://www.ft.com/content/0dc1bd13-0a91-4e5e-9cf3-2a60b8d0ceff?syn-25a6b1a6=1))
-- Serbia: Volunteer vets care for dogs rescued after deadly factory blasts (Euronews, [4 hours ago](https://www.euronews.com/video/2026/12/13/serbia-volunteer-vets-care-for-dogs-rescued-after-deadly-factory-blasts))
-- Judge blocks Trump’s attempt to redesign historic public golf course (FT, [4 hours ago](https://www.ft.com/content/963c4a6e-bb9c-4d2c-9af9-b58dd3d50f71?syn-25a6b1a6=1))
-- Serbia: Smoke still rises over Barič a day after blasts kill 13 and injure 1,800 (Euronews, [5 hours ago](https://www.euronews.com/video/2026/12/13/serbia-smoke-still-rises-over-baric-a-day-after-blasts-kill-13-and-injure-1800))
-- US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami (FT, [5 hours ago](https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1))
-- Alonso: Blues hard work paid off at Manchester City (CFC, [6 hours ago](https://www.chelseafc.com/en/news/article/alonso-blues-hard-work-paid-off-at-manchester-city))
-- A year of unintended consequences (FT, [7 hours ago](https://www.ft.com/content/d527a12a-28cf-4497-a8c2-d95828b584ce?syn-25a6b1a6=1))
-- Bronze: We finally got the goals we deserved (CFC, [9 hours ago](https://www.chelseafc.com/en/news/article/bronze-we-finally-got-the-goals-we-deserved))
-- Revealed: Your Player of the Match against Manchester City! (CFC, [10 hours ago](https://www.chelseafc.com/en/news/article/revealed-your-player-of-the-match-against-manchester-city))
-- Voyager 1 resumes talking to engineers after a computer reset (Register, [11 hours ago](https://www.theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115))
-- The Daily Hilario: Sunday (WAGNH, [11 hours ago](https://weaintgotnohistory.sbnation.com/bobby-ramblings/174792/the-daily-hilario-december-13th))
-- Bompastor explains how Chelsea are targeting sustained success at the top level (CFC, [11 hours ago](https://www.chelseafc.com/en/news/article/bompastor-explains-how-chelsea-are-targeting-sustained-success-at-the-top))
-- Morgan Rogers: We can take plenty of positives (CFC, [13 hours ago](https://www.chelseafc.com/en/news/article/morgan-rogers-we-can-take-plenty-of-positives))
-- ‘Listen to Trump, smile, leave’: glitz and low expectations at the Miami G20 (FT, [14 hours ago](https://www.ft.com/content/ffe8a0c2-18c3-48aa-bf0d-747102e08cb5?syn-25a6b1a6=1))
-- Gadi Eisenkot expected to take more ‘strategic’ approach to Iran (FT, [14 hours ago](https://www.ft.com/content/85ddf31e-8496-4bab-ad63-5db2f6920cba?syn-25a6b1a6=1))
-- Kremlin-backed fintech laundered $10bn using Tether (FT, [14 hours ago](https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?syn-25a6b1a6=1))
-- The horribly high cost of jerks at work (FT, [14 hours ago](https://www.ft.com/content/86dca238-6e84-4786-9bda-f6226d77ebf7?syn-25a6b1a6=1))
-- Vance declares end of globalism as he hones populist pitch (FT, [20 hours ago](https://www.ft.com/content/ef91c505-17dc-4c0a-8553-7d03a43ea5d3?syn-25a6b1a6=1))
-- Alonso shares his mixed feelings on game of two halves against Manchester City (CFC, [22 hours ago](https://www.chelseafc.com/en/news/article/alonso-shares-his-mixed-feelings-on-game-of-two-halves-against-manchester))
+- Judge throws out second case against James Comey (FT, [36 minutes ago](https://www.ft.com/content/5d04c8ae-5ebe-4433-8257-1c1e774503b2?syn-25a6b1a6=1))
+- Brazil declares three days of national mourning for Amazon activist chief Raoni (Euronews, [50 minutes ago](https://www.euronews.com/2026/12/14/brazil-declares-three-days-of-national-mourning-for-amazon-activist-chief-raoni))
+- Oracle announces early completion of OpenAI data centre (FT, [57 minutes ago](https://www.ft.com/content/238c82c1-9208-474f-af95-f498b064698d?syn-25a6b1a6=1))
+- Putin draws sharp rebuke from European leaders at G20 after claiming Ukraine was not invaded (Euronews, [1 hours ago](https://www.euronews.com/2026/12/14/putin-hits-out-at-western-sanctions-and-denies-invasion-of-ukraine-at-g20-summit))
+- Trump says US and Turkey agree a deal on F-35 jets (FT, [2 hours ago](https://www.ft.com/content/7d55e808-1d68-4d2e-85e1-c3288b8e4f08?syn-25a6b1a6=1))
+- Putin appearance at G20 overshadows Trump’s Miami summit (FT, [2 hours ago](https://www.ft.com/content/a9ad3da2-286c-49b8-8b18-df141e93b50c?syn-25a6b1a6=1))
+- Tokayev discusses space, AI and industrial cooperation with US companies ahead of G20 (Euronews, [2 hours ago](https://www.euronews.com/2026/12/14/tokayev-discusses-space-ai-and-industrial-cooperation-with-us-companies-ahead-of-g20))
+- Jefferies boss Rich Handler bets on NYC nightlife with Zero Bond stake (FT, [3 hours ago](https://www.ft.com/content/d5618e36-dd36-4e34-aab3-051ed25357f7?syn-25a6b1a6=1))
+- MEPs back ‘Made in Europe’ car rules despite Chinese retaliation threats (Euronews, [3 hours ago](https://www.euronews.com/2026/12/14/meps-back-made-in-europe-car-rules-despite-chinese-retaliation-threats))
+- Paris court convicts Omar Sy of insulting SNCF train controller, fines him €1,000 (Euronews, [4 hours ago](https://www.euronews.com/2026/12/14/paris-court-convicts-omar-sy-of-insulting-sncf-train-controller-fines-him-1000))
+- Russian defence ministry confirms holiday ceasefires (Euronews, [4 hours ago](https://www.euronews.com/2026/12/14/russian-defence-ministry-confirms-holiday-ceasefires))
+- Trump Media group’s merger with nuclear fusion company approved (FT, [4 hours ago](https://www.ft.com/content/a8e673c4-2763-442a-8576-5835e762ce70?syn-25a6b1a6=1))
+- Slavery reparations: Is Europe legally obliged to pay under UN guidance? (Euronews, [4 hours ago](https://www.euronews.com/2026/12/14/slavery-reparations-is-europe-legally-obliged-to-pay-under-un-guidance))
+- Can trust between nations be rebuilt? Leaders seek answers in Doha (Euronews, [4 hours ago](https://www.euronews.com/2026/12/14/can-trust-between-nations-be-rebuilt-leaders-seek-answers-in-doha))
+- Rescuers race to reach more than 50 workers feared trapped after India mine blast (Euronews, [5 hours ago](https://www.euronews.com/2026/12/14/rescuers-race-to-reach-more-than-50-workers-feared-trapped-after-india-mine-blast))
+- ECB unveils new euro banknotes featuring rivers and birds to replace bridges and windows (Euronews, [5 hours ago](https://www.euronews.com/2026/12/14/ecb-unveils-new-euro-banknotes-featuring-rivers-and-birds-to-replace-bridges-and-windows))
+- Scale your subscriptions with Group Purchases (Apple, [5 hours ago](https://developer.apple.com/news/scale-subscriptions-with-group-purchases))
+- Migrate your current users to a new app with App Replacement (Apple, [5 hours ago](https://developer.apple.com/news/migrate-users-with-app-replacement))
+- Nscale executive accused of stealing trade secrets from rival (FT, [5 hours ago](https://www.ft.com/content/06004b65-6c63-458f-a7b3-da166ff5c0ad?syn-25a6b1a6=1))
+- How Eisenkot can turn the page on Israel’s Netanyahu era (FT, [9 hours ago](https://www.ft.com/content/02fd7bbc-1f9b-44e2-98cb-f05f175e0c90?syn-25a6b1a6=1))
+- The Daily Hilario: Aspen (WAGNH, [13 hours ago](https://weaintgotnohistory.sbnation.com/bobby-ramblings/174811/the-daily-hilario-aspen))
+- Manchester City 3-3 Chelsea, Player Ratings: Leading from the middle (WAGNH, [15 hours ago](https://weaintgotnohistory.sbnation.com/premier-league/174803/manchester-city-3-3-chelsea-player-ratings-leading-from-the-middle))
+- China keeps disappointing even the pessimists (FT, [17 hours ago](https://www.ft.com/content/aa930e3b-a67f-4e36-8bf4-41514d1b7e58?syn-25a6b1a6=1))
+- US stocks to shake off AI jitters with double-digit gains in 2027, say Wall Street banks (FT, [17 hours ago](https://www.ft.com/content/4349e327-add7-47de-bdfe-8de83ab09af1?syn-25a6b1a6=1))
 
 <!-- news_marker ends -->
 
@@ -123,7 +111,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- word_marker starts -->
 
-> Peck's bad boy - noun: A person whose behavior embarrasses or annoys.
+> banquette - noun: A long upholstered bench along a wall, especially in a restaurant.
 
 <!-- word_marker ends -->
 
@@ -131,7 +119,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- quote_marker starts -->
 
-> The Product Owner should never act in the ScrumMaster role. The two roles have conflicting goals. - Zuzana Sochova
+> The ScrumMaster is never finished with learning. - Zuzana Sochova
 
 <!-- quote_marker ends -->
 
@@ -139,10 +127,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- eno_marker starts -->
 
-> Intentions
-> -credibility of
-> -nobility of
-> -humility of
+> You are an engineer
 
 <!-- eno_marker ends -->
 
@@ -150,9 +135,9 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- film_marker starts -->
 
-- Beyond Skyline (Rated: 3)
-- Released in 2017
-- Summary: A tough-as-nails detective embarks on a relentless pursuit to free his son from a nightmarish alien warship.
+- Felon (Rated: 2)
+- Released in 2008
+- Summary: Locked up for killing an intruder in self-defense, a family man must cope with life in the violent penal system.
 
 <!-- film_marker ends -->
 
@@ -160,12 +145,12 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- game_marker starts -->
 
-- Target: 692, using [1, 4, 4, 7, 50, 75]
-- Answer: 2 solutions.
+- Target: 141, using [2, 3, 8, 9, 10, 25]
+- Answer: 83 solutions.
 
 - <details><summary><code>Solution</code></summary>
 
-  Solution: ( ( 75 - 50 ) x 7 - 1 ) x 4 - 4
+  Solution: ( ( 10 + 9 - 8 ) x 2 + 25 ) x 3
 
    </details>
 
@@ -175,10 +160,10 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- blogroll_marker starts -->
 
-- DBlock by Daniel Doubrovkine [URL](https://code.dblock.org/) [Feed](https://code.dblock.org/feed.xml)
-- Codemanship [URL](https://codemanship.wordpress.com/) [Feed](https://codemanship.wordpress.com/feed/)
-- Marco Arment [URL](https://marco.org/) [Feed](http://www.marco.org/rss)
-- Scott Hanselman [URL](https://www.hanselman.com/blog/) [Feed](http://feeds.hanselman.com/ScottHanselman)
-- Robin Rendle [URL](https://robinrendle.com/) [Feed](https://robinrendle.com/feed.xml)
+- Rob Weychert [URL](https://v7.robweychert.com/) [Feed](http://feeds.feedburner.com/robweychert)
+- Peter Suhm [URL](https://petersuhm.com/) [Feed](https://petersuhm.com/feed/feed.xml)
+- Ian Betteridge [URL](https://www.ianbetteridge.com/) [Feed](https://www.ianbetteridge.com/rss/)
+- Calum Ryan (bookmarks) [URL](https://www.calumryan.com/bookmarks) [Feed](https://www.calumryan.com/feeds/bookmarks/rss)
+- Alvin Ashcroft (Morning Dew) [URL](https://alvinashcraft.com/) [Feed](https://www.alvinashcraft.com/feed.xml)
 
 <!-- blogroll_marker ends -->
