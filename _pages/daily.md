@@ -4,7 +4,7 @@ title: Daily Briefing and Updates
 seo_title: "Daily Briefing - Weather, News, Quotes and Updates"
 seo_description: "Today's automated daily briefing: local weather, MI5 threat level, football fixtures, stocks, top news, word of the day, quotes and a Countdown puzzle."
 permalink: /daily
-date: 2026-12-14
+date: 2026-12-16
 last_modified_at: "2026-10-16"
 ---
 
@@ -14,14 +14,14 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- weather_marker starts -->
 
-## On Monday, 14 December 2026
+## On Wednesday, 16 December 2026
 
-- The average temperature today is 12.48˚C,
-- With highs of 13.3˚C and lows of 11.47˚C,
-- It may feel like 12.16˚C with overcast clouds
+- The average temperature today is 12.21˚C,
+- With highs of 12.75˚C and lows of 11.58˚C,
+- It may feel like 11.76˚C with overcast clouds
 - The wind speed is 4.02m/s and visibility is 10000m
-- The pressure is 1019hPa and humidity is 91%
-- The sun will rise at 08:08 and set at 15:57
+- The pressure is 1015hPa and humidity is 87%
+- The sun will rise at 08:10 and set at 15:57
 
 <!-- weather_marker ends -->
 
@@ -30,7 +30,7 @@ _Good Morning, Here is your daily briefing..._
 <!-- threat_marker starts -->
 
 - The current threat level is <span class="highlighter">SEVERE</span>
-- It has been 228 days since the last change (2026-04-30)
+- It has been 229 days since the last change (2026-04-30)
 
 <!-- threat_marker ends -->
 
@@ -46,7 +46,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- doctrine_marker starts -->
 
-> Exploit the landscape.
+> Seek the best.
 
 <!-- doctrine_marker ends -->
 
@@ -54,7 +54,15 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- fixture_marker starts -->
 
-- No Fixtures
+- Tottenham Hotspur U21 v AC Milan U21
+- Ipswich Town Women v Tottenham Hotspur Women
+- Newcastle United Women v Manchester United Women
+- Sunderland AFC Women v Everton Women
+- Crystal Palace v Sunderland
+- Liverpool v AFC Bournemouth
+- Inter Milan Women v Arsenal Women
+- Manchester City Women v Austria Wien Women
+- OH Leuven Women v Chelsea Women
 
 <!-- fixture_marker ends -->
 
@@ -62,9 +70,9 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- stocks_marker starts -->
 
-- VWRL.L : 132.6999969482422
-- ^FTSE : 10757.7099609375
-- ^FTMC : 24215.3203125
+- VWRL.L : 131.00999450683594
+- ^FTSE : 10604.8603515625
+- ^FTMC : 24011.19921875
 
 <!-- stocks_marker ends -->
 
@@ -72,7 +80,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- jokes_marker starts -->
 
-> Miners are feeling the job industry, feels like they are stuck between a rock and a hard place and their bosses said they need to dig deeper to keep their jobs.
+> What do you call a female horse? Mary.
 
 <!-- jokes_marker ends -->
 
@@ -80,30 +88,47 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- news_marker starts -->
 
-- Judge throws out second case against James Comey (FT, [36 minutes ago](https://www.ft.com/content/5d04c8ae-5ebe-4433-8257-1c1e774503b2?syn-25a6b1a6=1))
-- Brazil declares three days of national mourning for Amazon activist chief Raoni (Euronews, [50 minutes ago](https://www.euronews.com/2026/12/14/brazil-declares-three-days-of-national-mourning-for-amazon-activist-chief-raoni))
-- Oracle announces early completion of OpenAI data centre (FT, [57 minutes ago](https://www.ft.com/content/238c82c1-9208-474f-af95-f498b064698d?syn-25a6b1a6=1))
-- Putin draws sharp rebuke from European leaders at G20 after claiming Ukraine was not invaded (Euronews, [1 hours ago](https://www.euronews.com/2026/12/14/putin-hits-out-at-western-sanctions-and-denies-invasion-of-ukraine-at-g20-summit))
-- Trump says US and Turkey agree a deal on F-35 jets (FT, [2 hours ago](https://www.ft.com/content/7d55e808-1d68-4d2e-85e1-c3288b8e4f08?syn-25a6b1a6=1))
-- Putin appearance at G20 overshadows Trump’s Miami summit (FT, [2 hours ago](https://www.ft.com/content/a9ad3da2-286c-49b8-8b18-df141e93b50c?syn-25a6b1a6=1))
-- Tokayev discusses space, AI and industrial cooperation with US companies ahead of G20 (Euronews, [2 hours ago](https://www.euronews.com/2026/12/14/tokayev-discusses-space-ai-and-industrial-cooperation-with-us-companies-ahead-of-g20))
-- Jefferies boss Rich Handler bets on NYC nightlife with Zero Bond stake (FT, [3 hours ago](https://www.ft.com/content/d5618e36-dd36-4e34-aab3-051ed25357f7?syn-25a6b1a6=1))
-- MEPs back ‘Made in Europe’ car rules despite Chinese retaliation threats (Euronews, [3 hours ago](https://www.euronews.com/2026/12/14/meps-back-made-in-europe-car-rules-despite-chinese-retaliation-threats))
-- Paris court convicts Omar Sy of insulting SNCF train controller, fines him €1,000 (Euronews, [4 hours ago](https://www.euronews.com/2026/12/14/paris-court-convicts-omar-sy-of-insulting-sncf-train-controller-fines-him-1000))
-- Russian defence ministry confirms holiday ceasefires (Euronews, [4 hours ago](https://www.euronews.com/2026/12/14/russian-defence-ministry-confirms-holiday-ceasefires))
-- Trump Media group’s merger with nuclear fusion company approved (FT, [4 hours ago](https://www.ft.com/content/a8e673c4-2763-442a-8576-5835e762ce70?syn-25a6b1a6=1))
-- Slavery reparations: Is Europe legally obliged to pay under UN guidance? (Euronews, [4 hours ago](https://www.euronews.com/2026/12/14/slavery-reparations-is-europe-legally-obliged-to-pay-under-un-guidance))
-- Can trust between nations be rebuilt? Leaders seek answers in Doha (Euronews, [4 hours ago](https://www.euronews.com/2026/12/14/can-trust-between-nations-be-rebuilt-leaders-seek-answers-in-doha))
-- Rescuers race to reach more than 50 workers feared trapped after India mine blast (Euronews, [5 hours ago](https://www.euronews.com/2026/12/14/rescuers-race-to-reach-more-than-50-workers-feared-trapped-after-india-mine-blast))
-- ECB unveils new euro banknotes featuring rivers and birds to replace bridges and windows (Euronews, [5 hours ago](https://www.euronews.com/2026/12/14/ecb-unveils-new-euro-banknotes-featuring-rivers-and-birds-to-replace-bridges-and-windows))
-- Scale your subscriptions with Group Purchases (Apple, [5 hours ago](https://developer.apple.com/news/scale-subscriptions-with-group-purchases))
-- Migrate your current users to a new app with App Replacement (Apple, [5 hours ago](https://developer.apple.com/news/migrate-users-with-app-replacement))
-- Nscale executive accused of stealing trade secrets from rival (FT, [5 hours ago](https://www.ft.com/content/06004b65-6c63-458f-a7b3-da166ff5c0ad?syn-25a6b1a6=1))
-- How Eisenkot can turn the page on Israel’s Netanyahu era (FT, [9 hours ago](https://www.ft.com/content/02fd7bbc-1f9b-44e2-98cb-f05f175e0c90?syn-25a6b1a6=1))
-- The Daily Hilario: Aspen (WAGNH, [13 hours ago](https://weaintgotnohistory.sbnation.com/bobby-ramblings/174811/the-daily-hilario-aspen))
-- Manchester City 3-3 Chelsea, Player Ratings: Leading from the middle (WAGNH, [15 hours ago](https://weaintgotnohistory.sbnation.com/premier-league/174803/manchester-city-3-3-chelsea-player-ratings-leading-from-the-middle))
-- China keeps disappointing even the pessimists (FT, [17 hours ago](https://www.ft.com/content/aa930e3b-a67f-4e36-8bf4-41514d1b7e58?syn-25a6b1a6=1))
-- US stocks to shake off AI jitters with double-digit gains in 2027, say Wall Street banks (FT, [17 hours ago](https://www.ft.com/content/4349e327-add7-47de-bdfe-8de83ab09af1?syn-25a6b1a6=1))
+- OpenAI floats a technique that makes exploits become more effective as they run (Register, [38 minutes ago](https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880))
+- Trump-Xi bonhomie conceals deep US-China tensions (FT, [1 hours ago](https://www.ft.com/content/f704b453-3781-4075-9f4a-dc639f801972?syn-25a6b1a6=1))
+- Border patrol agent charged with murder over Minneapolis shooting (FT, [2 hours ago](https://www.ft.com/content/601d7694-6e50-46d6-9169-c0555e30a5d2?syn-25a6b1a6=1))
+- Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets (Register, [2 hours ago](https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858))
+- Researcher forfeits bug bounty, publishes iOS sandbox escape zero day (Register, [3 hours ago](https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850))
+- Spain: Giant handcrafted nativity scene celebrates 35 years of work (Euronews, [3 hours ago](https://www.euronews.com/video/2026/12/15/spain-giant-handcrafted-nativity-scene-celebrates-35-years-of-work))
+- US citizen sentenced to 7.5 years in prison in Russia drug smuggling case (Euronews, [3 hours ago](https://www.euronews.com/2026/12/15/us-citizen-sentenced-to-75-years-in-prison-in-russia-in-drug-smuggling-case))
+- I spy with my little AI (Register, [3 hours ago](https://www.theregister.com/ai-and-ml/2026/12/15/i-spy-with-my-little-ai/5316838))
+- US immigration officer charged over fatal shooting of nurse Alex Pretti (Euronews, [4 hours ago](https://www.euronews.com/2026/12/15/us-immigration-officer-charged-over-fatal-shooting-of-nurse-alex-pretti))
+- Ukraine: Emotional scenes as 500 soldiers return from Russian captivity (Euronews, [4 hours ago](https://www.euronews.com/video/2026/12/15/ukraine-emotional-scenes-as-500-soldiers-return-from-russian-captivity))
+- UN readies caretaker secretary-general after election deadlock (FT, [4 hours ago](https://www.ft.com/content/70246e0d-d604-4bed-be41-e77c4bc28509?syn-25a6b1a6=1))
+- 'La bola negra' shortlisted in five categories for the 2027 Oscars (Euronews, [4 hours ago](https://www.euronews.com/2026/12/15/la-bola-negra-shortlisted-in-five-categories-for-the-2027-oscars))
+- ‘If somebody hits us, we’re prepared’: EU trade chief Šefčovič sharpens elbows in new episode of On The Record (Euronews, [4 hours ago](https://www.euronews.com/2026/12/15/if-somebody-hits-us-were-prepared-eu-trade-chief-sefcovic-sharpens-elbows-in-new-episode-o))
+- Trump’s Triumphal Arch is a matter of life or death, administration says (FT, [5 hours ago](https://www.ft.com/content/33689aa8-7853-4079-9ace-96b1da4626ed?syn-25a6b1a6=1))
+- NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers (Register, [5 hours ago](https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807))
+- Putin decree prompts state to seize funds from deceased Russians' bank accounts (Euronews, [5 hours ago](https://www.euronews.com/2026/12/15/putin-decree-prompts-state-to-seize-funds-from-deceased-russians-bank-accounts))
+- Trump says Zelenskyy and Putin should meet for talks on ending Ukraine war (Euronews, [6 hours ago](https://www.euronews.com/2026/12/15/trump-says-zelenskyy-and-putin-should-meet-for-talks-on-ending-ukraine-war))
+- Oracle AI cloud backlog takes a hit from US chip restrictions (Register, [6 hours ago](https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690))
+- Uzbekistan proposes G20 partnership with emerging middle powers and new trade links to Europe (Euronews, [6 hours ago](https://www.euronews.com/2026/12/15/uzbekistan-proposes-g20-partnership-with-emerging-middle-powers-and-new-trade-links-to-eur))
+- If the AI boom is going to unravel, now would be a good time (FT, [7 hours ago](https://www.ft.com/content/cbe4e120-977d-48a1-b307-1ff53b30118a?syn-25a6b1a6=1))
+- Leaders sign historic Trump Route Accords Declaration to reinforce key Eurasian transit project (Euronews, [7 hours ago](https://www.euronews.com/2026/12/15/leaders-sign-historic-trump-route-accords-declaration-to-reinforce-key-eurasian-transit-pr))
+- Get ready with the latest beta releases (Apple, [7 hours ago](https://developer.apple.com/news/get-ready-with-latest-beta-27-4))
+- MacBook jiggles caught on sensors let researchers log keystrokes (Register, [7 hours ago](https://www.theregister.com/security/2026/12/15/macbook-jiggles-caught-on-sensors-let-researchers-log-keystrokes/5316780))
+- Mailbird tells Windows users to reinstall OS after malware found in official downloads (Register, [7 hours ago](https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702))
+- Moisés Caicedo ‘won’t be back to full fitness for several weeks’ — report (WAGNH, [8 hours ago](https://weaintgotnohistory.sbnation.com/injury-news/174829/moises-caicedo-wont-be-back-to-full-fitness-for-several-weeks-report))
+- Windows 11 throws a TPM tantrum after November update (Register, [8 hours ago](https://www.theregister.com/os-platforms/2026/12/15/windows-11-throws-a-tpm-tantrum-after-november-update/5316678))
+- Training gallery: Preparations for Villa begin (CFC, [8 hours ago](https://www.chelseafc.com/en/news/gallery/training-gallery-preparations-for-villa-begin))
+- AI agents: be prepared to fail (Register, [9 hours ago](https://www.theregister.com/ai-and-ml/2026/12/15/sponsored-ai-agents-be-prepared-to-fail/5315802))
+- Four Chelsea Women matches selected for TV broadcast (CFC, [9 hours ago](https://www.chelseafc.com/en/news/article/four-chelsea-women-matches-selected-for-tv-broadcast))
+- FA Cup tickets: Blues vs West Ham on sale Thursday from £10 (CFC, [10 hours ago](https://www.chelseafc.com/en/news/article/womens-fa-cup-ticket-news-west-ham-at-home))
+- Roberto Di Matteo: History Maker (CFC, [10 hours ago](https://www.chelseafc.com/en/news/article/roberto-di-matteo-history-maker))
+- Trump says Zelenskyy should resign to secure peace in Ukraine (FT, [11 hours ago](https://www.ft.com/content/20c8b381-cea0-4ad4-b26b-02fd89c126af?syn-25a6b1a6=1))
+- Lifting the Lid with Maxence Lacroix (CFC, [12 hours ago](https://www.chelseafc.com/en/news/article/lifting-the-lid-with-maxence-lacroix))
+- Whoever masters AI phobia will succeed Trump (FT, [13 hours ago](https://www.ft.com/content/2bc5c5c0-c12e-4c1e-934d-6b792bec5f3c?syn-25a6b1a6=1))
+- US bank stocks slide as high rates and cyber risks threaten ‘Goldilocks’ era (FT, [14 hours ago](https://www.ft.com/content/9aa76620-9cfd-4af2-bebd-14f9ebaa8c3e?syn-25a6b1a6=1))
+- Local charities receive surprise visits from Chelsea players (CFC, [14 hours ago](https://www.chelseafc.com/en/news/article/local-charities-receive-surprise-visits-from-chelsea-players))
+- Carpenter: We have to be clinical in must-win game (CFC, [14 hours ago](https://www.chelseafc.com/en/news/article/carpenter-we-have-to-be-clinical-in-must-win-game))
+- The Daily Hilario: Tuesday (WAGNH, [16 hours ago](https://weaintgotnohistory.sbnation.com/bobby-ramblings/174816/the-daily-hilario-december-15th))
+- Xabi Alonso looking to keep Chelsea momentum going despite late setback against Manchester City (WAGNH, [16 hours ago](https://weaintgotnohistory.sbnation.com/premier-league/174820/xabi-alonso-looking-to-keep-chelsea-momentum-going-despite-late-setback-against-manchester-city))
+- OH Leuven vs Chelsea Women: How to watch, kick-off time, live stream info (CFC, [18 hours ago](https://www.chelseafc.com/en/news/article/oh-leuven-vs-chelsea-women-how-to-watch-kick-off-time-live-stream-info))
+- Dubai investment group failures leave thousands chasing their savings (FT, [20 hours ago](https://www.ft.com/content/9ecaf4ca-432a-4f4b-8de2-4b258274cc6e?syn-25a6b1a6=1))
 
 <!-- news_marker ends -->
 
@@ -111,7 +136,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- word_marker starts -->
 
-> banquette - noun: A long upholstered bench along a wall, especially in a restaurant.
+> dissever - verb tr.: To separate or divide into parts. verb intr.: To come apart or become separated.
 
 <!-- word_marker ends -->
 
@@ -119,7 +144,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- quote_marker starts -->
 
-> The ScrumMaster is never finished with learning. - Zuzana Sochova
+> If you as ScrumMaster keep the positivity high, you are halfway to achieving your goal. - Zuzana Sochova
 
 <!-- quote_marker ends -->
 
@@ -127,7 +152,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- eno_marker starts -->
 
-> You are an engineer
+> Take a break
 
 <!-- eno_marker ends -->
 
@@ -135,9 +160,9 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- film_marker starts -->
 
-- Felon (Rated: 2)
-- Released in 2008
-- Summary: Locked up for killing an intruder in self-defense, a family man must cope with life in the violent penal system.
+- The Program (Rated: 3)
+- Released in 2015
+- Summary: An Irish sports journalist becomes convinced that Lance Armstrong's performances during the Tour de France victories are fueled by banned substances. With this conviction, he starts hunting for evidence that will expose Armstrong.
 
 <!-- film_marker ends -->
 
@@ -145,12 +170,12 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- game_marker starts -->
 
-- Target: 141, using [2, 3, 8, 9, 10, 25]
-- Answer: 83 solutions.
+- Target: 117, using [6, 9, 10, 25, 75, 100]
+- Answer: 23 solutions.
 
 - <details><summary><code>Solution</code></summary>
 
-  Solution: ( ( 10 + 9 - 8 ) x 2 + 25 ) x 3
+  Solution: 75 x 9 / 25 + 100 - 10
 
    </details>
 
@@ -160,10 +185,10 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- blogroll_marker starts -->
 
-- Rob Weychert [URL](https://v7.robweychert.com/) [Feed](http://feeds.feedburner.com/robweychert)
-- Peter Suhm [URL](https://petersuhm.com/) [Feed](https://petersuhm.com/feed/feed.xml)
-- Ian Betteridge [URL](https://www.ianbetteridge.com/) [Feed](https://www.ianbetteridge.com/rss/)
-- Calum Ryan (bookmarks) [URL](https://www.calumryan.com/bookmarks) [Feed](https://www.calumryan.com/feeds/bookmarks/rss)
-- Alvin Ashcroft (Morning Dew) [URL](https://alvinashcraft.com/) [Feed](https://www.alvinashcraft.com/feed.xml)
+- Giles Turnbull [URL](https://gilest.org/) [Feed](https://gilest.org/feed/index.xml)
+- HeyDingus [URL](https://heydingus.net/) [Feed](https://heydingus.net/feed.rss)
+- Graham Cluley [URL](https://grahamcluley.com/) [Feed](http://feeds.feedburner.com/GrahamCluleysBlog)
+- Jekyll News [URL](https://jekyllrb.com/) [Feed](https://jekyllrb.com/feed.xml)
+- Julia Evans [URL](https://jvns.ca/) [Feed](https://jvns.ca/atom.xml)
 
 <!-- blogroll_marker ends -->
