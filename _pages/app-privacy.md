@@ -4,10 +4,10 @@ title: App Privacy - Mobile Application Privacy Policy
 seo_title: "App Privacy Policy - thechelsuk and Hiyd Mobile Apps"
 seo_description: "Privacy policy for thechelsuk and Hiyd iOS apps and browser extensions. No personal data, analytics or accounts; everything stays on your device."
 permalink: /app/privacy
-last_modified_at: "2026-10-22"
+last_modified_at: "2026-12-18"
 ---
 
-**Last updated:** _22nd October, 2026_
+**Last updated:** _18th December, 2026_
 
 ## Overview
 
@@ -45,12 +45,20 @@ Since we don't collect personal information, we cannot use it. All processing ha
 
 - **Local Processing**: All operations are performed locally on your device
 - **No Server Communication**: Our apps do not communicate with external servers, except where an app section below says so
-- **No Data Transmission**: Your content never leaves your device or iCloud drive
+- **No Data Transmission**: Your content never leaves your device or iCloud drive unless you choose to send it somewhere, as an app section below describes
 - **Device Security**: Your data security depends on your device's security measures
 
 ## Third-Party Services
 
 Neither Hiyd nor thechelsuk shares your data with any third-party services. Most of our apps work entirely offline after installation; the exceptions are listed below.
+
+## Hiyd
+
+Hiyd is a Markdown editor for Jekyll sites. It has no accounts, analytics, advertising or tracking, and we don't collect your data. Your posts are saved in your own iCloud Drive, or on your device if iCloud Drive is off. Text you share to Hiyd from another app is passed to it on your device.
+
+**Publishing to GitHub (optional, off unless you set it up):** publishing is an export of your own writing to your own GitHub repository. You add the repository and a personal access token you create on GitHub; the token is kept in your device's Keychain. When you publish a post, Hiyd sends that post, and nothing else, straight to GitHub using your token, under [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). It never passes through us, and we can't see it.
+
+Hiyd Plus and tips are handled by the App Store; we receive no payment details. Face ID and Touch ID are handled by your device, and Hiyd never sees your face or fingerprint.
 
 ## Opiuml
 

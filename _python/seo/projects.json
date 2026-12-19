@@ -9,7 +9,7 @@
   },
   "_projects/app-hiyd.md": {
     "seo_title": "Hiyd - Jekyll Companion App for iPhone and iPad",
-    "seo_description": "Hiyd is an iOS companion app for Jekyll sites: capture ideas, draft Markdown posts with front matter and export to iCloud Drive or Working Copy."
+    "seo_description": "Hiyd is a Markdown editor for Jekyll sites on iPhone and iPad: write posts with front matter, preview them, and publish to GitHub with Hiyd Plus."
   },
   "_projects/app-lansdown-foundry.md": {
     "seo_title": "Lansdown Foundry - Make Fonts From Handwriting on iPad",
@@ -101,7 +101,7 @@
   },
   "_projects/web-hiyd.md": {
     "seo_title": "Hiyd.uk - Marketing Site for the Hiyd Jekyll App",
-    "seo_description": "Hiyd.uk is a one page marketing site for the Hiyd Jekyll companion app, built with HTML and CSS on GitHub Pages, with features and download links."
+    "seo_description": "Hiyd.uk is the Jekyll site for the Hiyd app, hosted on GitHub Pages, with its features, guides, FAQ, support and a link to the App Store."
   },
   "_projects/web-links.md": {
     "seo_title": "Links - Free Link-in-Bio Site on GitHub Pages",

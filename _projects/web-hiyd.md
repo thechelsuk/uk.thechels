@@ -2,15 +2,15 @@
 layout: projects
 title: Hiyd.uk
 seo_title: "Hiyd.uk - Marketing Site for the Hiyd Jekyll App"
-seo_description: "Hiyd.uk is a one page marketing site for the Hiyd Jekyll companion app, built with HTML and CSS on GitHub Pages, with features and download links."
+seo_description: "Hiyd.uk is the Jekyll site for the Hiyd app, hosted on GitHub Pages, with its features, guides, FAQ, support and a link to the App Store."
 permalink: /projects/hiyd-web
 class: websites
 i_name: Visit
 i_url: "https://hiyd.uk"
-summary: "A simple one page marketing site for hiyd."
+summary: "The website for the Hiyd app, with its features, guides and support."
 type: website
 ---
 
-Hiyd is a lightweight companion for those running a Jekyll-powered sites, similar markdown-led static-site generation, or document stores from your phone. Capture ideas, draft posts, and export clean front-matter without opening a laptop.
+Hiyd is a fast Markdown editor for Jekyll and GitHub Pages sites. Write a post on your phone, add its front matter, and publish it straight to your GitHub repository with Hiyd Plus, without opening a laptop.
 
-This is a simple one page marketing site built using HTML, CSS, and hosted on GitHub Pages. It serves as a landing page for the Hiyd app, providing information about the app's features and a link to download it from the iOS App Store.
+Hiyd.uk is the app's website, built with Jekyll and hosted on GitHub Pages. It sets out the app's features, has guides, an FAQ and support pages, and links to the app on the App Store.
