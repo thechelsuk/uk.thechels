@@ -4,7 +4,7 @@ title: Daily Briefing and Updates
 seo_title: "Daily Briefing - Weather, News, Quotes and Updates"
 seo_description: "Today's automated daily briefing: local weather, MI5 threat level, football fixtures, stocks, top news, word of the day, quotes and a Countdown puzzle."
 permalink: /daily
-date: 2026-12-19
+date: 2026-12-20
 last_modified_at: "2026-10-16"
 ---
 
@@ -14,14 +14,14 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- weather_marker starts -->
 
-## On Saturday, 19 December 2026
+## On Sunday, 20 December 2026
 
-- The average temperature today is 7.89˚C,
-- With highs of 9.17˚C and lows of 7.14˚C,
-- It may feel like 4.5˚C with few clouds
-- The wind speed is 6.17m/s and visibility is 10000m
-- The pressure is 975hPa and humidity is 83%
-- The sun will rise at 08:12 and set at 15:58
+- The average temperature today is 5.08˚C,
+- With highs of 7.65˚C and lows of 4.75˚C,
+- It may feel like 3.99˚C with scattered clouds
+- The wind speed is 1.54m/s and visibility is 10000m
+- The pressure is 995hPa and humidity is 95%
+- The sun will rise at 08:13 and set at 15:58
 
 <!-- weather_marker ends -->
 
@@ -30,7 +30,7 @@ _Good Morning, Here is your daily briefing..._
 <!-- threat_marker starts -->
 
 - The current threat level is <span class="highlighter">SEVERE</span>
-- It has been 233 days since the last change (2026-04-30)
+- It has been 234 days since the last change (2026-04-30)
 
 <!-- threat_marker ends -->
 
@@ -46,7 +46,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- doctrine_marker starts -->
 
-> Set exceptional standards.
+> Use a common language.
 
 <!-- doctrine_marker ends -->
 
@@ -54,7 +54,23 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- fixture_marker starts -->
 
-- No Fixtures
+- FC Halifax Town v Solihull Moors
+- Charlton Athletic Women v Arsenal Women
+- Manchester City Women v Everton Women
+- Durham Women v Ipswich Town Women
+- Colchester United v Fleetwood Town
+- Wealdstone v Barrow AFC
+- Brighton & Hove Albion v Ipswich Town
+- Nottingham Forest v Everton
+- Sunderland v Crystal Palace
+- Liverpool Women v Crystal Palace Women
+- West Ham United Women v Birmingham City Women
+- Newcastle United Women v Watford Women
+- Sheffield United Women v Sunderland AFC Women
+- Manchester United Women v Tottenham Hotspur Women
+- Leicester City Women v Burnley Women
+- Carlisle United v Aldershot Town
+- Arsenal v Manchester United
 
 <!-- fixture_marker ends -->
 
@@ -72,7 +88,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- jokes_marker starts -->
 
-> Miners are feeling the job industry, feels like they are stuck between a rock and a hard place and their bosses said they need to dig deeper to keep their jobs.
+> At school, during the creative classes, I was only good at drawing night time scenes featuring lots of curtains, blinds, and shadows, my tutor said I had really mastered the dark arts.
 
 <!-- jokes_marker ends -->
 
@@ -80,48 +96,35 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- news_marker starts -->
 
-- Never-before-seen cyberweapon used in US water system attacks (Register, [4 minutes ago](https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848))
-- Trump administration advances nearly $7 billion in arms sales to Israel (Euronews, [21 minutes ago](https://www.euronews.com/2026/12/19/trump-administration-advances-nearly-7-billion-in-arms-sales-to-israel))
-- Germany’s Diehl family enters race for TK Elevator business (FT, [1 hours ago](https://www.ft.com/content/70964d13-4dc0-4261-ac57-c332c480e996?syn-25a6b1a6=1))
-- British space worms splash down to help long-term space missions (Register, [1 hours ago](https://www.theregister.com/science/2026/12/19/british-space-worms-splash-down-to-help-long-term-space-missions/5317706))
-- Spain issues health alert over toxic seeds in pink pepper and pepper mixes (Euronews, [1 hours ago](https://www.euronews.com/2026/12/19/spain-issues-health-alert-over-toxic-seeds-in-pink-pepper-and-pepper-mixes))
-- Global health funding cuts raise concerns over Europe's security, report warns (Euronews, [1 hours ago](https://www.euronews.com/2026/12/19/global-health-funding-cuts-raise-concerns-over-europes-security-report-warns))
-- From Brexit to Breturn? How Britain rediscovered Europe in 2026 (Euronews, [1 hours ago](https://www.euronews.com/2026/12/19/from-brexit-to-breturn-how-britain-rediscovered-europe-in-2026))
-- Captain missing after drones strike three merchant ships in Black Sea (Euronews, [1 hours ago](https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea))
-- France passes 2027 budget after no-confidence motions fail (Euronews, [2 hours ago](https://www.euronews.com/2026/12/19/frances-2027-budget-adopted-after-14-no-confidence-motions-rejected))
-- Trump to meet North Korean leader Kim Jong-un 'sometime next year' (Euronews, [2 hours ago](https://www.euronews.com/2026/12/19/trump-to-meet-north-korean-leader-kim-jong-un-sometime-next-year))
-- The Daily Hilario: Saturday (WAGNH, [2 hours ago](https://weaintgotnohistory.sbnation.com/bobby-ramblings/174923/the-daily-hilario-december-19th))
-- AI use by European businesses is growing fast: Which countries lead and what do firms use it for? (Euronews, [3 hours ago](https://www.euronews.com/2026/12/19/ai-use-by-european-businesses-is-growing-fast-which-countries-lead-and-what-do-firms-use-i))
-- Win a Cole Palmer signed shirt! (CFC, [3 hours ago](https://www.chelseafc.com/en/news/article/win-a-cole-palmer-signed-shirt-web))
-- Luigi Mangione sentenced to 35 years in prison over killing of US healthcare executive (Euronews, [3 hours ago](https://www.euronews.com/2026/12/19/luigi-mangione-sentenced-to-35-years-in-prison-over-killing-of-us-healthcare-executive))
-- Global gambling industry nears $1 trillion as AI and online betting reshape the market (Euronews, [4 hours ago](https://www.euronews.com/2026/12/19/global-gambling-industry-nears-1-trillion-as-ai-and-online-betting-reshape-the-market))
-- Santa Claude is coming to town. No more checking it twice (FT, [5 hours ago](https://www.ft.com/content/7b1ee53f-9ab6-4ac1-a88d-46a024da71a3?syn-25a6b1a6=1))
-- Macquarie hands KCom to lenders after £500mn writedown (FT, [5 hours ago](https://www.ft.com/content/7fa8c515-d920-45e4-8193-ab18a03a0abd))
-- Gabriel Attal takes aim at French pensioners in bid for presidency (FT, [5 hours ago](https://www.ft.com/content/202cfe5f-3def-45c1-9deb-e1f3fe1e5642?syn-25a6b1a6=1))
-- Be a Buffett of ideas (FT, [5 hours ago](https://www.ft.com/content/a6e21723-1d79-45e6-90d9-bf56e62b7efb?syn-25a6b1a6=1))
-- The big cultural quiz of 2026 (FT, [5 hours ago](https://www.ft.com/content/2f6caf55-1b77-4907-af05-e55d350cd152?syn-25a6b1a6=1))
-- Lola Brown living the dream after first ever Chelsea Women goal (WAGNH, [5 hours ago](https://weaintgotnohistory.sbnation.com/chelsea-fc-women/174896/lola-brown-living-the-dream-after-first-ever-chelsea-women-goal))
-- Brighton &#038; Hove Albion WFC vs. Chelsea FCW, Women&#8217;s Super League: Preview, team news, how to watch (WAGNH, [10 hours ago](https://weaintgotnohistory.sbnation.com/chelsea-fc-women/174932/brighton-hove-albion-wfc-vs-chelsea-fcw-womens-super-league-preview-team-news-how-to-watch))
-- US soldier who bet on Maduro capture convicted in Polymarket trading case (FT, [11 hours ago](https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1))
-- Chelsea Women to face AS Roma or Real Madrid in UEFA Women’s Champions League quarter-finals (WAGNH, [12 hours ago](https://weaintgotnohistory.sbnation.com/chelsea-fc-women/174925/chelsea-women-to-face-as-roma-or-real-madrid-in-uefa-womens-champions-league-quarter-finals))
-- Perplexity's new agent collaborates with a medley of models (Register, [13 hours ago](https://www.theregister.com/ai-and-ml/2026/12/18/perplexitys-new-agent-collaborates-with-a-medley-of-models/5317816))
-- How cyber hackers stole Australia’s Christmas (FT, [13 hours ago](https://www.ft.com/content/b48ce165-7fc3-4e72-97a3-64a7bbca7535))
-- Open-weight models as good as frontier LLMs for diagnosing outages (Register, [13 hours ago](https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820))
-- Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street (FT, [13 hours ago](https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1))
-- Dive into agentic coding (Apple, [14 hours ago](https://developer.apple.com/news/?id=35iax50x))
-- Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop (Register, [16 hours ago](https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773))
-- It is back to basics for investors (FT, [16 hours ago](https://www.ft.com/content/78e73d8c-1ef8-4301-9bc1-616503642dfa?syn-25a6b1a6=1))
-- Bjorn feeling 'confident and clear' ahead of tough Brighton clash (CFC, [16 hours ago](https://www.chelseafc.com/en/news/article/bjorn-feeling-confident-and-clear-ahead-of-tough-brighton-clash))
-- Training gallery: Reece and Lauren James back on the pitch together (CFC, [17 hours ago](https://www.chelseafc.com/en/news/gallery/training-gallery-reece-and-lauren-james-back-on-the-pitch-together))
-- FPL 2026/27: Chelsea Gameweek 16 (CFC, [17 hours ago](https://www.chelseafc.com/en/news/article/fpl-2026-27-chelsea-gameweek-16))
-- The Famous CFC with Molson Coors is heading to Melbourne and Wise will be with us (CFC, [17 hours ago](https://www.chelseafc.com/en/news/article/the-famous-cfc-with-molson-coors-is-heading-to-melbourne))
-- If Google can turn off AI Overviews for school kids, what about the rest of us? (Register, [17 hours ago](https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788))
-- Anthropic offers scientists $100 million to find out whether its AI is talking nonsense (Register, [18 hours ago](https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779))
-- Key talking points from Bompastor's pre-Brighton press conference (CFC, [18 hours ago](https://www.chelseafc.com/en/news/article/key-talking-points-from-bompastors-pre-brighton-press-conference))
-- Gallery: Christmas kickaround with the kids! (CFC, [19 hours ago](https://www.chelseafc.com/en/news/gallery/gallery-christmas-kickaround-with-the-kids))
-- 1Password to ditch corporate Linux devices after bogus job interview led to breach (Register, [20 hours ago](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662))
-- Qualcomm puts Alphawave jobs on the chopping block a year after $2.4B takeover (Register, [21 hours ago](https://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696))
-- 'Techflation' will swallow much of next year's IT budget increases (Register, [22 hours ago](https://www.theregister.com/on-prem/2026/12/18/techflation-will-swallow-much-of-next-years-it-budget-increases/5317619))
+- Ukraine launches fresh attack on Crimean Bridge as Kyiv reports continued Russian strikes (Euronews, [1 hours ago](https://www.euronews.com/2026/12/20/ukraine-launches-fresh-attack-on-crimean-bridge-russia-says))
+- 106 years on the seabed: new dispute over an imperial German U-boat (Euronews, [1 hours ago](https://www.euronews.com/2026/12/20/106-years-on-the-seabed-new-dispute-over-an-imperial-german-u-boat))
+- Dozens injured in Israel as anti-government protests turn violent (FT, [2 hours ago](https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95?syn-25a6b1a6=1))
+- Saudi strikes kill 10 in Sanaa, Yemen's Houthis say (Euronews, [2 hours ago](https://www.euronews.com/2026/12/20/saudi-strikes-kill-10-in-sanaa-yemens-houthis-say))
+- How should Chelsea line up against Aston Villa? (WAGNH, [2 hours ago](https://weaintgotnohistory.sbnation.com/premier-league/174989/how-should-chelsea-line-up-against-aston-villa))
+- The Daily Hilario: Sunday (WAGNH, [2 hours ago](https://weaintgotnohistory.sbnation.com/bobby-ramblings/174975/the-daily-hilario-december-20th))
+- Alonso on adapting to face unique Villa challenge (CFC, [2 hours ago](https://www.chelseafc.com/en/news/article/alonso-on-adapting-to-face-unique-villa-challenge))
+- At least 29 police officers injured as Israeli anti-government protests turn violent (Euronews, [2 hours ago](https://www.euronews.com/2026/12/20/at-least-29-police-officers-injured-as-israeli-anti-government-protests-turn-violent))
+- The Mystery of the Ulfberht swords: Who forged the Vikings’ most prized weapons? (Euronews, [3 hours ago](https://www.euronews.com/2026/12/20/mystery-of-ulfberht-swords-where-were-the-vikings-luxury-weapons-forged))
+- US intelligence believes Russia was behind deadly Serbia explosives factory blast: report (Euronews, [3 hours ago](https://www.euronews.com/2026/12/20/us-intelligence-believes-russia-was-behind-deadly-serbia-explosives-factory-blast-report))
+- António Guterres is leaving the UN. Is the planet any better off than it was 10 years ago? (Euronews, [4 hours ago](https://www.euronews.com/2026/12/20/antonio-guterres-is-leaving-the-un-is-the-planet-any-better-off-than-it-was-10-years-ago))
+- Latest news bulletin December 20th, 2026 – Morning (Euronews, [4 hours ago](https://www.euronews.com/video/2026/12/20/latest-news-bulletin-december-20th-2026-morning))
+- New Year’s Eve 2026: 10 of the best places to celebrate in Europe (Euronews, [4 hours ago](https://www.euronews.com/2026/12/20/new-years-eve-2026-10-of-the-best-places-to-celebrate-in-europe))
+- Erin Cuthbert: Brighton win will be important at the end of the season (CFC, [4 hours ago](https://www.chelseafc.com/en/news/article/erin-cuthbert-brighton-win-will-be-important-at-the-end-of-the-season))
+- Gratitude doesn’t have to be a platitude (FT, [5 hours ago](https://www.ft.com/content/c6c96241-599a-4dd7-ac33-cf2b481f24d3?syn-25a6b1a6=1))
+- Foie gras, turkey and politics: France gears up for divisive Christmas (FT, [5 hours ago](https://www.ft.com/content/25f78881-262a-4393-836e-08d777bb4e1b?syn-25a6b1a6=1))
+- How Iran fought back (FT, [5 hours ago](https://ig.ft.com/iran-fightback?syn-25a6b1a6=1))
+- Year in a word: P(doom) (FT, [5 hours ago](https://www.ft.com/content/79613771-f00b-4610-b659-63df6dae857a?syn-25a6b1a6=1))
+- Europe warned of threat to tax revenues from AI revolution (FT, [5 hours ago](https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1))
+- Sovereign wealth funds review UK property investments ahead of new tax (FT, [5 hours ago](https://www.ft.com/content/2ba074c7-1482-4c4f-a9a8-9b54684b099a?syn-25a6b1a6=1))
+- Navarre startup designs 3D organ replicas so surgeons can practise operations (Euronews, [5 hours ago](https://www.euronews.com/2026/12/20/navarre-startup-designs-3d-organ-replicas-so-surgeons-can-practise-operations))
+- Vance booed by Republican activists as 2028 shadow campaign heats up (FT, [12 hours ago](https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1))
+- Blues looking to continue fine Monday night record (CFC, [17 hours ago](https://www.chelseafc.com/en/news/article/blues-looking-to-continue-fine-monday-night-record))
+- Lexi Potter: 'We're in a good place!' (CFC, [17 hours ago](https://www.chelseafc.com/en/news/article/lexi-potter-were-in-a-good-place))
+- Sonia Bompastor: We had to fight for Brighton win (CFC, [18 hours ago](https://www.chelseafc.com/en/news/article/sonia-bompastor-we-had-to-fight-for-brighton-win))
+- Marco Palestra: Team spirit key to Chelsea success (CFC, [19 hours ago](https://www.chelseafc.com/en/news/article/marco-palestra-team-spirit-key-to-chelsea-success))
+- Brighton &#038; Hove Albion WFC 1-2 Chelsea FCW, Women’s Super League: Post-match reaction (WAGNH, [20 hours ago](https://weaintgotnohistory.sbnation.com/chelsea-fc-women/174970/brighton-hove-albion-wfc-1-2-chelsea-fcw-womens-super-league-post-match-reaction))
+- Brighton &#038; Hove Albion WFC vs. Chelsea FCW, Women’s Super League: Lineups &#038; Game Thread (WAGNH, [22 hours ago](https://weaintgotnohistory.sbnation.com/chelsea-fc-women/174958/brighton-hove-albion-wfc-vs-chelsea-fcw-womens-super-league-confirmed-lineups-how-to-watch))
+- Iran stand-off threatens to derail US defence bill for first time in 65 years (FT, [23 hours ago](https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1))
 
 <!-- news_marker ends -->
 
@@ -137,7 +140,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- quote_marker starts -->
 
-> Management is doing things right; leadership is doing the right things - Peter F. Drucker
+> The art of leadership is saying no, not yes. It is very easy to say yes - Tony Blair
 
 <!-- quote_marker ends -->
 
@@ -145,7 +148,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- eno_marker starts -->
 
-> Imagine the music as a moving chain or caterpillar
+> Balance the consistency principle with the inconsistency principle
 
 <!-- eno_marker ends -->
 
@@ -153,9 +156,9 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- film_marker starts -->
 
-- The Man from U.N.C.L.E. (Rated: 5)
-- Released in 2015
-- Summary: In the early 1960s, CIA agent Napoleon Solo and KGB operative Illya Kuryakin participate in a joint mission against a mysterious criminal organization, which is working to proliferate nuclear weapons.
+- Catfish (Rated: 6)
+- Released in 2010
+- Summary: Young filmmakers document their colleague's budding online friendship with a young woman and her family which leads to an unexpected series of discoveries.
 
 <!-- film_marker ends -->
 
@@ -163,12 +166,12 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- game_marker starts -->
 
-- Target: 909, using [2, 3, 7, 9, 25, 50]
-- Answer: 14 solutions.
+- Target: 256, using [1, 8, 10, 50, 75, 100]
+- Answer: 2 solutions.
 
 - <details><summary><code>Solution</code></summary>
 
-  Solution: ( 25 - 7 ) x 50 + 9
+  Solution: 10 x 8 + 100 + 75 + 1
 
    </details>
 
@@ -178,10 +181,10 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- blogroll_marker starts -->
 
-- Troy Hunt [URL](https://www.troyhunt.com/) [Feed](https://www.troyhunt.com/rss/)
-- Jon Shamir [URL](https://jonshamir.com/) [Feed](https://jonshamir.com/rss.xml)
-- Jeff Geerling [URL](https://www.jeffgeerling.com/) [Feed](https://www.jeffgeerling.com/blog.xml)
-- Michael Tsai [URL](https://mjtsai.com/blog) [Feed](https://mjtsai.com/blog/feed/)
-- Alice Bartlett [URL](https://alicebartlett.co.uk/) [Feed](https://alicebartlett.co.uk/feed.xml)
+- Splitbrain (Andreas Gohr) [URL](https://www.splitbrain.org/) [Feed](https://www.splitbrain.org/feed/blog)
+- Monevator [URL](https://monevator.com/) [Feed](https://feeds.feedburner.com/monevatorcom)
+- Adam Caudill [URL](https://adamcaudill.com/blog/) [Feed](https://adamcaudill.com/blog/index.xml)
+- Beard FM [URL](https://beard.fm/blog/) [Feed](https://beard.fm/blog?format=rss)
+- Alchemists [URL](https://alchemists.io/) [Feed](https://www.alchemists.io/feeds/news.xml)
 
 <!-- blogroll_marker ends -->
