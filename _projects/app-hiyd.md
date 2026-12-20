@@ -42,7 +42,7 @@ Hiyd is a fast Markdown editor for Jekyll and GitHub Pages sites. Write a post o
 
 ## Hiyd Plus
 
-Writing, previewing, saving, sharing and exporting posts are free. Publishing to GitHub, in the app and from Shortcuts, needs Hiyd Plus, a yearly subscription. If you set up GitHub publishing before Hiyd Plus, you get a year free. You can also leave a one-time tip, which unlocks nothing.
+Writing, previewing, saving, sharing and exporting posts are free. Publishing to GitHub, in the app and from Shortcuts, needs Hiyd Plus, a yearly subscription. If you set up GitHub publishing before Hiyd Plus, you get one year free, which doesn't renew. You can also leave a one-time tip, which unlocks nothing.
 
 ## More
 
