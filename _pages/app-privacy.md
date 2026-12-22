@@ -4,10 +4,10 @@ title: App Privacy - Mobile Application Privacy Policy
 seo_title: "App Privacy Policy - thechelsuk and Hiyd Mobile Apps"
 seo_description: "Privacy policy for thechelsuk and Hiyd iOS apps and browser extensions. No personal data, analytics or accounts; everything stays on your device."
 permalink: /app/privacy
-last_modified_at: "2026-12-18"
+last_modified_at: "2026-12-22"
 ---
 
-**Last updated:** _18th December, 2026_
+**Last updated:** _22nd December, 2026_
 
 ## Overview
 
@@ -75,6 +75,18 @@ Transcripts made on your device use Apple's on-device speech recognition, and ep
 **Instant updates (optional, off unless you turn it on):** your device's push notification token and the addresses of the public feeds you follow are sent to our update server, hosted on Cloudflare, so it can tell your device when a new episode appears. It never receives feeds that need a login, your listening history, or anything that identifies you. Apple's DeviceCheck confirms requests come from a genuine device without identifying you. A device's data is deleted after 60 days without contact, or straight away if you turn the setting off.
 
 You can export your library at any time (Settings › Backup, or OPML export), even without a subscription.
+
+## Dasher
+
+Dasher is a dashboard for Apple TV, laid out from an iPhone or iPad. It has no accounts, analytics, advertising or tracking, no servers of its own, and we don't collect your data. Your layout, tile settings and theme sync between your devices through your own iCloud account, which we can't read.
+
+- **Calendar**: if you share calendars with the TV, Dasher on your iPhone or iPad reads the next two weeks of events (title, time and colour) from the calendars you choose and passes them to your Apple TV through your iCloud account. Nothing else from your calendars leaves that device.
+- **HomeKit cameras**: Dasher on your iPhone or iPad lists the cameras in your homes so you can choose one for a tile; only the home and camera names you pick go into your layout. The camera tile shows a live view from that camera on your Apple TV. Video goes from your home to your Apple TV through HomeKit and is never recorded, stored or sent anywhere else.
+- **Weather**: forecasts come from Apple Weather for the place you type into the weather tile. Apple receives that place's coordinates, not your device's location.
+- **Feeds**: each RSS or Atom feed you add is fetched straight from the server that publishes it, which receives your device's IP address and the request, under its publisher's own privacy policy.
+- **GitHub**: if you add a GitHub tile, the tokens you enter are saved encrypted in your private iCloud database and sent only to GitHub, to read your repositories' alert, issue and pull request counts, under [GitHub's privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
+- **Music**: the Music tile checks whether the Music app is playing on your Apple TV, lists your playlists so you can pick one, and can play, pause, skip or shuffle. It stays on the Apple TV.
+- **Purchases**: the optional tips are handled by Apple through the App Store; we receive no payment details.
 
 ## Children's Privacy
 
