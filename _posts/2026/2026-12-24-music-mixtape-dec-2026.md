@@ -11,7 +11,6 @@ syndicate:
   - bluesky
   - textlog
   - devnull
-
 ---
 
 What I've been listening to this month.
