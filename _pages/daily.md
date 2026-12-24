@@ -4,7 +4,7 @@ title: Daily Briefing and Updates
 seo_title: "Daily Briefing - Weather, News, Quotes and Updates"
 seo_description: "Today's automated daily briefing: local weather, MI5 threat level, football fixtures, stocks, top news, word of the day, quotes and a Countdown puzzle."
 permalink: /daily
-date: 2026-12-23
+date: 2026-12-24
 last_modified_at: "2026-10-16"
 ---
 
@@ -14,13 +14,13 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- weather_marker starts -->
 
-## On Wednesday, 23 December 2026
+## On Thursday, 24 December 2026
 
-- The average temperature today is 10.97˚C,
-- With highs of 11.9˚C and lows of 10.39˚C,
-- It may feel like 10.32˚C with broken clouds
-- The wind speed is 4.92m/s and visibility is 8000m
-- The pressure is 1018hPa and humidity is 84%
+- The average temperature today is 11.02˚C,
+- With highs of 11.96˚C and lows of 10.17˚C,
+- It may feel like 10.55˚C with broken clouds
+- The wind speed is 6.17m/s and visibility is 9000m
+- The pressure is 1019hPa and humidity is 91%
 - The sun will rise at 08:14 and set at 16:00
 
 <!-- weather_marker ends -->
@@ -30,7 +30,7 @@ _Good Morning, Here is your daily briefing..._
 <!-- threat_marker starts -->
 
 - The current threat level is <span class="highlighter">SEVERE</span>
-- It has been 237 days since the last change (2026-04-30)
+- It has been 238 days since the last change (2026-04-30)
 
 <!-- threat_marker ends -->
 
@@ -46,7 +46,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- doctrine_marker starts -->
 
-> Challenge assumptions.
+> Set exceptional standards.
 
 <!-- doctrine_marker ends -->
 
@@ -62,9 +62,9 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- stocks_marker starts -->
 
-- VWRL.L : 137.22000122070312
-- ^FTSE : 10899.8095703125
-- ^FTMC : 24704.669921875
+- VWRL.L : 138.10000610351562
+- ^FTSE : 10948.25
+- ^FTMC : 24783.8203125
 
 <!-- stocks_marker ends -->
 
@@ -72,7 +72,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- jokes_marker starts -->
 
-> It is an awful time in the hairdresser industry with so many cuts.
+> Why did the Jazzman cross the road? To get from A to B flat 6th.
 
 <!-- jokes_marker ends -->
 
@@ -80,47 +80,46 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- news_marker starts -->
 
-- Afghanistan says 12 civilians killed in Pakistani airstrikes as Islamabad reports 19 militants dead (Euronews, [2 minutes ago](https://www.euronews.com/2026/12/23/afghanistan-says-12-civilians-killed-in-pakistani-airstrikes-as-islamabad-reports-19-milit))
-- IRGC says three tankers exploded after hitting mines in Hormuz (Euronews, [6 minutes ago](https://www.euronews.com/2026/12/23/irgc-says-three-tankers-exploded-after-hitting-mines-in-hormuz))
-- Oil prices to fall in 2027 as Middle East exports return, forecast Wall Street banks (FT, [14 minutes ago](https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1))
-- Spain confirms Eurovision 2027 boycott over Israel's participation (Euronews, [28 minutes ago](https://www.euronews.com/2026/12/23/spain-confirms-eurovision-2027-boycott-over-israels-participation))
-- What is happening in Zaporizhzhia, the southern Ukrainian city Russia wants to cut in two? (Euronews, [34 minutes ago](https://www.euronews.com/2026/12/23/what-is-happening-in-zaporizhzhia-the-southern-ukrainian-city-russia-wants-to-cut-in-two))
-- Harbin's giant snow sculptures and ice castles draw winter visitors (Euronews, [35 minutes ago](https://www.euronews.com/video/2026/12/23/harbins-giant-snow-sculptures-and-ice-castles-draw-winter-visitors))
-- The art of protesting: How placards became the symbol of France's student movement (Euronews, [44 minutes ago](https://www.euronews.com/2026/12/23/the-art-of-protesting-how-placards-became-the-symbol-of-frances-student-movement))
-- Last chance: These top European attractions are set to close for renovations in 2027 (Euronews, [59 minutes ago](https://www.euronews.com/2026/12/23/last-chance-these-top-european-attractions-are-set-to-close-for-renovations-in-2027))
-- Latest news bulletin December 23rd, 2026 – Midday (Euronews, [1 hours ago](https://www.euronews.com/video/2026/12/23/latest-news-bulletin-december-23rd-2026-midday))
-- PwC boss sparked concern by downing whiskey on stage with Jensen Huang (FT, [1 hours ago](https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276?syn-25a6b1a6=1))
-- 'He can now rest in peace': Maradona's daughters and fans react to verdict (Euronews, [1 hours ago](https://www.euronews.com/video/2026/12/23/he-can-now-rest-in-peace-maradonas-daughters-and-fans-react-to-verdict))
-- US approves $12-billion missile warning system deal for Saudi Arabia as Houthi attacks resume (Euronews, [1 hours ago](https://www.euronews.com/2026/12/23/us-approves-12-billion-missile-warning-system-deal-for-saudi-arabia-as-houthi-attacks-resu))
-- Naughty-or-nice ACID compliance: How nobody on the Xmas list gets double-checked twice (Register, [1 hours ago](https://www.theregister.com/databases/2026/12/23/naughty-or-nice-acid-compliance-how-nobody-on-the-xmas-list-gets-double-checked-twice/5317666))
-- The UK's National Physical Laboratory talks sovereignty in timekeeping (Register, [2 hours ago](https://www.theregister.com/offbeat/2026/12/23/the-uks-national-physical-laboratory-talks-sovereignty-in-timekeeping/5317382))
-- Coventry vs Chelsea preview: TV channel, kick-off time and how to watch (CFC, [3 hours ago](https://www.chelseafc.com/en/news/article/coventry-vs-chelsea-preview-tv-channel-kick-off-time-and-how-to-watch))
-- The Daily Hilario: Wednesday (WAGNH, [3 hours ago](https://weaintgotnohistory.sbnation.com/bobby-ramblings/175051/the-daily-hilario-december-23rd))
-- Made in Cobham: Isaac Badu (CFC, [3 hours ago](https://www.chelseafc.com/en/news/article/made-in-cobham-isaac-badu))
-- 25 years on: Frank Lampard opens his Chelsea league account (CFC, [6 hours ago](https://www.chelseafc.com/en/news/article/25-years-on-frank-lampard-opens-his-chelsea-league-account))
-- Andreessen Horowitz has invested in ‘nudify’ apps and sex chatbots (FT, [7 hours ago](https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03?syn-25a6b1a6=1))
-- The stock market winners and losers of 2026 (FT, [7 hours ago](https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd?syn-25a6b1a6=1))
-- McKinsey curbs ‘mindless’ AI spending by consultants as costs soar (FT, [7 hours ago](https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b?syn-25a6b1a6=1))
-- Clint Eastwood, actor and director, 1930-2026 (FT, [9 hours ago](https://www.ft.com/content/493faa5e-5ad7-458f-98d6-a6fcc601a1db?syn-25a6b1a6=1))
-- PwC international executives rush to limit damage from Japan accounting fraud (FT, [11 hours ago](https://www.ft.com/content/f5970bd7-1b66-427c-8b71-086f508b6278?syn-25a6b1a6=1))
-- High frequency: Inside the ever-evolving world of _Wuthering Waves_ (Apple, [11 hours ago](https://developer.apple.com/news/high-frequency-inside-the-ever-evolving-world-of-wuthering-waves))
-- Official: Veerle Buurman signs new Chelsea FCW contract (WAGNH, [13 hours ago](https://weaintgotnohistory.sbnation.com/chelsea-fc-women/175060/official-veerle-buurman-signs-new-chelsea-fcw-contract))
-- If someone you love is freaking out about AI, have them read this article (Register, [13 hours ago](https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208))
-- Official: Chelsea FCW sign Sam Kerr from Gotham FC (WAGNH, [13 hours ago](https://weaintgotnohistory.sbnation.com/chelsea-fc-women/175054/official-chelsea-fcw-sign-sam-kerr-from-gotham-fc))
-- Congressional Christmas crackdown on Chinese chip sales may as well have been an empty box (Register, [16 hours ago](https://www.theregister.com/public-sector/2026/12/22/congressional-christmas-crackdown-on-chinese-chip-sales-may-as-well-have-been-an-empty-box/5318211))
-- Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds (FT, [17 hours ago](https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1))
-- 2026 was a year of extremes (FT, [18 hours ago](https://www.ft.com/content/dac58685-6566-4512-bd41-4b8e249f5b81?syn-25a6b1a6=1))
-- In pictures: The story of Sam Kerr at Chelsea (CFC, [19 hours ago](https://www.chelseafc.com/en/news/gallery/in-pictures-the-story-of-sam-kerr-at-chelsea))
-- Backflips, hat-tricks and extra-time winners: Sam Kerr's most memorable Chelsea moments (CFC, [19 hours ago](https://www.chelseafc.com/en/news/article/backflips-hat-tricks-extra-time-winners-sam-kerr-memorable-chelsea-2026))
-- Sam Kerr's Chelsea squad number revealed! (CFC, [19 hours ago](https://www.chelseafc.com/en/news/article/sam-kerrs-chelsea-squad-number-revealed))
-- Sam Kerr returns to Chelsea! (CFC, [19 hours ago](https://www.chelseafc.com/en/news/article/sam-kerr-returns-to-chelsea))
-- Microsoft summons the ghost of Windows XP to close out 2026 (Register, [20 hours ago](https://www.theregister.com/os-platforms/2026/12/22/microsoft-summons-the-ghost-of-windows-xp-to-close-out-2026/5318157))
-- Memory-centric design helps AI data centers work smarter, not harder (Register, [20 hours ago](https://www.theregister.com/storage/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317244))
-- Three February away games selected for live TV coverage (CFC, [20 hours ago](https://www.chelseafc.com/en/news/article/three-february-away-games-selected-for-live-tv-coverage))
-- Why and how <span class="italic m-italic">The Register</span> created new hardware benchmarks to test CPUs, laptops, and workstations for the AI age (Register, [21 hours ago](https://www.theregister.com/systems/2026/12/22/why-and-how-the-register-created-new-hardware-benchmarks-to-test-cpus-laptops-and-workstations-for-the-ai-age/5318029))
-- Italy probes Google and Microsoft over moving subscription goalposts (Register, [21 hours ago](https://www.theregister.com/saas/2026/12/22/italy-probes-google-and-microsoft-over-moving-subscription-goalposts/5318161))
-- AI layoffs could deprive the UK of enough tax to pay all the bills (Register, [22 hours ago](https://www.theregister.com/ai-and-ml/2026/12/22/ai-layoffs-could-deprive-the-uk-of-enough-tax-to-pay-all-the-bills/5317982))
-- ISS has cooling loop issues, 'nauts reconfigure jumper cables to shift thermal load (Register, [22 hours ago](https://www.theregister.com/science/2026/12/22/iss-has-cooling-loop-issues-nauts-reconfigure-jumper-cables-to-shift-thermal-load/5318141))
+- Turkish delight: Pianist Fazıl Say explores Istanbul's past and present in city tribute concert (Euronews, [8 minutes ago](https://www.euronews.com/2026/12/24/turkish-delight-pianist-fazil-say-explores-istanbuls-past-and-present-in-city-tribute-conc))
+- Open AI boss Altman asks Washington for a regulator - Europe already has one (Euronews, [26 minutes ago](https://www.euronews.com/2026/12/24/open-ai-boss-altman-asks-washington-for-a-regulator-europe-already-has-one))
+- Santa departs Arctic village to deliver Christmas presents (Euronews, [41 minutes ago](https://www.euronews.com/2026/12/24/santa-departs-arctic-village-to-deliver-christmas-presents))
+- Russia and Ukraine begin holiday ceasefire (FT, [42 minutes ago](https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1))
+- German singer serves Christmas goose to 2,500 homeless people in Berlin (Euronews, [46 minutes ago](https://www.euronews.com/2026/12/24/german-singer-serves-christmas-goose-to-2500-homeless-people-in-berlin))
+- The rules of the internet are made by people who show up. You should show up (Register, [1 hours ago](https://www.theregister.com/networks/2026/12/24/the-rules-of-the-internet-are-made-by-people-who-show-up-you-should-show-up/5317200))
+- Iran: Christmas traditions transcend religious boundaries in Tehran (Euronews, [1 hours ago](https://www.euronews.com/video/2026/12/24/iran-christmas-traditions-transcend-religious-boundaries-in-tehran))
+- Latest news bulletin December 24th, 2026 – Midday (Euronews, [1 hours ago](https://www.euronews.com/video/2026/12/24/latest-news-bulletin-december-24th-2026-midday))
+- In what parts of Europe are people unable to afford a meal out with family and friends? (Euronews, [1 hours ago](https://www.euronews.com/2026/12/24/in-what-parts-of-europe-are-people-unable-to-afford-a-meal-out-with-family-and-friends))
+- Yuletide substitutes: The best alternative Christmas films you should watch during the holidays (Euronews, [1 hours ago](https://www.euronews.com/2026/12/24/yuletide-substitutes-what-are-the-best-alternative-christmas-films))
+- South Africa: Families left homeless in Cape Town ahead of Christmas (Euronews, [1 hours ago](https://www.euronews.com/video/2026/12/24/south-africa-families-left-homeless-in-cape-town-ahead-of-christmas))
+- Christmas with your teenager's new partner: how parents can navigate the holidays (Euronews, [1 hours ago](https://www.euronews.com/2026/12/24/christmas-with-your-teenagers-new-partner-how-parents-can-navigate-the-holidays))
+- Exponential Moving Average: Naughty-or-nice behavioral smoothing for optimizing sleigh deliveries (Register, [1 hours ago](https://www.theregister.com/databases/2026/12/24/exponential-moving-average-naughty-or-nice-behavioral-smoothing-for-optimizing-sleigh-deliveries/5317675))
+- The AI-pilled are freaking out about recursive self-improvement, but you shouldn't (Register, [2 hours ago](https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844))
+- HPE digs not-so-secret escape tunnel for VMware inmates (Register, [2 hours ago](https://www.theregister.com/virtualization/2026/12/24/hpe-digs-not-so-secret-escape-tunnel-for-vmware-inmates/5317345))
+- What kit are Chelsea wearing against Coventry City? (CFC, [3 hours ago](https://www.chelseafc.com/en/news/article/what-kit-are-chelsea-wearing-against-coventry-city))
+- FPL 2026/27: Chelsea Gameweek 17 (CFC, [3 hours ago](https://www.chelseafc.com/en/news/article/fpl-2026-27-chelsea-gameweek-17))
+- The Daily Hilario: Thursday (WAGNH, [3 hours ago](https://weaintgotnohistory.sbnation.com/bobby-ramblings/175078/the-daily-hilario-december-24th))
+- Chelsea 0-2 Aston Villa, Player Ratings: Bah, humbug (WAGNH, [3 hours ago](https://weaintgotnohistory.sbnation.com/chelsea-fc/175081/chelsea-0-2-aston-villa-player-ratings-bah-humbug))
+- Chelsea vs Coventry: Key statistics and facts (CFC, [4 hours ago](https://www.chelseafc.com/en/news/article/chelsea-vs-coventry-key-statistics-and-facts))
+- Vote for your Chelsea Women's Constant Contact December Goal of the Month! (CFC, [4 hours ago](https://www.chelseafc.com/en/news/article/vote-for-chelsea-women-constant-contact-december-goal-of-the-month))
+- Imperial Brands board ‘minded’ to back £30bn takeover bid (FT, [5 hours ago](https://www.ft.com/content/a7a10082-3669-4037-9181-2cedf0919c1b?syn-25a6b1a6=1))
+- Pep Chavarria ready to adapt to a Christmas unlike any other (CFC, [6 hours ago](https://www.chelseafc.com/en/news/article/pep-chavarria-ready-to-adapt-to-a-christmas-unlike-any-other))
+- The SpaceX moonshot FT Film (FT, [7 hours ago](https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1?syn-25a6b1a6=1))
+- US eyes $45bn windfall from EU ban on Russian LNG (FT, [7 hours ago](https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1))
+- Wall Street buybacks hit record $1.2tn despite AI spending boom (FT, [7 hours ago](https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5))
+- Trump family crypto ventures hard hit in digital assets slump (FT, [7 hours ago](https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1))
+- Democrats acquire the ‘Jesus-speak secret sauce’ (FT, [7 hours ago](https://www.ft.com/content/23cfee43-bc69-4a78-bbef-f0524f6ad4a6?syn-25a6b1a6=1))
+- Tokyo’s dying nightlife (FT, [11 hours ago](https://www.ft.com/content/fd97e9af-dd0b-497a-a5ed-28dc792d672e?syn-25a6b1a6=1))
+- SpaceX confirms it slowed satellite communication system in Ukraine (FT, [12 hours ago](https://www.ft.com/content/c4f5faf4-5e77-45b3-b4d5-8db4944d8f69?syn-25a6b1a6=1))
+- Developers share 3 ways to keep your AI agents from going rogue (Register, [14 hours ago](https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331))
+- Training gallery: Focus turns to Coventry (CFC, [16 hours ago](https://www.chelseafc.com/en/news/gallery/training-gallery-focus-turns-to-coventry))
+- Investors backed by powerful UAE royal divest from Trump crypto firm (FT, [16 hours ago](https://www.ft.com/content/8d630fc6-82a7-46a0-a423-4555eec0fc28?syn-25a6b1a6=1))
+- Nvidia appoints interim crisis team for the next time something goes Huang (Register, [17 hours ago](https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310))
+- Train schedule board derails to demand an update (Register, [19 hours ago](https://www.theregister.com/offbeat/2026/12/23/train-schedule-board-derails-to-demand-an-update/5318288))
+- Age assurance frameworks and updates (Apple, [19 hours ago](https://developer.apple.com/news/age-assurance-frameworks-and-updates))
+- Last-minute gifting ideas for Chelsea fans (CFC, [19 hours ago](https://www.chelseafc.com/en/news/article/last-minute-gifting-ideas-for-chelsea-fans))
+- Alonso: Chelsea ready to move forward as Coventry await (CFC, [19 hours ago](https://www.chelseafc.com/en/news/article/alonso-chelsea-ready-to-move-forward-as-coventry-await))
+- SpaceX ticks full recovery off its Starship list (Register, [22 hours ago](https://www.theregister.com/offbeat/2026/12/23/spacex-ticks-full-recovery-off-its-starship-list/5318272))
+- Former Acorn bigwig on taking the BBC Micro to market (Register, [23 hours ago](https://www.theregister.com/offbeat/2026/12/23/former-acorn-bigwig-on-taking-the-bbc-micro-to-market/5311224))
 
 <!-- news_marker ends -->
 
@@ -128,7 +127,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- word_marker starts -->
 
-> geotaxis - noun: Movement of an organism in a direction guided by gravity.
+> matrescence - noun: The process of becoming a mother.
 
 <!-- word_marker ends -->
 
@@ -136,7 +135,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- quote_marker starts -->
 
-> As a general rule of thumb, when benefits are not quantified at all, assume there are not any. - Tom DeMarco and Timothy Lister
+> Leadership and learning are indispensable to each other - John F. Kennedy
 
 <!-- quote_marker ends -->
 
@@ -144,7 +143,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- eno_marker starts -->
 
-> Change nothing and continue with immaculate consistency
+> Trust in the you of now
 
 <!-- eno_marker ends -->
 
@@ -152,9 +151,9 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- film_marker starts -->
 
-- 127 Hours (Rated: 3)
-- Released in 2010
-- Summary: A mountain climber becomes trapped under a boulder while canyoneering alone near Moab, Utah and resorts to desperate measures in order to survive.
+- San Andreas (Rated: 5)
+- Released in 2015
+- Summary: In the aftermath of a massive earthquake in California, a rescue-chopper pilot makes a dangerous journey with his ex-wife across the state in order to rescue his daughter.
 
 <!-- film_marker ends -->
 
@@ -162,12 +161,12 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- game_marker starts -->
 
-- Target: 574, using [1, 3, 4, 9, 25, 100]
-- Answer: 8 solutions.
+- Target: 207, using [1, 8, 8, 25, 50, 75]
+- Answer: 5 solutions.
 
 - <details><summary><code>Solution</code></summary>
 
-  Solution: ( 25 x 4 + 100 - 9 ) x 3 + 1
+  Solution: ( 75 - 50 ) x 8 + 8 - 1
 
    </details>
 
@@ -177,10 +176,10 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- blogroll_marker starts -->
 
-- Terry Godier (blog) [URL](https://blog.terrygodier.com/) [Feed](https://blog.terrygodier.com/feed.xml)
-- Fraser McLean [URL](https://frasermclean.com/) [Feed](https://frasermclean.com/rss.xml)
-- Real Python [URL](https://realpython.com/) [Feed](https://realpython.com/atom.xml)
-- AB Drysdale [URL](https://abdrysdale.phd/) [Feed](https://abdrysdale.phd/feed.xml)
-- David Bushell [URL](https://dbushell.com/) [Feed](https://dbushell.com/merge/rss.xml)
+- Alice Bartlett [URL](https://alicebartlett.co.uk/) [Feed](https://alicebartlett.co.uk/feed.xml)
+- Lynn Fisher [URL](https://lynnandtonic.com/) [Feed](https://lynnandtonic.com/feed.xml)
+- Martin Fowler [URL](https://martinfowler.com/) [Feed](https://martinfowler.com/feed.atom)
+- Mike Swanson [URL](https://blog.mikeswanson.com/) [Feed](https://blog.mikeswanson.com/feed/)
+- Jake Archibald [URL](https://jakearchibald.com/) [Feed](https://jakearchibald.com/posts.rss)
 
 <!-- blogroll_marker ends -->
