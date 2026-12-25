@@ -4,7 +4,7 @@ title: Daily Briefing and Updates
 seo_title: "Daily Briefing - Weather, News, Quotes and Updates"
 seo_description: "Today's automated daily briefing: local weather, MI5 threat level, football fixtures, stocks, top news, word of the day, quotes and a Countdown puzzle."
 permalink: /daily
-date: 2026-12-24
+date: 2026-12-25
 last_modified_at: "2026-10-16"
 ---
 
@@ -14,14 +14,14 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- weather_marker starts -->
 
-## On Thursday, 24 December 2026
+## On Friday, 25 December 2026
 
-- The average temperature today is 11.02˚C,
-- With highs of 11.96˚C and lows of 10.17˚C,
-- It may feel like 10.55˚C with broken clouds
-- The wind speed is 6.17m/s and visibility is 9000m
-- The pressure is 1019hPa and humidity is 91%
-- The sun will rise at 08:14 and set at 16:00
+- The average temperature today is 12.42˚C,
+- With highs of 13.13˚C and lows of 12.05˚C,
+- It may feel like 12.09˚C with broken clouds
+- The wind speed is 4.02m/s and visibility is 10000m
+- The pressure is 1023hPa and humidity is 91%
+- The sun will rise at 08:15 and set at 16:01
 
 <!-- weather_marker ends -->
 
@@ -30,7 +30,7 @@ _Good Morning, Here is your daily briefing..._
 <!-- threat_marker starts -->
 
 - The current threat level is <span class="highlighter">SEVERE</span>
-- It has been 238 days since the last change (2026-04-30)
+- It has been 239 days since the last change (2026-04-30)
 
 <!-- threat_marker ends -->
 
@@ -46,7 +46,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- doctrine_marker starts -->
 
-> Set exceptional standards.
+> Bias towards action.
 
 <!-- doctrine_marker ends -->
 
@@ -62,9 +62,9 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- stocks_marker starts -->
 
-- VWRL.L : 138.10000610351562
-- ^FTSE : 10948.25
-- ^FTMC : 24783.8203125
+- VWRL.L : 138.02999877929688
+- ^FTSE : 10938.0
+- ^FTMC : 24757.80078125
 
 <!-- stocks_marker ends -->
 
@@ -72,7 +72,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- jokes_marker starts -->
 
-> Why did the Jazzman cross the road? To get from A to B flat 6th.
+> What did the cannibal eat for lunch? - Whoever they were meat-ing.
 
 <!-- jokes_marker ends -->
 
@@ -80,46 +80,44 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- news_marker starts -->
 
-- Turkish delight: Pianist Fazıl Say explores Istanbul's past and present in city tribute concert (Euronews, [8 minutes ago](https://www.euronews.com/2026/12/24/turkish-delight-pianist-fazil-say-explores-istanbuls-past-and-present-in-city-tribute-conc))
-- Open AI boss Altman asks Washington for a regulator - Europe already has one (Euronews, [26 minutes ago](https://www.euronews.com/2026/12/24/open-ai-boss-altman-asks-washington-for-a-regulator-europe-already-has-one))
-- Santa departs Arctic village to deliver Christmas presents (Euronews, [41 minutes ago](https://www.euronews.com/2026/12/24/santa-departs-arctic-village-to-deliver-christmas-presents))
-- Russia and Ukraine begin holiday ceasefire (FT, [42 minutes ago](https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1))
-- German singer serves Christmas goose to 2,500 homeless people in Berlin (Euronews, [46 minutes ago](https://www.euronews.com/2026/12/24/german-singer-serves-christmas-goose-to-2500-homeless-people-in-berlin))
-- The rules of the internet are made by people who show up. You should show up (Register, [1 hours ago](https://www.theregister.com/networks/2026/12/24/the-rules-of-the-internet-are-made-by-people-who-show-up-you-should-show-up/5317200))
-- Iran: Christmas traditions transcend religious boundaries in Tehran (Euronews, [1 hours ago](https://www.euronews.com/video/2026/12/24/iran-christmas-traditions-transcend-religious-boundaries-in-tehran))
-- Latest news bulletin December 24th, 2026 – Midday (Euronews, [1 hours ago](https://www.euronews.com/video/2026/12/24/latest-news-bulletin-december-24th-2026-midday))
-- In what parts of Europe are people unable to afford a meal out with family and friends? (Euronews, [1 hours ago](https://www.euronews.com/2026/12/24/in-what-parts-of-europe-are-people-unable-to-afford-a-meal-out-with-family-and-friends))
-- Yuletide substitutes: The best alternative Christmas films you should watch during the holidays (Euronews, [1 hours ago](https://www.euronews.com/2026/12/24/yuletide-substitutes-what-are-the-best-alternative-christmas-films))
-- South Africa: Families left homeless in Cape Town ahead of Christmas (Euronews, [1 hours ago](https://www.euronews.com/video/2026/12/24/south-africa-families-left-homeless-in-cape-town-ahead-of-christmas))
-- Christmas with your teenager's new partner: how parents can navigate the holidays (Euronews, [1 hours ago](https://www.euronews.com/2026/12/24/christmas-with-your-teenagers-new-partner-how-parents-can-navigate-the-holidays))
-- Exponential Moving Average: Naughty-or-nice behavioral smoothing for optimizing sleigh deliveries (Register, [1 hours ago](https://www.theregister.com/databases/2026/12/24/exponential-moving-average-naughty-or-nice-behavioral-smoothing-for-optimizing-sleigh-deliveries/5317675))
-- The AI-pilled are freaking out about recursive self-improvement, but you shouldn't (Register, [2 hours ago](https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844))
-- HPE digs not-so-secret escape tunnel for VMware inmates (Register, [2 hours ago](https://www.theregister.com/virtualization/2026/12/24/hpe-digs-not-so-secret-escape-tunnel-for-vmware-inmates/5317345))
-- What kit are Chelsea wearing against Coventry City? (CFC, [3 hours ago](https://www.chelseafc.com/en/news/article/what-kit-are-chelsea-wearing-against-coventry-city))
-- FPL 2026/27: Chelsea Gameweek 17 (CFC, [3 hours ago](https://www.chelseafc.com/en/news/article/fpl-2026-27-chelsea-gameweek-17))
-- The Daily Hilario: Thursday (WAGNH, [3 hours ago](https://weaintgotnohistory.sbnation.com/bobby-ramblings/175078/the-daily-hilario-december-24th))
-- Chelsea 0-2 Aston Villa, Player Ratings: Bah, humbug (WAGNH, [3 hours ago](https://weaintgotnohistory.sbnation.com/chelsea-fc/175081/chelsea-0-2-aston-villa-player-ratings-bah-humbug))
-- Chelsea vs Coventry: Key statistics and facts (CFC, [4 hours ago](https://www.chelseafc.com/en/news/article/chelsea-vs-coventry-key-statistics-and-facts))
-- Vote for your Chelsea Women's Constant Contact December Goal of the Month! (CFC, [4 hours ago](https://www.chelseafc.com/en/news/article/vote-for-chelsea-women-constant-contact-december-goal-of-the-month))
-- Imperial Brands board ‘minded’ to back £30bn takeover bid (FT, [5 hours ago](https://www.ft.com/content/a7a10082-3669-4037-9181-2cedf0919c1b?syn-25a6b1a6=1))
-- Pep Chavarria ready to adapt to a Christmas unlike any other (CFC, [6 hours ago](https://www.chelseafc.com/en/news/article/pep-chavarria-ready-to-adapt-to-a-christmas-unlike-any-other))
-- The SpaceX moonshot FT Film (FT, [7 hours ago](https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1?syn-25a6b1a6=1))
-- US eyes $45bn windfall from EU ban on Russian LNG (FT, [7 hours ago](https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1))
-- Wall Street buybacks hit record $1.2tn despite AI spending boom (FT, [7 hours ago](https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5))
-- Trump family crypto ventures hard hit in digital assets slump (FT, [7 hours ago](https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1))
-- Democrats acquire the ‘Jesus-speak secret sauce’ (FT, [7 hours ago](https://www.ft.com/content/23cfee43-bc69-4a78-bbef-f0524f6ad4a6?syn-25a6b1a6=1))
-- Tokyo’s dying nightlife (FT, [11 hours ago](https://www.ft.com/content/fd97e9af-dd0b-497a-a5ed-28dc792d672e?syn-25a6b1a6=1))
-- SpaceX confirms it slowed satellite communication system in Ukraine (FT, [12 hours ago](https://www.ft.com/content/c4f5faf4-5e77-45b3-b4d5-8db4944d8f69?syn-25a6b1a6=1))
-- Developers share 3 ways to keep your AI agents from going rogue (Register, [14 hours ago](https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331))
-- Training gallery: Focus turns to Coventry (CFC, [16 hours ago](https://www.chelseafc.com/en/news/gallery/training-gallery-focus-turns-to-coventry))
-- Investors backed by powerful UAE royal divest from Trump crypto firm (FT, [16 hours ago](https://www.ft.com/content/8d630fc6-82a7-46a0-a423-4555eec0fc28?syn-25a6b1a6=1))
-- Nvidia appoints interim crisis team for the next time something goes Huang (Register, [17 hours ago](https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310))
-- Train schedule board derails to demand an update (Register, [19 hours ago](https://www.theregister.com/offbeat/2026/12/23/train-schedule-board-derails-to-demand-an-update/5318288))
-- Age assurance frameworks and updates (Apple, [19 hours ago](https://developer.apple.com/news/age-assurance-frameworks-and-updates))
-- Last-minute gifting ideas for Chelsea fans (CFC, [19 hours ago](https://www.chelseafc.com/en/news/article/last-minute-gifting-ideas-for-chelsea-fans))
-- Alonso: Chelsea ready to move forward as Coventry await (CFC, [19 hours ago](https://www.chelseafc.com/en/news/article/alonso-chelsea-ready-to-move-forward-as-coventry-await))
-- SpaceX ticks full recovery off its Starship list (Register, [22 hours ago](https://www.theregister.com/offbeat/2026/12/23/spacex-ticks-full-recovery-off-its-starship-list/5318272))
-- Former Acorn bigwig on taking the BBC Micro to market (Register, [23 hours ago](https://www.theregister.com/offbeat/2026/12/23/former-acorn-bigwig-on-taking-the-bbc-micro-to-market/5311224))
+- Finland says downed unmanned object likely Russian missile (Euronews, [32 minutes ago](https://www.euronews.com/2026/12/25/finland-says-downed-unmanned-object-likely-russian-missile))
+- 'Avengers: Doomsday' backlash: Directors defend 'kids movies' - making Marvel fans angry (Euronews, [1 hours ago](https://www.euronews.com/2026/12/25/avengers-doomsday-backlash-directors-defend-kids-movies-making-marvel-fans-angry))
+- Expensive homes in Europe: Which cities will see prices rise or fall in 2027? (Euronews, [1 hours ago](https://www.euronews.com/2026/12/25/expensive-homes-in-europe-which-cities-will-see-prices-rise-or-fall-in-2027))
+- Latest news bulletin December 25th, 2026 – Midday (Euronews, [1 hours ago](https://www.euronews.com/video/2026/12/25/latest-news-bulletin-december-25th-2026-midday))
+- Amazon opens door to AI shopping assistants despite ad revenue threat (FT, [1 hours ago](https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1))
+- The forgotten Polish tradition of beaver meat for Christmas (Euronews, [1 hours ago](https://www.euronews.com/2026/12/25/the-forgotten-polish-tradition-of-beaver-meat-for-christmas))
+- Pope Leo XIV urges service to a 'wounded and humiliated' humanity at Christmas Night Mass (Euronews, [2 hours ago](https://www.euronews.com/2026/12/25/pope-leo-xiv-urges-service-to-a-wounded-and-humiliated-humanity-at-christmas-night-mass))
+- Leonardo DiCaprio makes rare personal online statement with tribute to Clint Eastwood (Euronews, [2 hours ago](https://www.euronews.com/2026/12/25/leonardo-dicaprio-makes-rare-personal-online-statement-with-tribute-to-clint-eastwood))
+- Italy and UN partner on experimental vocational training programme for refugees (Euronews, [2 hours ago](https://www.euronews.com/2026/12/25/italy-partners-with-un-to-bring-refugees-to-europe-through-vocational-training))
+- Measles outbreak in Switzerland: 73 people quarantined, including nine infants (Euronews, [2 hours ago](https://www.euronews.com/2026/12/25/measles-outbreak-switzerland-73-people-quarantined-nine-infants))
+- Candles and white balloons among the rubble: Venezuelans mourn earthquake victims at Christmas (Euronews, [3 hours ago](https://www.euronews.com/video/2026/12/25/candles-and-white-balloons-among-the-rubble-venezuelans-mourn-earthquake-victims-at-christ))
+- BOFH: O Christmas tree, O Christmas tree, how lethal are your branches (Register, [3 hours ago](https://www.theregister.com/bofh/2026/12/25/bofh-o-christmas-tree-o-christmas-tree-how-lethal-are-your-branches/5316958))
+- 25 pictures from Chelsea Christmases past and present (CFC, [3 hours ago](https://www.chelseafc.com/en/news/gallery/25-pictures-from-chelsea-christmases-past-and-present-2026))
+- The Daily Hilario: Merry Christmas (WAGNH, [3 hours ago](https://weaintgotnohistory.sbnation.com/bobby-ramblings/175093/the-daily-hilario-december-25th))
+- Official: Mike Penders signs new long-term Chelsea contract (WAGNH, [3 hours ago](https://weaintgotnohistory.sbnation.com/chelsea-fc/175099/official-mike-penders-signs-new-long-term-chelsea-contract))
+- João Pedro ‘feeling fine’; Reece James and Jorrel Hato nearing returns as well (WAGNH, [4 hours ago](https://weaintgotnohistory.sbnation.com/injury-news/175096/joao-pedro-feeling-fine-reece-james-and-jorrel-hato-nearing-returns-as-well))
+- Sonia Bompastor's Christmas Day message to Blues fans (CFC, [6 hours ago](https://www.chelseafc.com/en/news/article/a-christmas-day-message-from-sonia-bompastor-2026))
+- A Christmas Day message to Chelsea supporters from Xabi Alonso (CFC, [6 hours ago](https://www.chelseafc.com/en/news/article/a-christmas-day-message-to-chelsea-supporters-from-xabi-alonso))
+- Wine investors toast gains after three years in the red (FT, [7 hours ago](https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1))
+- There’s a reason we return to old films at Christmas (FT, [7 hours ago](https://www.ft.com/content/b2e4dc72-af16-46d4-8bde-b4e7d7ee10c5))
+- Spectacular Northern Lights draw tourists during dark Nordic winter (FT, [7 hours ago](https://www.ft.com/content/338a835d-8787-47e4-a572-646c9b0bd20d?syn-25a6b1a6=1))
+- ‘Technologies come and go’: inside Oxford’s great library (FT, [7 hours ago](https://www.ft.com/content/1e5a58b7-654c-4abc-931c-a4e69424f444?syn-25a6b1a6=1))
+- How the Gulf conflict reshaped the global airline map (FT, [7 hours ago](https://www.ft.com/content/c2af9c85-6309-4352-8c4b-81d9dcb165a7?syn-25a6b1a6=1))
+- Suite spot: how 5-star hotels are bucking luxury downturn (FT, [7 hours ago](https://www.ft.com/content/3dbeb85c-6d1f-43d0-bca5-5f2704f2e2ab?syn-25a6b1a6=1))
+- Merry Christmas from Chelsea FC! (CFC, [12 hours ago](https://www.chelseafc.com/en/news/article/merry-christmas-from-chelsea-fc-2026))
+- Trump set to impose export controls on AI chips to China (FT, [13 hours ago](https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1))
+- Gallery: Blues surprise local hospitals ahead of Christmas (CFC, [16 hours ago](https://www.chelseafc.com/en/news/gallery/gallery-blues-surprise-local-hospitals-ahead-of-christmas))
+- Dutch court bans Meta 'pervert glasses' (Register, [16 hours ago](https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437))
+- ARTEX agents posed as an Air Force colonel to self-register on a DoD platform (Register, [16 hours ago](https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429))
+- South Korean memory giant SK Hynix earmarks $10B for AI expansion (Register, [17 hours ago](https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424))
+- Apply mitigations now for this unpatched Windows SMB bug (Register, [19 hours ago](https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418))
+- Training gallery: Christmas Eve at Cobham! (CFC, [19 hours ago](https://www.chelseafc.com/en/news/gallery/training-gallery-christmas-eve-at-cobham))
+- Curiosity rover breaks Opportunity's record for longest operating Mars surface mission (Register, [20 hours ago](https://www.theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410))
+- BSOD calls timeout on basketball machine (Register, [21 hours ago](https://www.theregister.com/offbeat/2026/12/24/bsod-calls-timeout-on-basketball-machine/5318389))
+- Drogba, Alex and a Chelsea Cup win: Our last visit to Coventry (CFC, [22 hours ago](https://www.chelseafc.com/en/news/article/drogba-alex-and-a-chelsea-cup-win-our-last-visit-to-coventry))
+- Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent (Register, [22 hours ago](https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323))
+- Microsoft gives admins some festive cheer with a long-awaited Office sign-in fix (Register, [22 hours ago](https://www.theregister.com/os-platforms/2026/12/24/microsoft-gives-admins-some-festive-cheer-with-a-long-awaited-office-sign-in-fix/5318379))
+- Solaris gets closer to a final sunset as Oracle ends support for all but one version (Register, [23 hours ago](https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873))
 
 <!-- news_marker ends -->
 
@@ -127,7 +125,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- word_marker starts -->
 
-> matrescence - noun: The process of becoming a mother.
+> solastalgia - noun: Distress felt as the place one calls home changes for the worse.
 
 <!-- word_marker ends -->
 
@@ -135,7 +133,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- quote_marker starts -->
 
-> Leadership and learning are indispensable to each other - John F. Kennedy
+> As a rule of thumb, for every user who tells you about a problem, there will be between 10 and 100 other users who experienced the same problem and did not think to get in touch. - Paul Butcher, Software Engineering Author
 
 <!-- quote_marker ends -->
 
@@ -143,7 +141,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- eno_marker starts -->
 
-> Trust in the you of now
+> What wouldn't you do?
 
 <!-- eno_marker ends -->
 
@@ -151,9 +149,9 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- film_marker starts -->
 
-- San Andreas (Rated: 5)
-- Released in 2015
-- Summary: In the aftermath of a massive earthquake in California, a rescue-chopper pilot makes a dangerous journey with his ex-wife across the state in order to rescue his daughter.
+- Fragile (Rated: 7)
+- Released in 2005
+- Summary: At her new job in a rundown children's hospital, a nurse desperately tries to keep her patients safe from a plague of random, mysterious attacks.
 
 <!-- film_marker ends -->
 
@@ -161,12 +159,12 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- game_marker starts -->
 
-- Target: 207, using [1, 8, 8, 25, 50, 75]
-- Answer: 5 solutions.
+- Target: 101, using [1, 4, 5, 7, 9, 75]
+- Answer: 45 solutions.
 
 - <details><summary><code>Solution</code></summary>
 
-  Solution: ( 75 - 50 ) x 8 + 8 - 1
+  Solution: ( 7 + 5 ) x 9 / 4 + 75 - 1
 
    </details>
 
@@ -176,10 +174,10 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- blogroll_marker starts -->
 
-- Alice Bartlett [URL](https://alicebartlett.co.uk/) [Feed](https://alicebartlett.co.uk/feed.xml)
-- Lynn Fisher [URL](https://lynnandtonic.com/) [Feed](https://lynnandtonic.com/feed.xml)
-- Martin Fowler [URL](https://martinfowler.com/) [Feed](https://martinfowler.com/feed.atom)
-- Mike Swanson [URL](https://blog.mikeswanson.com/) [Feed](https://blog.mikeswanson.com/feed/)
-- Jake Archibald [URL](https://jakearchibald.com/) [Feed](https://jakearchibald.com/posts.rss)
+- UK Tech Week [URL](https://uktechweek.org/) [Feed](https://uktechweek.org/feed/)
+- Adam Caudill [URL](https://adamcaudill.com/blog/) [Feed](https://adamcaudill.com/blog/index.xml)
+- WebKit [URL](https://webkit.org/) [Feed](https://www.webkit.org/feed/)
+- Krebs on Security [URL](https://krebsonsecurity.com/) [Feed](http://krebsonsecurity.com/feed/)
+- Casey Liss is More [URL](https://www.caseyliss.com/) [Feed](http://www.caseyliss.com/rss)
 
 <!-- blogroll_marker ends -->
