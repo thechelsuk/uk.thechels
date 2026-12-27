@@ -4,7 +4,7 @@ title: Daily Briefing and Updates
 seo_title: "Daily Briefing - Weather, News, Quotes and Updates"
 seo_description: "Today's automated daily briefing: local weather, MI5 threat level, football fixtures, stocks, top news, word of the day, quotes and a Countdown puzzle."
 permalink: /daily
-date: 2026-12-26
+date: 2026-12-27
 last_modified_at: "2026-10-16"
 ---
 
@@ -14,14 +14,14 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- weather_marker starts -->
 
-## On Saturday, 26 December 2026
+## On Sunday, 27 December 2026
 
-- The average temperature today is 12.75˚C,
-- With highs of 13.17˚C and lows of 12.14˚C,
-- It may feel like 12.17˚C with overcast clouds
-- The wind speed is 5.81m/s and visibility is 10000m
-- The pressure is 1015hPa and humidity is 80%
-- The sun will rise at 08:15 and set at 16:01
+- The average temperature today is 9.25˚C,
+- With highs of 10.21˚C and lows of 8.57˚C,
+- It may feel like 7.02˚C with few clouds
+- The wind speed is 4.12m/s and visibility is 10000m
+- The pressure is 1019hPa and humidity is 88%
+- The sun will rise at 08:15 and set at 16:02
 
 <!-- weather_marker ends -->
 
@@ -30,7 +30,7 @@ _Good Morning, Here is your daily briefing..._
 <!-- threat_marker starts -->
 
 - The current threat level is <span class="highlighter">SEVERE</span>
-- It has been 240 days since the last change (2026-04-30)
+- It has been 241 days since the last change (2026-04-30)
 
 <!-- threat_marker ends -->
 
@@ -38,7 +38,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- task_marker starts -->
 
-- Water the plants
+- No tasks today
 
 <!-- task_marker ends -->
 
@@ -46,7 +46,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- doctrine_marker starts -->
 
-> Be open to change.
+> Think aptitude and attitude.
 
 <!-- doctrine_marker ends -->
 
@@ -54,61 +54,9 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- fixture_marker starts -->
 
-- Bolton Wanderers v Burnley
-- Sheffield United v Middlesbrough
-- Aldershot Town v Woking
-- Eastleigh v Worthing
-- Aston Villa v Leeds United
-- Ebbsfleet United v Dagenham & Redbridge
-- Blackburn Rovers v Birmingham City
-- Cardiff City v Millwall
-- Charlton Athletic v Southampton
-- Lincoln City v West Brom
-- Portsmouth v Watford
-- Preston North End v Derby County
-- QPR v Bristol City
-- Stoke City v Wrexham
-- West Ham United v Norwich City
-- Wolves v Swansea City
-- Bradford City v Stockport County
-- Burton Albion v Sheffield Wednesday
-- Doncaster Rovers v Wigan Athletic
-- Huddersfield Town v Blackpool
-- Leicester City v AFC Wimbledon
-- Luton Town v Bromley
-- MK Dons v Leyton Orient
-- Mansfield Town v Barnsley
-- Notts County v Cambridge United
-- Oxford United v Plymouth Argyle
-- Peterborough United v Wycombe Wanderers
-- Stevenage v Reading
-- Barnet v Colchester United
-- Bristol Rovers v Walsall
-- Cheltenham Town v Port Vale
-- Chesterfield v Northampton Town
-- Crawley Town v Gillingham
-- Exeter City v Newport County
-- Fleetwood Town v Crewe Alexandra
-- Oldham Athletic v York City
-- Rotherham United v Rochdale
-- Salford City v Grimsby Town
-- Shrewsbury Town v Swindon Town
-- Tranmere Rovers v Accrington Stanley
-- Barrow AFC v AFC Fylde
-- Boreham Wood v Wealdstone
-- Gateshead v Carlisle United
-- Harrogate Town v FC Halifax Town
-- Hartlepool United v Boston United
-- Kidderminster Harriers v Forest Green Rovers
-- Scunthorpe United v Altrincham
-- Solihull Moors v Tamworth
-- Southend United v Hornchurch
-- Yeovil Town v Sutton United
-- Chorley v Morecambe
-- Darlington v Scarborough Athletic
-- Dorking Wanderers v Horsham
-- Hull City v Liverpool
-- Newcastle United v Manchester City
+- Coventry City v Chelsea
+- Manchester United v Nottingham Forest
+- Crystal Palace v Arsenal
 
 <!-- fixture_marker ends -->
 
@@ -126,7 +74,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- jokes_marker starts -->
 
-> Still looking for a job, even the local bakery did not have a roll for me.
+> Why did the crab cross the road? It just followed the sidewalk.
 
 <!-- jokes_marker ends -->
 
@@ -134,29 +82,37 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- news_marker starts -->
 
+- Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades (Register, [4 minutes ago](https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276))
+- Belarusian Santa Claus takes a tank ride at the Stalin Line military complex (Euronews, [8 minutes ago](https://www.euronews.com/2026/12/27/belarusian-santa-claus-takes-a-tank-ride-at-the-stalin-line-military-complex))
+- Latest news bulletin December 27th, 2026 – Midday (Euronews, [44 minutes ago](https://www.euronews.com/video/2026/12/27/latest-news-bulletin-december-27th-2026-midday))
+- Serbians head to the polls as voting gets underway in presidential election (Euronews, [1 hours ago](https://www.euronews.com/2026/12/27/serbians-head-to-the-polls-as-voting-gets-underway-in-presidential-election))
+- Israel kills Hizbollah commander as protests flare against Eisenkot’s government (FT, [1 hours ago](https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363))
+- OSCE reaches deal for future chairmanship after diplomatic deadlock (Euronews, [1 hours ago](https://www.euronews.com/2026/12/27/osce-reaches-deal-for-future-chairmanship-after-diplomatic-deadlock))
+- At least 31 police officers injured as anti-government protests continue in Israel (Euronews, [2 hours ago](https://www.euronews.com/2026/12/27/at-least-31-police-officers-injured-as-anti-government-protests-continue-in-israel))
+- Chelsea fans’ preferred lineup against Coventry City: Maxence Lacroix and João Pedro back! (WAGNH, [2 hours ago](https://weaintgotnohistory.sbnation.com/premier-league/175155/chelsea-fans-preferred-lineup-against-coventry-city-maxence-lacroix-and-joao-pedro-back))
+- The Daily Hilario: Sunday (WAGNH, [3 hours ago](https://weaintgotnohistory.sbnation.com/bobby-ramblings/175139/the-daily-hilario-december-27th))
+- Zelenskyy warns of potential 'massive' Russian attack ahead of New Year (Euronews, [3 hours ago](https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year))
+- Nostradamus’ prophecies for 2027: fire, financial crash, and political turmoil (Euronews, [3 hours ago](https://www.euronews.com/2026/12/27/nostradamus-prophecies-for-2027-fire-financial-crash-and-political-turmoil))
+- Caicedo on fighting for consistency and learning from Alonso (CFC, [3 hours ago](https://www.chelseafc.com/en/news/article/caicedo-on-fighting-for-consistency-and-learning-from-alonso))
+- Fat-freezing "CoolSculpting" can cause rare complications that may require surgery (Euronews, [3 hours ago](https://www.euronews.com/2026/12/27/fat-freezing-coolsculpting-can-cause-rare-complications-that-may-require-surgery))
+- Lasting memories: Meet the French film fans giving old home movies a new lease of life (Euronews, [4 hours ago](https://www.euronews.com/2026/12/27/lasting-memories-meet-the-french-film-fans-giving-old-home-movies-a-new-lease-of-life))
+- Senior Hezbollah commander killed in Israeli strike on Lebanon (Euronews, [4 hours ago](https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon))
+- Coventry City vs. Chelsea, Premier League: Preview, team news, how to watch (WAGNH, [5 hours ago](https://weaintgotnohistory.sbnation.com/premier-league/175135/coventry-city-vs-chelsea-premier-league-preview-team-news-how-to-watch))
+- Alonso excited to come up against Blues legend Lampard once more (CFC, [5 hours ago](https://www.chelseafc.com/en/news/article/alonso-excited-to-come-up-against-blues-legend-lampard-once-more))
+- Wall Street’s value stocks beat growth by widest margin in decades (FT, [6 hours ago](https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1))
+- Can a bit more discipline liberate me in 2027? (FT, [6 hours ago](https://www.ft.com/content/ef5e73f0-06ce-4eda-b3c8-7f2d0a279f43?syn-25a6b1a6=1))
+- New ECB president faces ‘baptism of fire’ over public debt and inflation (FT, [6 hours ago](https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1))
+- Inside Ukraine’s $12bn scam call centre industry (FT, [6 hours ago](https://www.ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?syn-25a6b1a6=1))
+- Gazans repay loans for destroyed homes (FT, [6 hours ago](https://www.ft.com/content/3dd84a97-024b-432b-8898-f6f4cbd0a6d6?syn-25a6b1a6=1))
+- Top trader raises alarm on ‘Balkanisation’ of food supply (FT, [6 hours ago](https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1))
+- Japan’s infrastructure ‘time bombs’ (FT, [9 hours ago](https://www.ft.com/content/4ee0ae66-0dd9-4b87-8f64-02e814e9a583?syn-25a6b1a6=1))
+- Forget humanoids for routine factory work, says Japanese robotics boss (FT, [9 hours ago](https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1))
+- Coventry vs Chelsea preview: TV channel, kick-off time and how to watch (CFC, [12 hours ago](https://www.chelseafc.com/en/news/article/coventry-vs-chelsea-preview-tv-channel-kick-off-time-and-how-to-watch))
+- Alonso updates on Lacroix and Emegha fitness ahead of Coventry (CFC, [13 hours ago](https://www.chelseafc.com/en/news/article/alonso-updates-on-lacroix-and-emegha-fitness-ahead-of-coventry))
+- Unai Emery confirms Alejandro Garnacho ‘wants to leave’ Aston Villa (WAGNH, [15 hours ago](https://weaintgotnohistory.sbnation.com/chelsea-fc-loanees/175129/unai-emery-confirms-alejandro-garnacho-wants-to-leave-aston-villa))
 - How Chelsea made English football history on Boxing Day (CFC, [16 hours ago](https://www.chelseafc.com/en/news/article/remember-when-chelsea-selected-first-all-foreign-team-))
-- Ecuador floods and landslides linked to El Niño leave at least 17 dead (Euronews, [22 minutes ago](https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead))
-- Kazakhstan builds a new road link to strengthen China-Europe trade (Euronews, [35 minutes ago](https://www.euronews.com/2026/12/26/kazakhstan-builds-a-new-road-link-to-strengthen-china-europe-trade))
-- Latest news bulletin December 26th, 2026 – Midday (Euronews, [38 minutes ago](https://www.euronews.com/video/2026/12/26/latest-news-bulletin-december-26th-2026-midday))
-- Shots fired at German luxury spa: Man seriously injured – suspects at large (Euronews, [1 hours ago](https://www.euronews.com/2026/12/26/shots-fired-at-german-luxury-spa-man-seriously-injured-suspects-on-the-run))
-- Phlegraean Fields swarm: 127 earthquakes in under 17 hours near Naples (Euronews, [1 hours ago](https://www.euronews.com/2026/12/26/phlegraean-fields-swarm-127-earthquakes-in-under-17-hours-near-naples))
-- Russia launches missile strikes on Ukraine as ceasefire ends (FT, [2 hours ago](https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e))
-- Pro-reunification parties agree to form new 'government' in northern Cyprus (Euronews, [2 hours ago](https://www.euronews.com/2026/12/26/pro-reunification-parties-agree-to-form-new-government-in-northern-cyprus))
-- Avalanche warning triggers road closures, cuts off Alpine towns (Euronews, [2 hours ago](https://www.euronews.com/2026/12/26/avalanche-warning-triggers-road-closures-cuts-off-alpine-towns))
-- If you must vibe code, here are some projects we'd like to see (Register, [3 hours ago](https://www.theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528))
-- Finland reports new suspected Russian plane violation after protest over downed missile (Euronews, [3 hours ago](https://www.euronews.com/2026/12/26/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile))
-- New discovery at Saqqara, one of Egypt's most important burial grounds, reveals royal sarcophagi (Euronews, [4 hours ago](https://www.euronews.com/2026/12/26/new-discovery-at-saqqara-one-of-egypts-most-important-burial-grounds-reveals-royal-sarcoph))
-- Passengers drop 'emotional baggage' at Philadelphia airport before embarking on holiday travels (Euronews, [4 hours ago](https://www.euronews.com/2026/12/26/passengers-drop-emotional-baggage-at-philadelphia-airport-before-embarking-on-holiday-trav))
-- How should Chelsea line up against Frank Lampard’s Coventry City? (WAGNH, [5 hours ago](https://weaintgotnohistory.sbnation.com/premier-league/175116/how-should-chelsea-line-up-against-frank-lampards-coventry-city))
-- Watch Chelsea’s 2005 Boxing Day thriller against Fulham in full! (CFC, [5 hours ago](https://www.chelseafc.com/en/news/article/watch-chelseas-2005-boxing-day-thriller-against-fulham-in-full))
-- China on course for $300bn tax record after crackdown on wealthy (FT, [6 hours ago](https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda?syn-25a6b1a6=1))
-- Stop checking your phone and embrace Twixtmas (FT, [6 hours ago](https://www.ft.com/content/fb024cb9-e264-4503-aa32-9ee89e0f63e3))
-- German winemakers go teetotal as drinkers shy away from alcohol (FT, [6 hours ago](https://www.ft.com/content/3e47a7c6-3589-4a17-94bb-ffaef8096e51?syn-25a6b1a6=1))
-- Saab: the Swedish defence champion riding Europe’s rearmament wave (FT, [6 hours ago](https://www.ft.com/content/ea3b5169-6bbb-448d-a143-76088743c921?syn-25a6b1a6=1))
-- Amazon falls further behind Starlink in satellite internet race (FT, [6 hours ago](https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1))
-- Luxury yachts prove no safe harbour from cyber attack (FT, [6 hours ago](https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c?syn-25a6b1a6=1))
-- The wild year in the world’s hottest stock market (FT, [9 hours ago](https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1))
-- Finland says downed object was probably a Russian cruise missile (FT, [12 hours ago](https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1))
+- The Daily Hilario: Boxing Day (WAGNH, [21 hours ago](https://weaintgotnohistory.sbnation.com/bobby-ramblings/175113/the-daily-hilario-december-26th))
+- All you need to know: Coventry City vs Chelsea (CFC, [23 hours ago](https://www.chelseafc.com/en/news/article/all-you-need-to-know-coventry-city-vs-chelsea))
 
 <!-- news_marker ends -->
 
@@ -172,7 +128,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- quote_marker starts -->
 
-> Opportunity is missed by most people because it is dressed in overalls and looks like work. - Thomas Edison
+> A great person attracts great people and knows how to hold them together. - Johann Wolfgang Von Goethe
 
 <!-- quote_marker ends -->
 
@@ -180,7 +136,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- eno_marker starts -->
 
-> Don't be frightened to display your talents
+> Fill every beat with something
 
 <!-- eno_marker ends -->
 
@@ -188,9 +144,9 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- film_marker starts -->
 
-- Safety Not Guaranteed (Rated: 4)
-- Released in 2012
-- Summary: Three magazine employees head out on an assignment to interview a guy who placed a classified advertisement seeking a companion for time travel.
+- Creep (Rated: 6)
+- Released in 2004
+- Summary: A young videographer answers an online ad for a one-day job in a remote town to record the last messages of a dying man. When he notices the man's odd behavior, he starts to question his intentions.
 
 <!-- film_marker ends -->
 
@@ -198,12 +154,12 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- game_marker starts -->
 
-- Target: 556, using [4, 4, 9, 10, 75, 100]
-- Answer: 9 solutions.
+- Target: 528, using [4, 4, 7, 9, 50, 100]
+- Answer: 8 solutions.
 
 - <details><summary><code>Solution</code></summary>
 
-  Solution: ( ( 100 - 75 - 10 ) x 9 + 4 ) x 4
+  Solution: ( 100 + 9 + 7 - 50 ) x ( 4 + 4 )
 
    </details>
 
@@ -213,10 +169,10 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- blogroll_marker starts -->
 
-- IntelTechniques [URL](https://inteltechniques.com/blog) [Feed](https://inteltechniques.com/blog/feed/)
-- The Morning Brew [URL](https://blog.cwa.me.uk/) [Feed](http://feeds.feedburner.com/ReflectivePerspective)
-- Neil Williams [URL](https://neilojwilliams.net/) [Feed](https://neilojwilliams.net/feed/)
-- Marc Thiele [URL](https://marcthiele.com/) [Feed](https://marcthiele.com/feed-all)
+- Ana Rodrigues [URL](https://ohhelloana.blog/) [Feed](https://ohhelloana.blog/feed.xml)
+- Mike Cohn [URL](https://www.mountaingoatsoftware.com/blog/) [Feed](http://www.mountaingoatsoftware.com/blog/rss)
+- The Racket [URL](https://theracket.news/) [Feed](https://rss.beehiiv.com/feeds/6oSCVzVVcR.xml)
+- UK Tech Week [URL](https://uktechweek.org/) [Feed](https://uktechweek.org/feed/)
 - The Sweet Setup [URL](https://thesweetsetup.com/) [Feed](https://thesweetsetup.com/feed/)
 
 <!-- blogroll_marker ends -->
