@@ -4,7 +4,7 @@ title: Daily Briefing and Updates
 seo_title: "Daily Briefing - Weather, News, Quotes and Updates"
 seo_description: "Today's automated daily briefing: local weather, MI5 threat level, football fixtures, stocks, top news, word of the day, quotes and a Countdown puzzle."
 permalink: /daily
-date: 2026-12-28
+date: 2026-12-29
 last_modified_at: "2026-10-16"
 ---
 
@@ -14,14 +14,14 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- weather_marker starts -->
 
-## On Monday, 28 December 2026
+## On Tuesday, 29 December 2026
 
-- The average temperature today is 9.85˚C,
-- With highs of 10.54˚C and lows of 9.26˚C,
-- It may feel like 7.55˚C with scattered clouds
-- The wind speed is 4.63m/s and visibility is 10000m
-- The pressure is 1022hPa and humidity is 69%
-- The sun will rise at 08:15 and set at 16:03
+- The average temperature today is 11.46˚C,
+- With highs of 11.75˚C and lows of 10.47˚C,
+- It may feel like 10.99˚C with broken clouds
+- The wind speed is 6.69m/s and visibility is 10000m
+- The pressure is 1015hPa and humidity is 89%
+- The sun will rise at 08:15 and set at 16:04
 
 <!-- weather_marker ends -->
 
@@ -30,7 +30,7 @@ _Good Morning, Here is your daily briefing..._
 <!-- threat_marker starts -->
 
 - The current threat level is <span class="highlighter">SEVERE</span>
-- It has been 242 days since the last change (2026-04-30)
+- It has been 243 days since the last change (2026-04-30)
 
 <!-- threat_marker ends -->
 
@@ -38,7 +38,8 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- task_marker starts -->
 
-- No tasks today
+- Recycling Waste Collection Day
+- Food Waste Collection Day
 
 <!-- task_marker ends -->
 
@@ -46,7 +47,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- doctrine_marker starts -->
 
-> Set exceptional standards.
+> Exploit the landscape.
 
 <!-- doctrine_marker ends -->
 
@@ -54,19 +55,48 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- fixture_marker starts -->
 
-- AFC Fylde v Gateshead
-- Altrincham v Barrow AFC
-- Carlisle United v Hartlepool United
-- FC Halifax Town v Scunthorpe United
-- Hornchurch v Boreham Wood
-- Sutton United v Southend United
-- Tamworth v Kidderminster Harriers
-- Woking v Yeovil Town
-- Worthing v Aldershot Town
-- Merthyr Town v Brackley Town
-- Southport v Chester
-- Dagenham & Redbridge v Maidstone United
-- Weston-super-Mare AFC v Truro City
+- Wrexham v Blackburn Rovers
+- Forest Green Rovers v Solihull Moors
+- Hull City v Leeds United
+- Tottenham Hotspur v Brighton & Hove Albion
+- Bristol City v Stoke City
+- Burnley v Lincoln City
+- Derby County v Sheffield United
+- Middlesbrough v Bolton Wanderers
+- Millwall v Portsmouth
+- Norwich City v Charlton Athletic
+- Swansea City v QPR
+- Watford v Wolves
+- West Brom v Preston North End
+- AFC Wimbledon v Luton Town
+- Barnsley v Burton Albion
+- Blackpool v Bradford City
+- Bromley v Oxford United
+- Cambridge United v Doncaster Rovers
+- Leyton Orient v Leicester City
+- Plymouth Argyle v MK Dons
+- Sheffield Wednesday v Mansfield Town
+- Stockport County v Huddersfield Town
+- Wigan Athletic v Notts County
+- Wycombe Wanderers v Stevenage
+- Accrington Stanley v Rotherham United
+- Colchester United v Crawley Town
+- Crewe Alexandra v Tranmere Rovers
+- Gillingham v Barnet
+- Grimsby Town v Oldham Athletic
+- Newport County v Shrewsbury Town
+- Northampton Town v Cheltenham Town
+- Port Vale v Bristol Rovers
+- Rochdale v Salford City
+- Swindon Town v Exeter City
+- Walsall v Chesterfield
+- York City v Fleetwood Town
+- Boston United v Harrogate Town
+- Wealdstone v Eastleigh
+- Birmingham City v Cardiff City
+- Reading v Peterborough United
+- Southampton v West Ham United
+- Everton v Manchester City
 
 <!-- fixture_marker ends -->
 
@@ -74,9 +104,9 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- stocks_marker starts -->
 
-- VWRL.L : 138.02999877929688
-- ^FTSE : 10938.0
-- ^FTMC : 24757.80078125
+- VWRL.L : 138.2899932861328
+- ^FTSE : 10934.73046875
+- ^FTMC : 24870.580078125
 
 <!-- stocks_marker ends -->
 
@@ -84,7 +114,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- jokes_marker starts -->
 
-> I also applied to work for a design company for TV user interfaces. But I misunderstood when they said it was remote-first.
+> A candle delivery van crashed on the motorway last week, it had a blow out.
 
 <!-- jokes_marker ends -->
 
@@ -92,38 +122,36 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- news_marker starts -->
 
-- Hollywood-style cyberattacks became a reality in 2026, thanks to AI (Register, [8 minutes ago](https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335))
-- Taking on Turandot: Azerbaijani tenor Yusif Eyvazov brings Calaf to life in Paris (Euronews, [9 minutes ago](https://www.euronews.com/2026/12/28/taking-on-turandot-azerbaijani-tenor-yusif-eyvazov-brings-calaf-to-life-in-paris))
-- Uzbekistan’s Islamic Civilisation Centre brings Central Asian heritage to a global audience (Euronews, [9 minutes ago](https://www.euronews.com/2026/12/28/uzbekistans-islamic-civilisation-centre-brings-central-asian-heritage-to-a-global-audience))
-- Trump to speak after US launched strike on Cuba (FT, [21 minutes ago](https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5?syn-25a6b1a6=1))
-- Trump says US has launched ‘precision strike’ on Cuba (FT, [22 minutes ago](https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1))
-- Slovak PM Fico criticises EU sanctions as he meets Putin in Moscow (Euronews, [38 minutes ago](https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow))
-- Portugal ends year with fuel prices rising twice in one week (Euronews, [1 hours ago](https://www.euronews.com/2026/12/28/portugal-ends-year-with-fuel-prices-rising-twice-in-one-week))
-- Trump’s Cuban fireworks are a gamble (FT, [1 hours ago](https://www.ft.com/content/320edbf6-935d-4817-ae8b-ada666cb03d5?syn-25a6b1a6=1))
-- Barcelona to hike cruise passenger tax by 173% come 2030 as city tackles overtourism (Euronews, [1 hours ago](https://www.euronews.com/2026/12/28/barcelona-to-hike-cruise-passenger-tax-by-173-come-2030-as-city-tackles-overtourism))
-- International condemnation of Trump's attack on Cuba grows as EU officials stay silent (Euronews, [2 hours ago](https://www.euronews.com/2026/12/28/international-condemnation-of-trumps-attack-on-cuba-grows-as-eu-stays-silent))
-- Bangladesh’s Sheikh Hasina blocked after attempting return from India (FT, [2 hours ago](https://www.ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1))
-- Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud (Register, [2 hours ago](https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361))
-- Brand Nubian: How Egypt’s ‘King’ Mohamed Mounir spread his love of language from the Nile to Europe (Euronews, [2 hours ago](https://www.euronews.com/2026/12/28/brand-nubian-how-egypts-king-mohamed-mounir-spread-his-love-of-language-from-the-nile-to-e))
-- Latest news bulletin December 28th, 2026 – Midday (Euronews, [3 hours ago](https://www.euronews.com/video/2026/12/28/latest-news-bulletin-december-28th-2026-midday))
-- First look: Notre-Dame Cathedral in Paris reveals its new contemporary stained glass windows (Euronews, [3 hours ago](https://www.euronews.com/video/2026/12/28/first-look-notre-dame-cathedral-in-paris-reveals-its-new-contemporary-stained-glass-window))
-- Italy's Iride constellation adds six radar satellites launched from Kourou (Euronews, [3 hours ago](https://www.euronews.com/2026/12/28/italys-iride-constellation-adds-six-radar-satellites-launched-from-kourou))
-- The Daily Hilario: Monday (WAGNH, [5 hours ago](https://weaintgotnohistory.sbnation.com/bobby-ramblings/175170/the-daily-hilario-december-28th))
-- What evil lurks in the hearts of LLMs? AI forensics is on the case (Register, [5 hours ago](https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953))
-- Xabi Alonso praises ‘serious, very professional’ Chelsea performance against Coventry City (WAGNH, [6 hours ago](https://weaintgotnohistory.sbnation.com/premier-league/175173/xabi-alonso-praises-serious-very-professional-chelsea-performance-against-coventry-city))
-- Chelsea Diary: 2027 awaits! (CFC, [8 hours ago](https://www.chelseafc.com/en/news/article/chelsea-diary-2027-awaits))
-- Singapore charges Megaspeed over Nvidia chip transfers (FT, [8 hours ago](https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1))
-- America the unexceptional (FT, [9 hours ago](https://www.ft.com/content/6015468c-ddd6-43ee-bc3d-a8e295a094fa?syn-25a6b1a6=1))
-- Year in a word: The house (FT, [9 hours ago](https://www.ft.com/content/07415b7e-ac43-42e8-ae36-7d0b9039c149?syn-25a6b1a6=1))
-- China puts brakes on infrastructure spending splurge (FT, [9 hours ago](https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1))
-- Ericsson boss urges consolidation in face of threat from Musk’s Starlink (FT, [9 hours ago](https://www.ft.com/content/75d813af-7af2-445d-8a3c-dae4c7a0477a))
-- Trump will not sign China export controls bill but says it will become law (FT, [14 hours ago](https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1))
-- Jordan Henderson delighted with three points and ‘outstanding’ Joao Pedro (CFC, [19 hours ago](https://www.chelseafc.com/en/news/article/jordan-henderson-delighted-with-three-points-and-outstanding-joao-pedro))
-- Xabi Alonso on a 'solid, serious and very professional' win at Coventry (CFC, [20 hours ago](https://www.chelseafc.com/en/news/article/xabi-alonso-on-a-solid-serious-and-very-professional-win-at-coventry))
-- Match gallery: Joao Pedro's treble downs Coventry! (CFC, [20 hours ago](https://www.chelseafc.com/en/news/gallery/match-gallery-joao-pedros-treble-downs-coventry))
-- Xabi Alonso on Joao Pedro fitness after hat-trick heroics at Coventry (CFC, [21 hours ago](https://www.chelseafc.com/en/news/article/xabi-alonso-on-joao-pedro-fitness-after-hat-trick-heroics-at-coventry))
-- Coventry City 1-3 Chelsea, Premier League: Post-match reaction, ratings (WAGNH, [22 hours ago](https://weaintgotnohistory.sbnation.com/premier-league/175166/coventry-city-1-3-chelsea-premier-league-post-match-reaction-ratings))
-- Former Microsoft tester recalls the bugs that kept Windows printing on hold (Register, [23 hours ago](https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834))
+- What impressed visitors at Uzbekistan’s Islamic Civilization Center in 2026? (Euronews, [7 minutes ago](https://www.euronews.com/2026/12/29/what-impressed-visitors-at-uzbekistans-islamic-civilization-center-in-2026))
+- Over 5,700 migrants died trying to reach Spain in 2026, Caminando Fronteras says (Euronews, [10 minutes ago](https://www.euronews.com/2026/12/29/over-5700-migrants-died-trying-to-reach-spain-in-2026-caminando-fronteras-says))
+- World leaders intensify condemnation of US strikes on Cuba (FT, [33 minutes ago](https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1))
+- 5 Santander X businesses developing solutions across industries (Euronews, [36 minutes ago](https://www.euronews.com/2026/12/29/5-santander-x-businesses-developing-solutions-across-industries))
+- How backpack-sized batteries are helping businesses save on electricity bills (Euronews, [38 minutes ago](https://www.euronews.com/2026/12/29/how-backpack-sized-batteries-are-helping-businesses-save-on-electricity-bills))
+- Wishing on a star: Greece lights lanterns in nationwide appeal to help humanity (Euronews, [44 minutes ago](https://www.euronews.com/2026/12/29/wishing-on-a-star-greece-lights-lanterns-in-nationwide-appeal-to-help-humanity))
+- From AI-generated actors to the future of filmmaking: How AI could reshape Hollywood in 2027 (Euronews, [48 minutes ago](https://www.euronews.com/2026/12/29/from-ai-generated-actors-to-the-future-of-filmmaking-how-ai-could-reshape-hollywood-in-202))
+- Death toll reaches 75,000 in Gaza, Hamas-run health authority says (Euronews, [1 hours ago](https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority))
+- Paraguay River hits record levels, forcing evacuations (Euronews, [1 hours ago](https://www.euronews.com/video/2026/12/29/paraguay-river-hits-record-levels-forcing-evacuations))
+- Pawntiff Maximus: Pope Leo XIV welcomes a Chow Chow dog into the Vatican (Euronews, [1 hours ago](https://www.euronews.com/2026/12/29/pawntiff-maximus-pope-leo-xiv-welcomes-a-chow-chow-dog-into-the-vatican))
+- Which countries in Europe have the most Airbnb listings? (Euronews, [1 hours ago](https://www.euronews.com/2026/12/29/which-countries-in-europe-have-the-most-airbnb-listings))
+- Cuba — and Trump’s craving to appear strong (FT, [1 hours ago](https://www.ft.com/content/d8df3b47-31d2-483b-aa80-14a75e08e8b0?syn-25a6b1a6=1))
+- US takes record share of private capital fundraising despite Trump turbulence (FT, [2 hours ago](https://www.ft.com/content/900ee9d3-0862-4a01-aced-cdbc61050030?syn-25a6b1a6=1))
+- The Daily Hilario: Folding Ideas (WAGNH, [4 hours ago](https://weaintgotnohistory.sbnation.com/bobby-ramblings/175202/the-daily-hilario-folding-ideas))
+- How should Chelsea line up against Ipswich Town? (WAGNH, [5 hours ago](https://weaintgotnohistory.sbnation.com/premier-league/175197/how-should-chelsea-line-up-against-ipswich-town))
+- FPL 2026/27: Chelsea Gameweek 18 (CFC, [5 hours ago](https://www.chelseafc.com/en/news/article/fpl-2026-27-chelsea-gameweek-18))
+- What kit are Chelsea wearing against Ipswich Town? (CFC, [7 hours ago](https://www.chelseafc.com/en/news/article/what-kit-are-chelsea-wearing-against-ipswich-town))
+- João Pedro matches Bobby Tambling with second away hat-trick in just one year for Chelsea (WAGNH, [7 hours ago](https://weaintgotnohistory.sbnation.com/premier-league/175192/joao-pedro-matches-bobby-tambling-with-second-away-hat-trick-in-just-one-year-for-chelsea))
+- The ‘Netanyahu Intifada’ (FT, [8 hours ago](https://www.ft.com/content/7215d45b-7f17-4ace-9317-7b24581d9b2d))
+- European IPOs buck global trend to shrink in 2026 (FT, [8 hours ago](https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1))
+- Gibraltar’s new leader refuses to negotiate sovereignty with Spain (FT, [8 hours ago](https://www.ft.com/content/d321217d-99f2-4c7c-a071-36e114930b6c?syn-25a6b1a6=1))
+- Who really is in charge in Cuba? (FT, [11 hours ago](https://www.ft.com/content/5153bebc-6f3d-48c0-adc4-ad0711c36b72?syn-25a6b1a6=1))
+- Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026 (FT, [12 hours ago](https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1))
+- Trump set for showdown with Congress over Cuba strikes (FT, [12 hours ago](https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1))
+- Coventry City 1-3 Chelsea, Player Ratings: One-man team (WAGNH, [15 hours ago](https://weaintgotnohistory.sbnation.com/premier-league/175184/coventry-city-1-3-chelsea-player-ratings))
+- Pedro Neto analyses his role at Chelsea this season (CFC, [16 hours ago](https://www.chelseafc.com/en/news/article/pedro-neto-analyses-his-role-at-chelsea-this-season))
+- Ipswich vs Chelsea preview: TV channel, kick-off time and how to watch (CFC, [18 hours ago](https://www.chelseafc.com/en/news/article/ipswich-vs-chelsea-preview-tv-channel-kick-off-time-and-how-to-watch))
+- Training gallery: Next up is Ipswich (CFC, [21 hours ago](https://www.chelseafc.com/en/news/gallery/training-gallery-next-up-is-ipswich))
+- The Cuban drones that the US claimed were a threat (FT, [21 hours ago](https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1))
+- Joao Pedro breaks new ground: Chelsea’s Premier League away hat-tricks (CFC, [22 hours ago](https://www.chelseafc.com/en/news/article/joao-pedro-breaks-new-ground-chelseas-premier-league-away-hat-tricks))
 
 <!-- news_marker ends -->
 
@@ -131,7 +159,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- word_marker starts -->
 
-> sinew - noun: 1. A tendon: a band of fibrous tissue that usually attaches muscle to bone. 2. Strength or vigor. 3. A source of strength or support. verb tr.: To strengthen.
+> retinue - noun: A group of attendants or followers accompanying an important person.
 
 <!-- word_marker ends -->
 
@@ -139,7 +167,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- quote_marker starts -->
 
-> Innovation distinguishes between a leader and a follower - Steve Jobs
+> The ScrumMaster's goal is to encourage self-organization. - Zuzana Sochova
 
 <!-- quote_marker ends -->
 
@@ -147,7 +175,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- eno_marker starts -->
 
-> Spectrum analysis
+> Cut a vital connection
 
 <!-- eno_marker ends -->
 
@@ -155,9 +183,9 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- film_marker starts -->
 
-- F9: The Fast Saga (Rated: 3)
-- Released in 2021
-- Summary: Dom and the crew must take on an international terrorist who turns out to be Dom and Mia's estranged brother.
+- Skyfall (Rated: 6)
+- Released in 2012
+- Summary: James Bond's loyalty to M is tested when her past comes back to haunt her. When MI6 comes under attack, 007 must track down and destroy the threat, no matter how personal the cost.
 
 <!-- film_marker ends -->
 
@@ -165,12 +193,12 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- game_marker starts -->
 
-- Target: 472, using [1, 3, 10, 25, 50, 100]
-- Answer: 11 solutions.
+- Target: 867, using [1, 5, 10, 50, 75, 100]
+- Answer: 7 solutions.
 
 - <details><summary><code>Solution</code></summary>
 
-  Solution: 100 x 50 / 10 - 25 - 3
+  Solution: ( 100 + 75 - 5 ) x ( 50 + 1 ) / 10
 
    </details>
 
@@ -180,10 +208,10 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- blogroll_marker starts -->
 
-- Six Colors [URL](https://sixcolors.com/?feed=json) [Feed](https://sixcolors.com/feed.json)
-- Callum A-R [URL](https://cakehurstryan.com/) [Feed](https://callumakehurstryansblog.wordpress.com/feed/)
-- Terry Godier (blog) [URL](https://blog.terrygodier.com/) [Feed](https://blog.terrygodier.com/feed.xml)
-- Jeremy Keith [URL](https://adactio.com/journal/) [Feed](https://adactio.com/journal/rss)
-- David Cramer [URL](https://cra.mr/) [Feed](https://cra.mr/rss.xml)
+- Jenn Schiffer [URL](https://livelaugh.blog/) [Feed](https://livelaugh.blog/rss.xml)
+- Paul AF [URL](https://paul.af/) [Feed](https://paul.af/feed.rss)
+- Ploeh.DJ [URL](https://blog.ploeh.dk/) [Feed](https://blog.ploeh.dk/rss.xml)
+- Build5Nines [URL](https://build5nines.com/) [Feed](http://buildazure.com/feed/)
+- Piccalilli (links) [URL](https://piccalil.li/) [Feed](https://piccalil.li/links.xml)
 
 <!-- blogroll_marker ends -->
