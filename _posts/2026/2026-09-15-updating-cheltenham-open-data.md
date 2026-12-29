@@ -87,6 +87,7 @@ I've also added the site as a 'business' on Linkedin and created bluesky and mas
 ## About & Info
 
 - [All About Cheltenham](https://cheltenham-od.uk/about-cheltenham) — Cheltenham population, growth, employment and Census 2021 statistics
+  - [Cheltenham in Numbers](https://cheltenham-od.uk/cheltenham-in-numbers) — Cheltenham population, house prices, crime, schools and other key figures on one page.
   - [Cheltenham Employment History](https://cheltenham-od.uk/cheltenham-employment-history) — Full year-by-year employment rate history for Cheltenham.
   - [Cheltenham Listed Buildings](https://cheltenham-od.uk/cheltenham-listed-buildings) — Every listed building, scheduled monument and registered park & garden in Cheltenham.
   - [Cheltenham Council Land & Assets](https://cheltenham-od.uk/cheltenham-council-land-and-assets)

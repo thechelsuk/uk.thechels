@@ -72,5 +72,7 @@
   url: https://github.com/thechelsuk/uk.thechels.engman/releases.atom
 - id: Mltply @ thechelsuk - iOS app marketing site
   url: https://github.com/thechelsuk/uk.thechels.mltply/releases.atom
+- id: Dasher @ thechelsuk - Apple TV app marketing site
+  url: https://github.com/thechelsuk/uk.thechels.dasher/releases.atom
 - id: OPMLMan
   url: https://github.com/thechelsuk/uk.thechels.opmlman/releases.atom
