@@ -1,14 +1,14 @@
 {% include header.html %}
 <h1 class="post-title">Tagged: {{ page.title }}</h1>
 
-{% assign tagged_posts = site.posts | where: "tags", page.tagged %}
+{% assign tagged_posts = site.posts | concat: site.rides | where: "tags", page.tagged %}
 {% include page_meta.html count=tagged_posts.size noun="tagged posts" %}
 
 {{ content }}
 
 <div id="blog-archives" class="flow">
 
-  {% assign sorted = site.posts | where: "tags", page.tagged | sort: 'date' | reverse %}
+  {% assign sorted = tagged_posts | sort: 'date' | reverse %}
   {% for post in sorted %}
   {% include post_row.html item=post %}
   {% endfor %}
