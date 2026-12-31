@@ -4,7 +4,7 @@ title: Daily Briefing and Updates
 seo_title: "Daily Briefing - Weather, News, Quotes and Updates"
 seo_description: "Today's automated daily briefing: local weather, MI5 threat level, football fixtures, stocks, top news, word of the day, quotes and a Countdown puzzle."
 permalink: /daily
-date: 2026-12-30
+date: 2026-12-31
 last_modified_at: "2026-10-16"
 ---
 
@@ -14,14 +14,14 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- weather_marker starts -->
 
-## On Wednesday, 30 December 2026
+## On Thursday, 31 December 2026
 
-- The average temperature today is 7.86˚C,
-- With highs of 8.87˚C and lows of 7.61˚C,
-- It may feel like 4.65˚C with few clouds
-- The wind speed is 5.66m/s and visibility is 10000m
-- The pressure is 999hPa and humidity is 80%
-- The sun will rise at 08:16 and set at 16:05
+- The average temperature today is 6.53˚C,
+- With highs of 7.19˚C and lows of 5.94˚C,
+- It may feel like 2.41˚C with scattered clouds
+- The wind speed is 7.2m/s and visibility is 10000m
+- The pressure is 996hPa and humidity is 79%
+- The sun will rise at 08:16 and set at 16:06
 
 <!-- weather_marker ends -->
 
@@ -30,7 +30,7 @@ _Good Morning, Here is your daily briefing..._
 <!-- threat_marker starts -->
 
 - The current threat level is <span class="highlighter">SEVERE</span>
-- It has been 244 days since the last change (2026-04-30)
+- It has been 245 days since the last change (2026-04-30)
 
 <!-- threat_marker ends -->
 
@@ -62,9 +62,9 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- stocks_marker starts -->
 
-- VWRL.L : 138.9622039794922
-- ^FTSE : 10953.580078125
-- ^FTMC : 24849.740234375
+- VWRL.L : 137.5
+- ^FTSE : 10954.150390625
+- ^FTMC : 24743.359375
 
 <!-- stocks_marker ends -->
 
@@ -72,7 +72,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- jokes_marker starts -->
 
-> What do you call a man with dirty knees? - Neil.
+> I got sacked from my job at the bakery after customers complained everything had a leathery texture. I really misunderstood how to make Choux buns.
 
 <!-- jokes_marker ends -->
 
@@ -80,43 +80,46 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- news_marker starts -->
 
-- Picture perfect: Getty Images picks the celebrity photos that defined 2026 (Euronews, [31 minutes ago](https://www.euronews.com/2026/12/30/picture-perfect-getty-images-picks-the-celebrity-photos-that-defined-2026))
-- French police launch new unit to target migrant 'taxi boats' in Channel, UK says (Euronews, [42 minutes ago](https://www.euronews.com/2026/12/30/french-police-launch-new-unit-to-target-migrant-taxi-boats-in-channel-uk-says))
-- MariaDB welcomes AI-assisted contributions, but wants humans accountable (Register, [47 minutes ago](https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036))
-- Germany blames Russia for foiled arson attack on key defence supplier (FT, [55 minutes ago](https://www.ft.com/content/057767b7-7e3d-4bc8-ad5b-579c58d4658d?syn-25a6b1a6=1))
-- China and North Korea criticise US attack on Cuba as US allies hold back condemnation (Euronews, [1 hours ago](https://www.euronews.com/2026/12/30/china-and-north-korea-criticise-us-attack-on-cuba-as-us-allies-hold-back-condemnation))
-- Air Europa halts Madrid-Havana flights until 4 January after US airstrikes on Cuba (Euronews, [1 hours ago](https://www.euronews.com/2026/12/30/air-europa-halts-madridhavana-flights-until-4-january-after-us-airstrikes-on-cuba))
-- Swiss company unveils tiny electric SUV for drivers as young as 14 (Euronews, [1 hours ago](https://www.euronews.com/2026/12/30/swiss-company-unveils-tiny-electric-suv-for-drivers-as-young-as-14))
-- Kering shares tumble after Gucci owner's CEO compares clients to 'cows' (Euronews, [1 hours ago](https://www.euronews.com/2026/12/30/kering-shares-tumble-after-gucci-owners-ceo-compares-clients-to-cows))
-- US case for Cuba strike echoes the war on Iraq, Cuba's ambassador tells Euronews (Euronews, [1 hours ago](https://www.euronews.com/2026/12/30/us-case-for-cuba-strike-echoes-the-war-on-iraq-cubas-ambassador-tells-euronews))
-- New Year 2027: Euronews publishes 69 messages to send your greetings (Euronews, [1 hours ago](https://www.euronews.com/2026/12/30/new-year-2027-euronews-publishes-69-messages-to-send-your-greetings))
-- Latest news bulletin December 30th, 2026 – Midday (Euronews, [1 hours ago](https://www.euronews.com/video/2026/12/30/latest-news-bulletin-december-30th-2026-midday))
-- US debt crisis may be only way to force fiscal reform, warns senator (FT, [1 hours ago](https://www.ft.com/content/85182ddc-ec1a-43df-a5f3-0d7d9291bbe5?syn-25a6b1a6=1))
-- Ukrainian miners trapped underground by blackout in Kryvyi Rih, rescue ongoing (Euronews, [1 hours ago](https://www.euronews.com/2026/12/30/ukrainian-miners-trapped-underground-by-blackout-in-kryvyi-rih-rescue-ongoing))
-- Freenet, a decentralized web alternative, goes 1.0 without flagship privacy guarantee (Register, [2 hours ago](https://www.theregister.com/networks/2026/12/30/freenet-a-decentralized-web-alternative-goes-10-without-flagship-privacy-guarantee/5318588))
-- Josh Acheampong: You never know when your time will come (CFC, [2 hours ago](https://www.chelseafc.com/en/news/article/josh-acheampong-you-never-know-when-your-time-will-come))
-- Make your January chic: Join us in Pitchview by PIAFF (CFC, [3 hours ago](https://www.chelseafc.com/en/news/article/make-your-january-chic-join-us-in-pitchview-by-piaff))
-- Many are queued, few are chosen in the scrap for public supercomputer time (Register, [3 hours ago](https://www.theregister.com/hpc/2026/12/30/many-are-queued-few-are-chosen-in-the-scrap-for-public-supercomputer-time/5312374))
-- Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event (FT, [3 hours ago](https://www.ft.com/content/eac99125-9dc8-45e6-86ef-34589685a4b7?syn-25a6b1a6=1))
-- The Daily Hilario: Matchday, the last of 2026 (WAGNH, [4 hours ago](https://weaintgotnohistory.sbnation.com/bobby-ramblings/175225/the-daily-hilario-matchday-the-last-of-2026))
-- Ipswich vs Chelsea: All you need to know (CFC, [5 hours ago](https://www.chelseafc.com/en/news/article/ipswich-vs-chelsea-all-you-need-to-know-26-27))
-- Ipswich Town vs. Chelsea, Premier League: Preview, team news, how to watch (WAGNH, [7 hours ago](https://weaintgotnohistory.sbnation.com/premier-league/175214/ipswich-town-vs-chelsea-premier-league-preview-team-news-how-to-watch))
-- How Trump is ravaging the Cuban economy (FT, [7 hours ago](https://www.ft.com/content/7b119ea3-322b-4245-82ff-5978c5077f46?syn-25a6b1a6=1))
-- Rubio and the political perils of Trump’s Cuba offensive (FT, [7 hours ago](https://www.ft.com/content/6bab2bed-ee8f-43be-a235-b0e08339aef5?syn-25a6b1a6=1))
-- AI boom puts five tech giants on track to outspend rest of S&P 500 combined (FT, [7 hours ago](https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1))
-- Data centres are the Mundaneums of the modern age (FT, [7 hours ago](https://www.ft.com/content/a0bc9bc9-ec34-49d8-b9fa-d1bcb8903b89))
-- A7’s route to becoming the Kremlin’s favourite money launderer (FT, [7 hours ago](https://www.ft.com/content/70e3d1df-0d74-40a1-848f-1680c4747a46?syn-25a6b1a6=1))
-- Becky Spencer on her mentoring role and dodging TikTok dances (CFC, [7 hours ago](https://www.chelseafc.com/en/news/article/becky-spencer-on-her-mentoring-role-and-dodging-tiktok-dances))
-- Trump says US in ‘extremely good talks’ with Cuba (FT, [10 hours ago](https://www.ft.com/content/028b0142-28f4-4926-862e-090b3958622e?syn-25a6b1a6=1))
-- Google cries thief as attacker steals code from two AI models (Register, [13 hours ago](https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581))
-- Wesley Fofana apologizes to Chelsea fans (WAGNH, [16 hours ago](https://weaintgotnohistory.sbnation.com/chelsea-fc/175208/wesley-fofana-apologizes-to-chelsea-fans))
-- AI-free Haiku OS seeing lots of AI-related activity (Register, [16 hours ago](https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553))
-- Trump’s reckless trifecta of wars of choice (FT, [19 hours ago](https://www.ft.com/content/9888b46f-2f49-4f82-b2ef-042278aa6edc?syn-25a6b1a6=1))
-- Vote for Chelsea Women's best goal of 2026! (CFC, [20 hours ago](https://www.chelseafc.com/en/news/article/vote-for-chelsea-womens-best-goal-of-2026))
-- Holiday Sale on now – with 25% off Stadium Tours and up to 50% Megastore discounts (CFC, [21 hours ago](https://www.chelseafc.com/en/news/article/holiday-sale-on-now-with-25-off-stadium-tours-and-up-to-50-megastore))
-- Alonso highlights Rogers’ energy and commitment (CFC, [21 hours ago](https://www.chelseafc.com/en/news/article/alonso-highlights-rogers-energy-and-commitment))
-- HPE boss says there's no AI bubble, just a possible shortage of bottomless money (Register, [21 hours ago](https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461))
-- Joao Pedro wins Premier League award for Coventry treble (CFC, [22 hours ago](https://www.chelseafc.com/en/news/article/joao-pedro-wins-premier-league-player-of-matchweek-award))
+- Who controls Cuba's economy? Inside the military-run business empire under US sanctions (Euronews, [15 minutes ago](https://www.euronews.com/2026/12/31/who-controls-cubas-economy-inside-the-military-run-business-empire-under-us-sanctions))
+- Hungary's PM Péter Magyar urges calm after nine-year-old Roma girl's 'horrific' killing (Euronews, [16 minutes ago](https://www.euronews.com/2026/12/31/hungarys-pm-peter-magyar-urges-calm-after-nine-year-old-roma-girls-horrific-killing))
+- Dutch bank suspends new account applications amid cybercrime threat (Euronews, [21 minutes ago](https://www.euronews.com/2026/12/31/dutch-bank-suspends-new-account-applications-amid-cybercrime-threat))
+- Ruby 4.1.0 addresses the RAMpocalypse (Register, [31 minutes ago](https://www.theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658))
+- Rest in Peace: Our tribute to the biggest stars and cultural figures we lost in 2026 (Euronews, [47 minutes ago](https://www.euronews.com/2026/12/31/rest-in-peace-our-tribute-to-the-biggest-stars-and-cultural-figures-we-lost-in-2026))
+- Celebrating New Year twice: 37 flights set to take off in 2027 and land in 2026 (Euronews, [58 minutes ago](https://www.euronews.com/2026/12/31/celebrating-new-year-twice-37-flights-set-to-take-off-in-2027-and-land-in-2026))
+- Oil rises as Trump considers new strikes on Iran (FT, [58 minutes ago](https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1))
+- Happy families make better businesses (FT, [1 hours ago](https://www.ft.com/content/2840aa14-640a-4c9d-9028-76968946d2e7?syn-25a6b1a6=1))
+- Ukraine and Russia swap 350 POWs each in latest exchange as New Year truce appears to hold (Euronews, [1 hours ago](https://www.euronews.com/2026/12/31/ukraine-and-russia-swap-350-pows-each-in-latest-exchange-as-new-year-truce-appears-to-hold))
+- What will the withdrawal of UN peacekeepers mean for southern Lebanon's economy? (Euronews, [1 hours ago](https://www.euronews.com/2026/12/31/what-will-the-withdrawal-of-un-peacekeepers-mean-for-southern-lebanons-economy))
+- Thinking of moving abroad in 2027? These are Europe’s least stressful cities to live in (Euronews, [1 hours ago](https://www.euronews.com/2026/12/31/thinking-of-moving-abroad-in-2027-these-are-europes-least-stressful-cities-to-live-in))
+- Microsoft Windows woefully behind the times at keeping time (Register, [1 hours ago](https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847))
+- A gift of Goya: Rare prints given to Prado museum reveal France's role in his fame (Euronews, [1 hours ago](https://www.euronews.com/2026/12/31/rare-goya-volumes-donated-to-prado-highlight-frances-role-in-shaping-the-spanish-icon))
+- Economy, politics and energy: What awaits Kazakhstan in 2027? (Euronews, [1 hours ago](https://www.euronews.com/2026/12/31/economy-politics-and-energy-what-awaits-kazakhstan-in-2027))
+- Gusto delighted for Chelsea Academy debutant Ezenwata after Ipswich win (CFC, [2 hours ago](https://www.chelseafc.com/en/news/article/gusto-delighted-for-chelsea-academy-debutant-ezenwata-after-ipswich-win))
+- Women’s Super League ticket news: Tottenham away (CFC, [3 hours ago](https://www.chelseafc.com/en/news/article/womens-super-league-ticket-news-tottenham-away-2026-27))
+- Copper surges after Trump imposes new tariff (FT, [3 hours ago](https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1))
+- Revealed: Your Player of the Match against Ipswich! (CFC, [3 hours ago](https://www.chelseafc.com/en/news/article/revealed-your-player-of-the-match-against-ipswich))
+- Airbus wings it to French cloud, but leaves plenty of baggage at AWS (Register, [3 hours ago](https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442))
+- Match gallery: Blues end 2026 in style! (CFC, [4 hours ago](https://www.chelseafc.com/en/news/gallery/match-gallery-blues-end-2026-in-style))
+- Phishers created fake video conference to fool CEO into giving up his password (Register, [4 hours ago](https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643))
+- The Daily Hilario: Thursday (WAGNH, [4 hours ago](https://weaintgotnohistory.sbnation.com/bobby-ramblings/175249/the-daily-hilario-december-31st))
+- Nathalie Bjorn on being stronger for a challenging year and looking to a promising 2027 (CFC, [5 hours ago](https://www.chelseafc.com/en/news/article/nathalie-bjorn-on-coming-out-stronger-after-a-challenging-year-and-looking))
+- Two-goal Caicedo on an ‘amazing night’ and ‘intelligent’ performance (CFC, [7 hours ago](https://www.chelseafc.com/en/news/article/two-goal-caicedo-on-an-amazing-night-and-intelligent-performance))
+- Test your knowledge of this year’s biggest corporate stories (FT, [8 hours ago](https://www.ft.com/content/c9b89682-58d8-47b9-90e5-efe8c043aca5?syn-25a6b1a6=1))
+- ‘Beaten and exhausted’: hedge funds suffer in AI rout (FT, [8 hours ago](https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?syn-25a6b1a6=1))
+- The new faces of American populism (FT, [8 hours ago](https://www.ft.com/content/a7465965-48c5-4b97-9a77-049198f990a1?syn-25a6b1a6=1))
+- Offshore wind developers threaten to cancel or delay European projects (FT, [8 hours ago](https://www.ft.com/content/59741e49-37ce-4e22-8287-28c6b276aa04?syn-25a6b1a6=1))
+- Data centre developers pay up to win support from locals (FT, [8 hours ago](https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5?syn-25a6b1a6=1))
+- Activist short sellers enjoy revival as AI trade unravels (FT, [8 hours ago](https://www.ft.com/content/54b703a2-39d9-42c5-94cc-7222caf99e3a?syn-25a6b1a6=1))
+- Alonso provides latest on Joao Pedro, Estevao and Welbeck after Ipswich (CFC, [13 hours ago](https://www.chelseafc.com/en/news/article/alonso-provides-latest-on-joao-pedro-estevao-and-welbeck-after-ipswich))
+- US urges companies to accelerate efforts to upgrade encryption (FT, [14 hours ago](https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7?syn-25a6b1a6=1))
+- Ipswich Town 0-4 Chelsea, Premier League: Post-match reaction, ratings (WAGNH, [14 hours ago](https://weaintgotnohistory.sbnation.com/premier-league/175245/ipswich-town-0-4-chelsea-premier-league-post-match-reaction-ratings))
+- Bringing old OSes back to life on modern hardware (Register, [16 hours ago](https://www.theregister.com/on-prem/2026/12/30/bringing-old-oses-back-to-life-on-modern-hardware/5318633))
+- Ipswich Town vs. Chelsea, Premier League: Confirmed lineups; how to watch (WAGNH, [17 hours ago](https://weaintgotnohistory.sbnation.com/premier-league/175235/ipswich-town-vs-chelsea-premier-league-confirmed-lineups-how-to-watch))
+- Chelsea fans’ preferred lineup against Ipswich Town: Strikerless, if we must (WAGNH, [20 hours ago](https://weaintgotnohistory.sbnation.com/premier-league/175230/chelsea-fans-preferred-lineup-against-ipswich-town-strikerless-if-we-must))
+- SpaceX unveils plans to sling satellites at the the Moon (Register, [21 hours ago](https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-the-moon/5318627))
+- Airport departure board has lost the GPS plot (Register, [22 hours ago](https://www.theregister.com/offbeat/2026/12/30/airport-departure-board-has-lost-the-gps-plot/5318595))
+- International Space Station chills out during the holidays (Register, [22 hours ago](https://www.theregister.com/science/2026/12/30/international-space-station-chills-out-during-the-holidays/5318603))
+- Less power, less complexity, less latency: Lambda sings praise for CPO switching (Register, [23 hours ago](https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365))
 
 <!-- news_marker ends -->
 
@@ -124,7 +127,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- word_marker starts -->
 
-> entre nous - adverb: Between us; in confidence. adjective: Private or confidential.
+> tenue - noun: 1. Bearing or deportment: the way one carries or conducts oneself. 2. Mode of dress.
 
 <!-- word_marker ends -->
 
@@ -132,7 +135,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- quote_marker starts -->
 
-> That which is a feature to a component team is a task to a feature team. - Ken Rubin, Agile Author and Trainer
+> If you are early on in your career and they give you a choice between a great mentor or higher pay, take the mentor every time. It is not even close. - Stanley Druckenmiller
 
 <!-- quote_marker ends -->
 
@@ -140,9 +143,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- eno_marker starts -->
 
-> Destroy
-> -nothing
-> -the most important thing
+> You don't have to be ashamed of using your own ideas
 
 <!-- eno_marker ends -->
 
@@ -150,9 +151,9 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- film_marker starts -->
 
-- Ju-On Shiroi Rojo (Rated: 6)
+- Legion (Rated: 7)
 - Released in 2009
-- Summary: No summary available
+- Summary: Angels attacking humanity, led by a fallen angel defending a diner.
 
 <!-- film_marker ends -->
 
@@ -160,12 +161,12 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- game_marker starts -->
 
-- Target: 488, using [1, 8, 9, 9, 9, 10]
-- Answer: 2 solutions.
+- Target: 386, using [1, 2, 5, 8, 25, 100]
+- Answer: 12 solutions.
 
 - <details><summary><code>Solution</code></summary>
 
-  Solution: ( 9 x 9 - 10 - 9 - 1 ) x 8
+  Solution: ( 100 + 2 - 25 ) x 5 + 1
 
    </details>
 
@@ -175,10 +176,10 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- blogroll_marker starts -->
 
-- Chronosaur.us [URL](https://chronosaur.us/) [Feed](https://chronosaur.us/feed/)
-- Matt Mullenweg [URL](https://ma.tt/) [Feed](https://ma.tt/feed/)
-- Alice Bartlett [URL](https://alicebartlett.co.uk/) [Feed](https://alicebartlett.co.uk/feed.xml)
-- Matt Stein [URL](https://mattstein.com/) [Feed](https://mattstein.com/rss.xml)
-- UK Tech Week [URL](https://uktechweek.org/) [Feed](https://uktechweek.org/feed/)
+- by Stéphanie Walter [URL](https://stephaniewalter.design/) [Feed](https://stephaniewalter.design/feed/)
+- Adam Caudill [URL](https://adamcaudill.com/blog/) [Feed](https://adamcaudill.com/blog/index.xml)
+- Virology [URL](https://virology.ws/) [Feed](https://virology.ws/feed/)
+- Benjamin Parry [URL](https://benjamin.parry.is/) [Feed](https://benjamin.parry.is/writing/feed.xml)
+- Aaron Gustafson [URL](https://www.aaron-gustafson.com/) [Feed](https://www.aaron-gustafson.com/feeds/all.xml)
 
 <!-- blogroll_marker ends -->
