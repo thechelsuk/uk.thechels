@@ -33,4 +33,4 @@ EngMan is an iOS app for engineering leaders who want rapid access to coaching p
 - Topics span one-on-ones, feedback, retrospectives, and stakeholder conversations so you never run out of inspiration.
 - Optional subscription unlocks premium decks across Strategy, Leadership, Performance, and Team Building for deeper guidance.
 - Works offline so your coaching companion is available even when the meeting room has no signal.
-- [App Privacy Policy](/app/privacy).
+- [App Privacy Policy](https://privacy.thechels.uk/).

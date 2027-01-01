@@ -38,7 +38,7 @@ Opiuml is a podcast player built around two lists: an Inbox for everything new, 
 - Listening history and stats: time listened, time saved and top shows.
 - Siri Shortcuts and deep links for automation.
 - Private by design: no accounts, no analytics, no tracking. Your library lives on your device and syncs through your own iCloud.
-- [App Privacy Policy](/app/privacy).
+- [App Privacy Policy](https://privacy.thechels.uk/).
 
 ## FAQ
 

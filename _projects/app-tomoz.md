@@ -34,4 +34,4 @@ Tomoz makes it easy to plan for tomorrow today. Pick and choose calendars, add i
 - Personalise the interface with custom colour themes, tint controls, and Light/Dark/System modes.
 - Offline-first design keeps calendar data on-device with no analytics or cloud syncing.
 - Ideal for busy professionals, students, or teams who want to share a focused plan.
-- [App Privacy Policy](/app/privacy).
+- [App Privacy Policy](https://privacy.thechels.uk/).

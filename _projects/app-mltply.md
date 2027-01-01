@@ -35,4 +35,4 @@ Mltply uses a friendly chat-style interface to make maths practice less intimida
 - Unlock achievements and celebrate milestones to keep motivation high based on each number, operation, and overall progress.
 - No in-app purchases, subscriptions, or data sharing; the code is open source on [GitHub](https://github.com/thechelsuk/com.uk.thechels.mltply) for added transparency.
 - Built with SwiftUI for a fun, lightweight experience that fits quick study sessions.
-- [App Privacy Policy](/app/privacy).
+- [App Privacy Policy](https://privacy.thechels.uk/).

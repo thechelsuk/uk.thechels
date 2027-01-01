@@ -47,4 +47,4 @@ Writing, previewing, saving, sharing and exporting posts are free. Publishing to
 ## More
 
 - The [Hiyd Chrome extension](/projects/ext-hiyd) saves highlighted text and page details as a Markdown file with Jekyll front matter, ready for a linked quote post.
-- [App Privacy Policy](/app/privacy).
+- [App Privacy Policy](https://privacy.thechels.uk/).

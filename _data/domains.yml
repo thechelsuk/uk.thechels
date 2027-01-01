@@ -24,6 +24,8 @@
   tld: false
 - domain: opmlman.thechels.uk
   tld: false
+- domain: privacy.thechels.uk
+  tld: false
 - domain: search.thechels.uk
   tld: false
 - domain: secops.thechels.uk

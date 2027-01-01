@@ -37,7 +37,7 @@ OPMLMan opens the OPML file from your feed reader or podcast app, checks every f
 - Clean OPML export per collection, combined, or one file per type.
 - iPhone, iPad and a native Mac app, in step through your own iCloud.
 - Private by design: no account, no ads, no analytics, no tracking. It only talks to the feeds you check.
-- [App Privacy Policy](/app/privacy).
+- [App Privacy Policy](https://privacy.thechels.uk/).
 
 ## FAQ
 

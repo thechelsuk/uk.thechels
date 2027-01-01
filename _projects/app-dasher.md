@@ -40,7 +40,7 @@ Dasher turns your Apple TV into a calm dashboard for the living room or kitchen:
 - Themes: Ink and orange, Graphite and sage, Plum and peach, and Christmas, with tinsel, fairy lights and baubles, or a theme of your own.
 - Fireplace and Aquarium: a log fire, or fish, seaweed and bubbles, across a 2 by 2 space.
 - Private by design: no ads, no accounts, no tracking and no servers of its own. GitHub tokens are kept encrypted in your private iCloud and only ever sent to GitHub.
-- [App Privacy Policy](/app/privacy).
+- [App Privacy Policy](https://privacy.thechels.uk/).
 
 ## FAQ
 

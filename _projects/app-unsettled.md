@@ -40,4 +40,4 @@ View [Unsettled Corp on GitHub](https://github.com/Unsettled-Corp) &rarr;
 - Chapters one and two are free. Chapter three is a one-off purchase, and three hints cost £0.99; every five levels earns one free.
 - Built with SwiftUI for iPhone, with the game rules in a tested Swift package and every level written as data.
 - Offline and private: no account, no ads, no tracking, and nothing leaves the phone.
-- [App Privacy Policy](/app/privacy).
+- [App Privacy Policy](https://privacy.thechels.uk/).

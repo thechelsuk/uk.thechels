@@ -35,7 +35,7 @@ ShortKeys is a productivity app for people who live in text. Build multi-line sn
 - Deep-link and URL scheme support means ShortKeys slots into Shortcuts automations; JSON backup/restore keeps libraries portable for those who want a personal export.
 - Enable iCloud sync to keep up to date across iPhone and iPad.
 - Appearance controls reflect Light, Dark, or System themes and custom tint colours to match your style.
-- [App Privacy Policy](/app/privacy).
+- [App Privacy Policy](https://privacy.thechels.uk/).
 
 ## FAQ
 

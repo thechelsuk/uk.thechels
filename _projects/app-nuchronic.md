@@ -35,4 +35,4 @@ Nuchronic helps people with ME/CFS, long COVID and other chronic illnesses track
 - Nuchronic Plus, a one-off purchase: turn your records into a PDF for your doctor or clinic, in A4 or US Letter.
 - Built with SwiftUI for iPhone and iPad, dark by design, with custom tint controls and a Liquid Glass icon.
 - Offline-first: everything stays on the device, with no account, analytics or cloud syncing. It records and shows what you enter, and isn't medical advice.
-- [App Privacy Policy](/app/privacy).
+- [App Privacy Policy](https://privacy.thechels.uk/).
