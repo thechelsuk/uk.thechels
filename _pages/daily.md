@@ -4,7 +4,7 @@ title: Daily Briefing and Updates
 seo_title: "Daily Briefing - Weather, News, Quotes and Updates"
 seo_description: "Today's automated daily briefing: local weather, MI5 threat level, football fixtures, stocks, top news, word of the day, quotes and a Countdown puzzle."
 permalink: /daily
-date: 2026-12-31
+date: 2027-01-01
 last_modified_at: "2026-10-16"
 ---
 
@@ -14,14 +14,14 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- weather_marker starts -->
 
-## On Thursday, 31 December 2026
+## On Friday, 01 January 2027
 
-- The average temperature today is 6.53˚C,
-- With highs of 7.19˚C and lows of 5.94˚C,
-- It may feel like 2.41˚C with scattered clouds
-- The wind speed is 7.2m/s and visibility is 10000m
-- The pressure is 996hPa and humidity is 79%
-- The sun will rise at 08:16 and set at 16:06
+- The average temperature today is 1.9˚C,
+- With highs of 2.62˚C and lows of 1.49˚C,
+- It may feel like 0.66˚C with broken clouds
+- The wind speed is 1.34m/s and visibility is 10000m
+- The pressure is 987hPa and humidity is 95%
+- The sun will rise at 08:15 and set at 16:07
 
 <!-- weather_marker ends -->
 
@@ -30,7 +30,7 @@ _Good Morning, Here is your daily briefing..._
 <!-- threat_marker starts -->
 
 - The current threat level is <span class="highlighter">SEVERE</span>
-- It has been 245 days since the last change (2026-04-30)
+- It has been 246 days since the last change (2026-04-30)
 
 <!-- threat_marker ends -->
 
@@ -46,7 +46,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- doctrine_marker starts -->
 
-> Commit to the direction.
+> Be open to change.
 
 <!-- doctrine_marker ends -->
 
@@ -54,7 +54,38 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- fixture_marker starts -->
 
-- No Fixtures
+- Millwall v Wolves
+- Birmingham City v Portsmouth
+- Bristol City v West Ham United
+- Derby County v Blackburn Rovers
+- Middlesbrough v Preston North End
+- Norwich City v Lincoln City
+- Southampton v Cardiff City
+- Swansea City v Charlton Athletic
+- Watford v QPR
+- West Brom v Stoke City
+- Wrexham v Bolton Wanderers
+- AFC Wimbledon v Peterborough United
+- Barnsley v Notts County
+- Blackpool v Doncaster Rovers
+- Bromley v Stevenage
+- Leyton Orient v Oxford United
+- Reading v MK Dons
+- Sheffield Wednesday v Huddersfield Town
+- Wigan Athletic v Bradford City
+- Wycombe Wanderers v Leicester City
+- Accrington Stanley v Shrewsbury Town
+- Colchester United v Rotherham United
+- Crewe Alexandra v Oldham Athletic
+- Grimsby Town v Tranmere Rovers
+- Newport County v Barnet
+- Port Vale v Fleetwood Town
+- Rochdale v Chesterfield
+- Swindon Town v Crawley Town
+- Walsall v Cheltenham Town
+- York City v Salford City
+- Burnley v Sheffield United
+- Leeds United v Everton
 
 <!-- fixture_marker ends -->
 
@@ -63,8 +94,8 @@ _Good Morning, Here is your daily briefing..._
 <!-- stocks_marker starts -->
 
 - VWRL.L : 137.5
-- ^FTSE : 10954.150390625
-- ^FTMC : 24743.359375
+- ^FTSE : 10960.2998046875
+- ^FTMC : 24768.0
 
 <!-- stocks_marker ends -->
 
@@ -72,7 +103,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- jokes_marker starts -->
 
-> I got sacked from my job at the bakery after customers complained everything had a leathery texture. I really misunderstood how to make Choux buns.
+> Two tortillas have a fight in a karaoke bar. What ensued could only be described as a wrap battle.
 
 <!-- jokes_marker ends -->
 
@@ -80,46 +111,45 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- news_marker starts -->
 
-- Who controls Cuba's economy? Inside the military-run business empire under US sanctions (Euronews, [15 minutes ago](https://www.euronews.com/2026/12/31/who-controls-cubas-economy-inside-the-military-run-business-empire-under-us-sanctions))
-- Hungary's PM Péter Magyar urges calm after nine-year-old Roma girl's 'horrific' killing (Euronews, [16 minutes ago](https://www.euronews.com/2026/12/31/hungarys-pm-peter-magyar-urges-calm-after-nine-year-old-roma-girls-horrific-killing))
-- Dutch bank suspends new account applications amid cybercrime threat (Euronews, [21 minutes ago](https://www.euronews.com/2026/12/31/dutch-bank-suspends-new-account-applications-amid-cybercrime-threat))
-- Ruby 4.1.0 addresses the RAMpocalypse (Register, [31 minutes ago](https://www.theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658))
-- Rest in Peace: Our tribute to the biggest stars and cultural figures we lost in 2026 (Euronews, [47 minutes ago](https://www.euronews.com/2026/12/31/rest-in-peace-our-tribute-to-the-biggest-stars-and-cultural-figures-we-lost-in-2026))
-- Celebrating New Year twice: 37 flights set to take off in 2027 and land in 2026 (Euronews, [58 minutes ago](https://www.euronews.com/2026/12/31/celebrating-new-year-twice-37-flights-set-to-take-off-in-2027-and-land-in-2026))
-- Oil rises as Trump considers new strikes on Iran (FT, [58 minutes ago](https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1))
-- Happy families make better businesses (FT, [1 hours ago](https://www.ft.com/content/2840aa14-640a-4c9d-9028-76968946d2e7?syn-25a6b1a6=1))
-- Ukraine and Russia swap 350 POWs each in latest exchange as New Year truce appears to hold (Euronews, [1 hours ago](https://www.euronews.com/2026/12/31/ukraine-and-russia-swap-350-pows-each-in-latest-exchange-as-new-year-truce-appears-to-hold))
-- What will the withdrawal of UN peacekeepers mean for southern Lebanon's economy? (Euronews, [1 hours ago](https://www.euronews.com/2026/12/31/what-will-the-withdrawal-of-un-peacekeepers-mean-for-southern-lebanons-economy))
-- Thinking of moving abroad in 2027? These are Europe’s least stressful cities to live in (Euronews, [1 hours ago](https://www.euronews.com/2026/12/31/thinking-of-moving-abroad-in-2027-these-are-europes-least-stressful-cities-to-live-in))
-- Microsoft Windows woefully behind the times at keeping time (Register, [1 hours ago](https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847))
-- A gift of Goya: Rare prints given to Prado museum reveal France's role in his fame (Euronews, [1 hours ago](https://www.euronews.com/2026/12/31/rare-goya-volumes-donated-to-prado-highlight-frances-role-in-shaping-the-spanish-icon))
-- Economy, politics and energy: What awaits Kazakhstan in 2027? (Euronews, [1 hours ago](https://www.euronews.com/2026/12/31/economy-politics-and-energy-what-awaits-kazakhstan-in-2027))
-- Gusto delighted for Chelsea Academy debutant Ezenwata after Ipswich win (CFC, [2 hours ago](https://www.chelseafc.com/en/news/article/gusto-delighted-for-chelsea-academy-debutant-ezenwata-after-ipswich-win))
-- Women’s Super League ticket news: Tottenham away (CFC, [3 hours ago](https://www.chelseafc.com/en/news/article/womens-super-league-ticket-news-tottenham-away-2026-27))
-- Copper surges after Trump imposes new tariff (FT, [3 hours ago](https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1))
-- Revealed: Your Player of the Match against Ipswich! (CFC, [3 hours ago](https://www.chelseafc.com/en/news/article/revealed-your-player-of-the-match-against-ipswich))
-- Airbus wings it to French cloud, but leaves plenty of baggage at AWS (Register, [3 hours ago](https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442))
-- Match gallery: Blues end 2026 in style! (CFC, [4 hours ago](https://www.chelseafc.com/en/news/gallery/match-gallery-blues-end-2026-in-style))
-- Phishers created fake video conference to fool CEO into giving up his password (Register, [4 hours ago](https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643))
-- The Daily Hilario: Thursday (WAGNH, [4 hours ago](https://weaintgotnohistory.sbnation.com/bobby-ramblings/175249/the-daily-hilario-december-31st))
-- Nathalie Bjorn on being stronger for a challenging year and looking to a promising 2027 (CFC, [5 hours ago](https://www.chelseafc.com/en/news/article/nathalie-bjorn-on-coming-out-stronger-after-a-challenging-year-and-looking))
-- Two-goal Caicedo on an ‘amazing night’ and ‘intelligent’ performance (CFC, [7 hours ago](https://www.chelseafc.com/en/news/article/two-goal-caicedo-on-an-amazing-night-and-intelligent-performance))
-- Test your knowledge of this year’s biggest corporate stories (FT, [8 hours ago](https://www.ft.com/content/c9b89682-58d8-47b9-90e5-efe8c043aca5?syn-25a6b1a6=1))
-- ‘Beaten and exhausted’: hedge funds suffer in AI rout (FT, [8 hours ago](https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?syn-25a6b1a6=1))
-- The new faces of American populism (FT, [8 hours ago](https://www.ft.com/content/a7465965-48c5-4b97-9a77-049198f990a1?syn-25a6b1a6=1))
-- Offshore wind developers threaten to cancel or delay European projects (FT, [8 hours ago](https://www.ft.com/content/59741e49-37ce-4e22-8287-28c6b276aa04?syn-25a6b1a6=1))
-- Data centre developers pay up to win support from locals (FT, [8 hours ago](https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5?syn-25a6b1a6=1))
-- Activist short sellers enjoy revival as AI trade unravels (FT, [8 hours ago](https://www.ft.com/content/54b703a2-39d9-42c5-94cc-7222caf99e3a?syn-25a6b1a6=1))
-- Alonso provides latest on Joao Pedro, Estevao and Welbeck after Ipswich (CFC, [13 hours ago](https://www.chelseafc.com/en/news/article/alonso-provides-latest-on-joao-pedro-estevao-and-welbeck-after-ipswich))
-- US urges companies to accelerate efforts to upgrade encryption (FT, [14 hours ago](https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7?syn-25a6b1a6=1))
-- Ipswich Town 0-4 Chelsea, Premier League: Post-match reaction, ratings (WAGNH, [14 hours ago](https://weaintgotnohistory.sbnation.com/premier-league/175245/ipswich-town-0-4-chelsea-premier-league-post-match-reaction-ratings))
-- Bringing old OSes back to life on modern hardware (Register, [16 hours ago](https://www.theregister.com/on-prem/2026/12/30/bringing-old-oses-back-to-life-on-modern-hardware/5318633))
-- Ipswich Town vs. Chelsea, Premier League: Confirmed lineups; how to watch (WAGNH, [17 hours ago](https://weaintgotnohistory.sbnation.com/premier-league/175235/ipswich-town-vs-chelsea-premier-league-confirmed-lineups-how-to-watch))
-- Chelsea fans’ preferred lineup against Ipswich Town: Strikerless, if we must (WAGNH, [20 hours ago](https://weaintgotnohistory.sbnation.com/premier-league/175230/chelsea-fans-preferred-lineup-against-ipswich-town-strikerless-if-we-must))
-- SpaceX unveils plans to sling satellites at the the Moon (Register, [21 hours ago](https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-the-moon/5318627))
-- Airport departure board has lost the GPS plot (Register, [22 hours ago](https://www.theregister.com/offbeat/2026/12/30/airport-departure-board-has-lost-the-gps-plot/5318595))
-- International Space Station chills out during the holidays (Register, [22 hours ago](https://www.theregister.com/science/2026/12/30/international-space-station-chills-out-during-the-holidays/5318603))
-- Less power, less complexity, less latency: Lambda sings praise for CPO switching (Register, [23 hours ago](https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365))
+- Switzerland remembers 41 victims of Crans-Montana bar fire (Euronews, [11 minutes ago](https://www.euronews.com/video/2027/01/01/switzerland-remembers-41-victims-of-crans-montana-bar-fire))
+- Pope urges salvation for world dominated by 'worship of power' in New Year's address (Euronews, [12 minutes ago](https://www.euronews.com/2027/01/01/pope-urges-salvation-for-world-dominated-by-worship-of-power-in-new-years-address))
+- From job losses to humanoid robots: Seven things experts predict for AI in 2027 (Euronews, [25 minutes ago](https://www.euronews.com/2027/01/01/from-job-losses-to-humanoid-robots-seven-things-experts-predict-for-ai-in-2027))
+- Mystery explosions rock Iran on New Year's night as Trump accuses Tehran of 'misbehaving' (Euronews, [1 hours ago](https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving))
+- Lifetime smoking ban for under-18s creating 'smoke-free generation' comes into force in UK (Euronews, [1 hours ago](https://www.euronews.com/2027/01/01/lifetime-smoking-ban-for-under-18s-creating-smoke-free-generation-comes-into-force-in-uk))
+- AI giants must rapidly report safety breaches under US states’ new laws (FT, [2 hours ago](https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1))
+- Germans debate ban after fireworks kill at least two during New Year celebrations (Euronews, [2 hours ago](https://www.euronews.com/2027/01/01/germans-debate-ban-after-fireworks-kill-at-least-two-during-new-year-celebrations))
+- Latest news bulletin January 1st, 2027 – Midday (Euronews, [2 hours ago](https://www.euronews.com/video/2027/01/01/latest-news-bulletin-january-1st-2027-midday))
+- Global AI boom fuels South Korea's fastest export growth in 53 years (Euronews, [2 hours ago](https://www.euronews.com/2027/01/01/global-ai-boom-fuels-south-koreas-fastest-export-growth-in-53-years))
+- 'You have a right to justice,' Swiss president tells victims year after bar fire killed 41 (Euronews, [2 hours ago](https://www.euronews.com/2027/01/01/you-have-a-right-to-justice-swiss-president-tells-victims-year-after-bar-fire-killed-41))
+- Search operation underway after avalanche buries village in Kashmir amid conflicting reports over death toll (Euronews, [3 hours ago](https://www.euronews.com/2027/01/01/search-operation-underway-after-avalanche-buries-village-in-kashmir-amid-conflicting-repor))
+- 10 wonderful walks around the world (FT, [4 hours ago](https://www.ft.com/content/906eddb5-fccb-4c3d-a3a9-3d966c316a1d))
+- The rise of the alt AI accelerators (Register, [4 hours ago](https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280))
+- The Daily Hilario: Happy New Year (WAGNH, [4 hours ago](https://weaintgotnohistory.sbnation.com/bobby-ramblings/175259/the-daily-hilario-january-1st))
+- 2026 in pictures: A year to remember at Stamford Bridge! (CFC, [5 hours ago](https://www.chelseafc.com/en/news/gallery/2026-in-pictures-a-year-to-remember-at-stamford-bridge))
+- New Year. Half Price. Get 50% off True Blue Membership (CFC, [6 hours ago](https://www.chelseafc.com/en/news/article/new-year-half-price-get-50-off-true-blue-membership))
+- The Chelsea Academy senior debuts in 2026 (CFC, [7 hours ago](https://www.chelseafc.com/en/news/article/the-chelsea-academy-senior-debuts-in-2026))
+- Big economies set to withstand AI jobs disruption in 2027, FT poll finds (FT, [8 hours ago](https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1))
+- Did we misread the youth mental health crisis? (FT, [8 hours ago](https://www.ft.com/content/c5fcd454-3558-4c20-998f-03db45ed1fd8?syn-25a6b1a6=1))
+- Kering chief’s comments could breach code of ethics, experts say (FT, [8 hours ago](https://www.ft.com/content/f063ed3d-cbbb-4b74-b6e4-24da2a5fd0dc?syn-25a6b1a6=1))
+- Gucci puts a posh spin on the ‘prawn sandwich’ crisis (FT, [8 hours ago](https://www.ft.com/content/b93639d7-f57a-4c93-a54e-03868903eb49?syn-25a6b1a6=1))
+- The world in business for 2027 (FT, [8 hours ago](https://www.ft.com/content/7d0859f6-6813-4a54-964d-371945b87c80?syn-25a6b1a6=1))
+- Switzerland’s surplus bankers: unemployment in sector hits record high (FT, [8 hours ago](https://www.ft.com/content/51a1277d-bdf7-4604-a83d-5680abcfea41?syn-25a6b1a6=1))
+- Linux Mint and Deepin both turn 27 amid distro release flurry (Register, [9 hours ago](https://www.theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731))
+- Trump to hit Canadian cars with 35% tariff in escalation of trade war (FT, [10 hours ago](https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1))
+- Trump says ‘nothing imminent’ on Iran (FT, [10 hours ago](https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800))
+- Ipswich Town 0-4 Chelsea, Player Ratings: Moisés Caicedo, Goal Machine (WAGNH, [12 hours ago](https://weaintgotnohistory.sbnation.com/premier-league/175262/ipswich-town-0-4-chelsea-player-ratings-moises-caicedo-goal-machine))
+- Happy New Year! (CFC, [13 hours ago](https://www.chelseafc.com/en/news/article/happy-new-year-2027))
+- No needle needed! Play your records with an iPhone camera and GPT instead (Register, [17 hours ago](https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770))
+- Chelsea vs Newcastle United preview: TV channel, kick-off time and how to watch (CFC, [18 hours ago](https://www.chelseafc.com/en/news/article/chelsea-vs-aston-villa-preview-tv-channel-kick-off-time-and-how-to-watch))
+- NSA names the crypto algos AI has weakened, ruins NYE plans everywhere (Register, [20 hours ago](https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764))
+- ManxOS steps onto the stage to honor the Isle of Man (Register, [21 hours ago](https://www.theregister.com/os-platforms/2026/12/31/manxos-steps-onto-the-stage-to-honor-the-isle-of-man/5318738))
+- January 2027 transfer window: Everything you need to know (CFC, [21 hours ago](https://www.chelseafc.com/en/news/article/january-2027-transfer-window-everything-you-need-to-know))
+- Ezenwata on family, feeling comfortable and showing his qualities (CFC, [22 hours ago](https://www.chelseafc.com/en/news/article/ezenwata-on-family-feeling-comfortable-and-showing-his-qualities))
+- Ladybird browser flies onto Windows (Register, [23 hours ago](https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719))
+- Pushing 50, Voyager 1 returns to science operations (Register, [23 hours ago](https://www.theregister.com/science/2026/12/31/pushing-50-voyager-1-returns-to-science-operations/5318713))
+- Vote for Chelsea's best goal of 2026! (CFC, [23 hours ago](https://www.chelseafc.com/en/news/article/vote-for-chelsea-best-goal-of-2026))
+- Chelsea great Frank Blunstone awarded MBE in King’s New Year Honours List (CFC, [23 hours ago](https://www.chelseafc.com/en/news/article/chelsea-great-frank-blunstone-awarded-mbe-in-kings-new-year-honours-list))
+- Acorn A3000 finds new life in a modern desktop companion (Register, [23 hours ago](https://www.theregister.com/offbeat/2026/12/31/acorn-a3000-finds-new-life-in-a-modern-desktop-companion/5318707))
 
 <!-- news_marker ends -->
 
@@ -127,7 +157,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- word_marker starts -->
 
-> tenue - noun: 1. Bearing or deportment: the way one carries or conducts oneself. 2. Mode of dress.
+> fire-new - adjective: Brand-new.
 
 <!-- word_marker ends -->
 
@@ -135,7 +165,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- quote_marker starts -->
 
-> If you are early on in your career and they give you a choice between a great mentor or higher pay, take the mentor every time. It is not even close. - Stanley Druckenmiller
+> If you have a choice of two things and cannot decide, take both. - Gregory Corso, Poet
 
 <!-- quote_marker ends -->
 
@@ -143,7 +173,7 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- eno_marker starts -->
 
-> You don't have to be ashamed of using your own ideas
+> Cut a vital connection
 
 <!-- eno_marker ends -->
 
@@ -151,9 +181,9 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- film_marker starts -->
 
-- Legion (Rated: 7)
-- Released in 2009
-- Summary: Angels attacking humanity, led by a fallen angel defending a diner.
+- Snatch (Rated: 9)
+- Released in 2000
+- Summary: Unscrupulous boxing promoters, violent bookmakers, a Russian gangster, incompetent amateur robbers and supposedly Jewish jewelers fight to track down a priceless stolen diamond.
 
 <!-- film_marker ends -->
 
@@ -161,12 +191,12 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- game_marker starts -->
 
-- Target: 386, using [1, 2, 5, 8, 25, 100]
-- Answer: 12 solutions.
+- Target: 911, using [3, 3, 4, 6, 8, 50]
+- Answer: 5 solutions.
 
 - <details><summary><code>Solution</code></summary>
 
-  Solution: ( 100 + 2 - 25 ) x 5 + 1
+  Solution: 50 x 6 x 3 + 8 + 3
 
    </details>
 
@@ -176,10 +206,10 @@ _Good Morning, Here is your daily briefing..._
 
 <!-- blogroll_marker starts -->
 
-- by Stéphanie Walter [URL](https://stephaniewalter.design/) [Feed](https://stephaniewalter.design/feed/)
-- Adam Caudill [URL](https://adamcaudill.com/blog/) [Feed](https://adamcaudill.com/blog/index.xml)
-- Virology [URL](https://virology.ws/) [Feed](https://virology.ws/feed/)
-- Benjamin Parry [URL](https://benjamin.parry.is/) [Feed](https://benjamin.parry.is/writing/feed.xml)
-- Aaron Gustafson [URL](https://www.aaron-gustafson.com/) [Feed](https://www.aaron-gustafson.com/feeds/all.xml)
+- Splitbrain (Andreas Gohr) [URL](https://www.splitbrain.org/) [Feed](https://www.splitbrain.org/feed/blog)
+- HeyDingus [URL](https://heydingus.net/) [Feed](https://heydingus.net/feed.rss)
+- Stephen Hackett 512 Pixels [URL](https://512pixels.net/) [Feed](http://feeds2.feedburner.com/forkbombr/rss2)
+- Everything Changes [URL](https://everythingchanges.us/) [Feed](https://everythingchanges.us/feed.json)
+- Information is Beautiful [URL](https://informationisbeautiful.net/) [Feed](http://feeds.feedburner.com/InformationIsBeautiful)
 
 <!-- blogroll_marker ends -->
